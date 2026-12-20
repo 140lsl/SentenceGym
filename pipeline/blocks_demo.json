@@ -1,0 +1,352 @@
+[
+ {
+  "en": "Could you",
+  "role": "who",
+  "count": 11
+ },
+ {
+  "en": "Did you",
+  "role": "who",
+  "count": 9
+ },
+ {
+  "en": "Can I",
+  "role": "who",
+  "count": 9
+ },
+ {
+  "en": "We should",
+  "role": "who",
+  "count": 6
+ },
+ {
+  "en": "Can you",
+  "role": "who",
+  "count": 5
+ },
+ {
+  "en": "The weather",
+  "role": "who",
+  "count": 5
+ },
+ {
+  "en": "I don't",
+  "role": "who",
+  "count": 5
+ },
+ {
+  "en": "I will",
+  "role": "who",
+  "count": 4
+ },
+ {
+  "en": "What did you",
+  "role": "who",
+  "count": 3
+ },
+ {
+  "en": "Could I",
+  "role": "who",
+  "count": 3
+ },
+ {
+  "en": "Let me",
+  "role": "who",
+  "count": 3
+ },
+ {
+  "en": "Where can I",
+  "role": "who",
+  "count": 3
+ },
+ {
+  "en": "I would rather",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "Some people",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "Where there",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "Would you",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "You can",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "We will",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "You should",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "I can",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "All right,",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "He will",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "I always",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "My phone",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "You don't",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "Where did you",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "I can't",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "He may",
+  "role": "who",
+  "count": 2
+ },
+ {
+  "en": "is the",
+  "role": "verb",
+  "count": 16
+ },
+ {
+  "en": "is a",
+  "role": "verb",
+  "count": 12
+ },
+ {
+  "en": "have a",
+  "role": "verb",
+  "count": 10
+ },
+ {
+  "en": "is not",
+  "role": "verb",
+  "count": 7
+ },
+ {
+  "en": "is no",
+  "role": "verb",
+  "count": 5
+ },
+ {
+  "en": "was not",
+  "role": "verb",
+  "count": 4
+ },
+ {
+  "en": "do you",
+  "role": "verb",
+  "count": 4
+ },
+ {
+  "en": "was late",
+  "role": "verb",
+  "count": 3
+ },
+ {
+  "en": "is getting",
+  "role": "verb",
+  "count": 3
+ },
+ {
+  "en": "is out",
+  "role": "verb",
+  "count": 3
+ },
+ {
+  "en": "do not",
+  "role": "verb",
+  "count": 3
+ },
+ {
+  "en": "is allergic",
+  "role": "verb",
+  "count": 3
+ },
+ {
+  "en": "do I",
+  "role": "verb",
+  "count": 3
+ },
+ {
+  "en": "is high",
+  "role": "verb",
+  "count": 2
+ },
+ {
+  "en": "is essential",
+  "role": "verb",
+  "count": 2
+ },
+ {
+  "en": "is my",
+  "role": "verb",
+  "count": 2
+ },
+ {
+  "en": "have lost",
+  "role": "verb",
+  "count": 2
+ },
+ {
+  "en": "is an",
+  "role": "verb",
+  "count": 2
+ },
+ {
+  "en": "have the",
+  "role": "verb",
+  "count": 2
+ },
+ {
+  "en": "have you",
+  "role": "verb",
+  "count": 2
+ },
+ {
+  "en": "was great,",
+  "role": "verb",
+  "count": 2
+ },
+ {
+  "en": "be a",
+  "role": "verb",
+  "count": 2
+ },
+ {
+  "en": "is very",
+  "role": "verb",
+  "count": 2
+ },
+ {
+  "en": "to go",
+  "role": "obj",
+  "count": 7
+ },
+ {
+  "en": "to the bank.",
+  "role": "obj",
+  "count": 4
+ },
+ {
+  "en": "to the station?",
+  "role": "obj",
+  "count": 4
+ },
+ {
+  "en": "the key",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "of order.",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to pay",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "you again.",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to see a doctor.",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to be a doctor.",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "for you.",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "a ticket?",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to the airport.",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "about the weather.",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to the meeting.",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to work.",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "by credit card?",
+  "role": "manner",
+  "count": 2
+ },
+ {
+  "en": "in the sky.",
+  "role": "place",
+  "count": 3
+ },
+ {
+  "en": "in cash.",
+  "role": "place",
+  "count": 2
+ },
+ {
+  "en": "on the next train.",
+  "role": "place",
+  "count": 2
+ }
+]

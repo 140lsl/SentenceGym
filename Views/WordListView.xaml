@@ -1,0 +1,285 @@
+<UserControl x:Class="SentenceGym.Views.WordListView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             FontFamily="Microsoft YaHei UI" FontSize="14"
+             Foreground="{DynamicResource InkBrush}"
+             FocusVisualStyle="{x:Null}">
+
+    <UserControl.Resources>
+        <!-- 筛选纸片：选中才有青柠底，不用黑框套黑框 -->
+        <Style x:Key="FilterChip" TargetType="RadioButton">
+            <Setter Property="Foreground" Value="{DynamicResource MutedBrush}" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RadioButton">
+                        <Border x:Name="Bd" Background="{DynamicResource SurfaceWarmBrush}"
+                                BorderBrush="{DynamicResource SoftBrush}" BorderThickness="1.2"
+                                CornerRadius="13" Padding="11,5" Margin="0,0,6,0">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#F3EDDF" />
+                            </Trigger>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="{DynamicResource LimeBrush}" />
+                                <Setter TargetName="Bd" Property="BorderBrush" Value="{DynamicResource InkBrush}" />
+                                <Setter Property="Foreground" Value="{DynamicResource InkBrush}" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="ToggleChip" TargetType="ToggleButton">
+            <Setter Property="Foreground" Value="{DynamicResource MutedBrush}" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToggleButton">
+                        <Border x:Name="Bd" Background="{DynamicResource SurfaceWarmBrush}"
+                                BorderBrush="{DynamicResource SoftBrush}" BorderThickness="1.2"
+                                CornerRadius="13" Padding="11,5" Margin="0,0,6,0">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#F3EDDF" />
+                            </Trigger>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="{DynamicResource SkySoftBrush}" />
+                                <Setter TargetName="Bd" Property="BorderBrush" Value="{DynamicResource InkBrush}" />
+                                <Setter Property="Foreground" Value="{DynamicResource InkBrush}" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- 单词表：整块纸面上的一行，不要每行一张卡片 -->
+        <Style TargetType="ListBoxItem">
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="Padding" Value="0" />
+            <Setter Property="Margin" Value="0" />
+            <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ListBoxItem">
+                        <Border x:Name="Bd" Background="Transparent" CornerRadius="6"
+                                Padding="28,0" Margin="0">
+                            <ContentPresenter HorizontalAlignment="Stretch"
+                                              VerticalAlignment="Stretch" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#F7F3EA" />
+                            </Trigger>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#EEF6D8" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <Style x:Key="RelationChip" TargetType="Button">
+            <Setter Property="Background" Value="#F3EDDF" />
+            <Setter Property="Foreground" Value="{DynamicResource InkBrush}" />
+            <Setter Property="BorderBrush" Value="#DCD4C5" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="Padding" Value="9,4" />
+            <Setter Property="Margin" Value="0,0,6,6" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="Bd" Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="11" Padding="{TemplateBinding Padding}">
+                            <ContentPresenter />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="{DynamicResource LimeBrush}" />
+                                <Setter TargetName="Bd" Property="BorderBrush" Value="{DynamicResource InkBrush}" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+
+    <Border Style="{StaticResource CardFlat}" Padding="0" Margin="26,12,22,24"
+            MaxWidth="1500" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="1" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <!-- 查找和筛选 -->
+            <StackPanel Grid.Row="0" Margin="22,18,22,14">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="440" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <Grid Width="420" HorizontalAlignment="Left">
+                        <TextBox x:Name="SearchBox" Height="44" Padding="14,9" FontSize="15"
+                                 VerticalContentAlignment="Center" TextChanged="SearchBox_TextChanged" />
+                        <TextBlock x:Name="SearchHint" Text="搜英文 / 中文 / 例句…" FontSize="14"
+                                   Foreground="{DynamicResource MutedBrush}" Margin="16,0,0,0"
+                                   VerticalAlignment="Center" IsHitTestVisible="False" />
+                    </Grid>
+
+                    <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                        <TextBlock x:Name="CountText" Text="—" FontSize="13"
+                                   Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center"
+                                   Margin="0,0,14,0" />
+                        <Button x:Name="SortButton" Content="排序 · 频率" Style="{StaticResource SmallGhostButton}"
+                                Click="SortButton_Click" />
+                    </StackPanel>
+                </Grid>
+
+                <WrapPanel Margin="0,13,0,0" VerticalAlignment="Center">
+                    <TextBlock Text="范围" FontSize="13" Foreground="{DynamicResource MutedBrush}"
+                               VerticalAlignment="Center" Margin="0,0,9,0" />
+                    <RadioButton x:Name="ScopeAll" Content="全部" Tag="all" GroupName="Scope"
+                                 Style="{StaticResource FilterChip}" IsChecked="True" Checked="Scope_Checked" />
+                    <RadioButton x:Name="ScopeStarter" Content="高频三档" Tag="starter" GroupName="Scope"
+                                 Style="{StaticResource FilterChip}" Checked="Scope_Checked" />
+                    <RadioButton x:Name="ScopeCet4" Content="四级" Tag="cet4" GroupName="Scope"
+                                 Style="{StaticResource FilterChip}" Checked="Scope_Checked" />
+
+                    <Border Width="1" Height="18" Background="{DynamicResource SoftBrush}"
+                            Margin="8,0,12,0" VerticalAlignment="Center" />
+
+                    <TextBlock Text="状态" FontSize="13" Foreground="{DynamicResource MutedBrush}"
+                               VerticalAlignment="Center" Margin="0,0,9,0" />
+                    <RadioButton x:Name="StateAll" Content="全部" Tag="all" GroupName="State"
+                                 Style="{StaticResource FilterChip}" IsChecked="True" Checked="State_Checked" />
+                    <RadioButton Content="未学" Tag="new" GroupName="State"
+                                 Style="{StaticResource FilterChip}" Checked="State_Checked" />
+                    <RadioButton Content="已学" Tag="learned" GroupName="State"
+                                 Style="{StaticResource FilterChip}" Checked="State_Checked" />
+                    <RadioButton Content="已掌握" Tag="mastered" GroupName="State"
+                                 Style="{StaticResource FilterChip}" Checked="State_Checked" />
+
+                    <ToggleButton x:Name="ConfusableToggle" Content="只看易混" Margin="8,0,0,0"
+                                  Style="{StaticResource ToggleChip}" Click="ConfusableToggle_Click" />
+                </WrapPanel>
+            </StackPanel>
+
+            <Border Grid.Row="1" Background="{DynamicResource SoftBrush}" />
+
+            <Grid Grid.Row="2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="1" />
+                    <ColumnDefinition Width="430" />
+                </Grid.ColumnDefinitions>
+
+                <Grid Grid.Column="0">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto" />
+                        <RowDefinition Height="*" />
+                    </Grid.RowDefinitions>
+
+                    <Border Grid.Row="0" Background="#FCF9F1"
+                            BorderBrush="{DynamicResource SoftBrush}" BorderThickness="0,0,0,1"
+                            Padding="28,8">
+                        <Grid Width="500" HorizontalAlignment="Left">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="30" />
+                                <ColumnDefinition Width="230" />
+                                <ColumnDefinition Width="150" />
+                                <ColumnDefinition Width="90" />
+                            </Grid.ColumnDefinitions>
+                            <TextBlock Grid.Column="1" Text="单词" FontSize="12" FontWeight="Bold"
+                                       Foreground="{DynamicResource MutedBrush}" />
+                            <TextBlock Grid.Column="2" Text="释义" FontSize="12" FontWeight="Bold"
+                                       Foreground="{DynamicResource MutedBrush}" />
+                            <TextBlock Grid.Column="3" Text="所属" FontSize="12" FontWeight="Bold"
+                                       Foreground="{DynamicResource MutedBrush}" />
+                        </Grid>
+                    </Border>
+
+                    <ListBox x:Name="WordList" Grid.Row="1" Background="Transparent" BorderThickness="0"
+                             Padding="0,4,0,10"
+                             ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                             ScrollViewer.VerticalScrollBarVisibility="Auto"
+                             ScrollViewer.CanContentScroll="True"
+                             VirtualizingStackPanel.IsVirtualizing="True"
+                             VirtualizingStackPanel.VirtualizationMode="Recycling"
+                             SelectionChanged="WordList_SelectionChanged">
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <Grid Height="52" HorizontalAlignment="Left" Width="500">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="30" />
+                                        <ColumnDefinition Width="230" />
+                                        <ColumnDefinition Width="150" />
+                                        <ColumnDefinition Width="90" />
+                                    </Grid.ColumnDefinitions>
+
+                                    <Ellipse Grid.Column="0" Width="8" Height="8"
+                                             Fill="{Binding StatusBrush}" VerticalAlignment="Center"
+                                             HorizontalAlignment="Left" />
+
+                                    <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                                        <TextBlock Text="{Binding WordText}" FontSize="19" FontWeight="Bold"
+                                                   Cursor="Hand" MouseLeftButtonUp="WordText_Click"
+                                                   TextTrimming="CharacterEllipsis" />
+                                        <StackPanel Orientation="Horizontal" Margin="0,1,0,0">
+                                            <TextBlock Text="{Binding PhoneticLine}" FontSize="12.5"
+                                                       Foreground="{DynamicResource MutedBrush}"
+                                                       TextTrimming="CharacterEllipsis" />
+                                            <TextBlock Text="{Binding StatusText}" FontSize="12"
+                                                       Foreground="{Binding StatusBrush}" Margin="10,0,0,0" />
+                                        </StackPanel>
+                                    </StackPanel>
+
+                                    <TextBlock Grid.Column="2" Text="{Binding Meaning}" FontSize="15"
+                                               Foreground="{DynamicResource InkBrush}"
+                                               VerticalAlignment="Center" TextTrimming="CharacterEllipsis"
+                                               ToolTip="{Binding Meaning}" Margin="8,0,10,0" />
+
+                                    <Border Grid.Column="3" Background="{Binding ScopeBrush}" CornerRadius="4"
+                                            Padding="7,2" HorizontalAlignment="Left" VerticalAlignment="Center">
+                                        <TextBlock Text="{Binding ScopeText}" FontSize="11.5"
+                                                   Foreground="{DynamicResource InkBrush}" />
+                                    </Border>
+                                </Grid>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </Grid>
+
+                <Border Grid.Column="1" Background="{DynamicResource SoftBrush}" />
+
+                <ScrollViewer x:Name="DetailScroll" Grid.Column="2" VerticalScrollBarVisibility="Auto"
+                              HorizontalScrollBarVisibility="Disabled">
+                    <StackPanel x:Name="DetailPanel" Margin="26,22,26,28" Width="378"
+                                HorizontalAlignment="Left" />
+                </ScrollViewer>
+            </Grid>
+        </Grid>
+    </Border>
+</UserControl>

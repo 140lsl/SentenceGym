@@ -1,0 +1,5455 @@
+{
+  "band": 2,
+  "label": "第 301–1000 位 · 生活词",
+  "note": "撑起日常话题的名词、动词、形容词。这一档补齐后，绝大多数生活场景都能开口。",
+  "words": [
+    {
+      "w": "maybe",
+      "i": "/ˈmeɪbi/",
+      "p": "adv.",
+      "z": "也许",
+      "e": "Maybe later, I'm busy right now.",
+      "ez": "也许晚点吧，我现在忙。"
+    },
+    {
+      "w": "perhaps",
+      "i": "/pərˈhæps/",
+      "p": "adv.",
+      "z": "或许（较正式）",
+      "e": "Perhaps you're right about the plan.",
+      "ez": "关于这个计划也许你是对的。"
+    },
+    {
+      "w": "probably",
+      "i": "/ˈprɑːbəbli/",
+      "p": "adv.",
+      "z": "很可能",
+      "e": "Probably not, but let's ask her.",
+      "ez": "大概不行，但我们问问她吧。"
+    },
+    {
+      "w": "almost",
+      "i": "/ˈɔːlmoʊst/",
+      "p": "adv.",
+      "z": "几乎",
+      "e": "I almost forgot your birthday again.",
+      "ez": "我差点又忘了你的生日。"
+    },
+    {
+      "w": "enough",
+      "i": "/ɪˈnʌf/",
+      "p": "adv.",
+      "z": "足够",
+      "e": "That's enough for tonight, let's sleep.",
+      "ez": "今晚够了，睡吧。"
+    },
+    {
+      "w": "quite",
+      "i": "/kwaɪt/",
+      "p": "adv.",
+      "z": "相当；挺",
+      "e": "It's quite good for the price.",
+      "ez": "就这个价格来说相当不错。"
+    },
+    {
+      "w": "actually",
+      "i": "/ˈæktʃuəli/",
+      "p": "adv.",
+      "z": "其实；实际上",
+      "e": "Actually, I don't know.",
+      "ez": "其实我不知道。"
+    },
+    {
+      "w": "anyway",
+      "i": "/ˈeniweɪ/",
+      "p": "adv.",
+      "z": "不管怎样；反正",
+      "e": "Anyway, let's go before it rains.",
+      "ez": "不管怎样，趁下雨前走吧。"
+    },
+    {
+      "w": "instead",
+      "i": "/ɪnˈsted/",
+      "p": "adv.",
+      "z": "代替；反而",
+      "e": "Let's walk instead of taking a taxi.",
+      "ez": "我们走路吧，别打车了。"
+    },
+    {
+      "w": "finally",
+      "i": "/ˈfaɪnəli/",
+      "p": "adv.",
+      "z": "最后；终于",
+      "e": "Finally, you're here, I waited long.",
+      "ez": "你终于来了，我等了很久。"
+    },
+    {
+      "w": "suddenly",
+      "i": "/ˈsʌdənli/",
+      "p": "adv.",
+      "z": "突然",
+      "e": "Suddenly it rained and we ran home.",
+      "ez": "突然下雨了，我们跑回了家。"
+    },
+    {
+      "w": "especially",
+      "i": "/ɪˈspeʃəli/",
+      "p": "adv.",
+      "z": "尤其",
+      "e": "I like fruit, especially in summer.",
+      "ez": "我喜欢水果，尤其在夏天。"
+    },
+    {
+      "w": "exactly",
+      "i": "/ɪɡˈzæktli/",
+      "p": "adv.",
+      "z": "正是；准确地",
+      "e": "Exactly, that's what I meant.",
+      "ez": "正是如此，我就是这个意思。"
+    },
+    {
+      "w": "together",
+      "i": "/təˈɡeðər/",
+      "p": "adv.",
+      "z": "一起",
+      "e": "Let's go together after class.",
+      "ez": "下课后我们一起去吧。"
+    },
+    {
+      "w": "alone",
+      "i": "/əˈloʊn/",
+      "p": "adv.",
+      "z": "独自",
+      "e": "I live alone in this small flat.",
+      "ez": "我一个人住在这间小公寓里。"
+    },
+    {
+      "w": "while",
+      "i": "/waɪl/",
+      "p": "conj.",
+      "z": "当……时；然而",
+      "e": "Wait while I check.",
+      "ez": "等一下，我查一下。"
+    },
+    {
+      "w": "until",
+      "i": "/ənˈtɪl/",
+      "p": "conj.",
+      "z": "直到",
+      "e": "Wait until tomorrow before you decide.",
+      "ez": "等到明天再决定。"
+    },
+    {
+      "w": "unless",
+      "i": "/ənˈles/",
+      "p": "conj.",
+      "z": "除非",
+      "e": "Unless you're busy, come over tonight.",
+      "ez": "除非你忙，不然今晚过来吧。"
+    },
+    {
+      "w": "although",
+      "i": "/ɔːlˈðoʊ/",
+      "p": "conj.",
+      "z": "虽然",
+      "e": "Although it's late, I'm not tired.",
+      "ez": "虽然晚了，我不累。"
+    },
+    {
+      "w": "since",
+      "i": "/sɪns/",
+      "p": "conj.",
+      "z": "既然；自从",
+      "e": "Since you ask, I'll tell you.",
+      "ez": "既然你问了，我就告诉你。"
+    },
+    {
+      "w": "mind",
+      "i": "/maɪnd/",
+      "p": "v.",
+      "z": "介意",
+      "e": "Never mind, it wasn't important.",
+      "ez": "算了，不重要。"
+    },
+    {
+      "w": "matter",
+      "i": "/ˈmætər/",
+      "p": "v.",
+      "z": "要紧",
+      "e": "It doesn't matter, we can try again.",
+      "ez": "没关系，我们可以再试一次。"
+    },
+    {
+      "w": "mean",
+      "i": "/miːn/",
+      "p": "v.",
+      "z": "意思是",
+      "e": "What does this mean?",
+      "ez": "这是什么意思？"
+    },
+    {
+      "w": "guess",
+      "i": "/ɡes/",
+      "p": "v.",
+      "z": "猜；想",
+      "e": "I guess so, but let's confirm.",
+      "ez": "我想是吧，不过我们确认一下。"
+    },
+    {
+      "w": "suppose",
+      "i": "/səˈpoʊz/",
+      "p": "v.",
+      "z": "假定；我想",
+      "e": "I suppose you're right.",
+      "ez": "我想你是对的。"
+    },
+    {
+      "w": "wonder",
+      "i": "/ˈwʌndər/",
+      "p": "v.",
+      "z": "想知道",
+      "e": "I wonder why she didn't call.",
+      "ez": "我想知道她为什么没打电话。"
+    },
+    {
+      "w": "realize",
+      "i": "/ˈriːəlaɪz/",
+      "p": "v.",
+      "z": "意识到",
+      "e": "I didn't realize that.",
+      "ez": "我没意识到这点。"
+    },
+    {
+      "w": "notice",
+      "i": "/ˈnoʊtɪs/",
+      "p": "v.",
+      "z": "注意到",
+      "e": "Did you notice the new sign?",
+      "ez": "你注意到那个新牌子了吗？"
+    },
+    {
+      "w": "decide",
+      "i": "/dɪˈsaɪd/",
+      "p": "v.",
+      "z": "决定",
+      "e": "I can't decide between the two.",
+      "ez": "这两样我定不下来。"
+    },
+    {
+      "w": "choose",
+      "i": "/tʃuːz/",
+      "p": "v.",
+      "z": "选择",
+      "e": "You choose this time, I chose last.",
+      "ez": "这次你选，上次是我选的。"
+    },
+    {
+      "w": "plan",
+      "i": "/plæn/",
+      "p": "n./v.",
+      "z": "计划",
+      "e": "What's the plan for tomorrow night?",
+      "ez": "明晚有什么安排？"
+    },
+    {
+      "w": "practice",
+      "i": "/ˈpræktɪs/",
+      "p": "v.",
+      "z": "练习",
+      "e": "I practice every day.",
+      "ez": "我每天练习。"
+    },
+    {
+      "w": "learn",
+      "i": "/lɜːrn/",
+      "p": "v.",
+      "z": "学会",
+      "e": "I'm learning English for work.",
+      "ez": "我在为工作学英语。"
+    },
+    {
+      "w": "study",
+      "i": "/ˈstʌdi/",
+      "p": "v./n.",
+      "z": "学习；研究",
+      "e": "I study at night.",
+      "ez": "我晚上学习。"
+    },
+    {
+      "w": "teach",
+      "i": "/tiːtʃ/",
+      "p": "v.",
+      "z": "教",
+      "e": "Can you teach me?",
+      "ez": "你能教我吗？"
+    },
+    {
+      "w": "explain",
+      "i": "/ɪkˈspleɪn/",
+      "p": "v.",
+      "z": "解释",
+      "e": "Let me explain the rules first.",
+      "ez": "我先解释一下规则。"
+    },
+    {
+      "w": "describe",
+      "i": "/dɪˈskraɪb/",
+      "p": "v.",
+      "z": "描述",
+      "e": "How would you describe it?",
+      "ez": "你会怎么形容它？"
+    },
+    {
+      "w": "discuss",
+      "i": "/dɪˈskʌs/",
+      "p": "v.",
+      "z": "讨论",
+      "e": "Let's discuss it later.",
+      "ez": "我们晚点再讨论。"
+    },
+    {
+      "w": "suggest",
+      "i": "/səˈdʒest/",
+      "p": "v.",
+      "z": "建议",
+      "e": "I suggest we leave now.",
+      "ez": "我建议我们现在就走。"
+    },
+    {
+      "w": "offer",
+      "i": "/ˈɔːfər/",
+      "p": "v.",
+      "z": "提供；主动提出",
+      "e": "Can I offer you a drink?",
+      "ez": "要喝点什么吗？"
+    },
+    {
+      "w": "accept",
+      "i": "/əkˈsept/",
+      "p": "v.",
+      "z": "接受",
+      "e": "We accept cards and mobile payment.",
+      "ez": "我们收银行卡和手机支付。"
+    },
+    {
+      "w": "refuse",
+      "i": "/rɪˈfjuːz/",
+      "p": "v.",
+      "z": "拒绝",
+      "e": "He refused the offer politely.",
+      "ez": "他礼貌地拒绝了那个提议。"
+    },
+    {
+      "w": "allow",
+      "i": "/əˈlaʊ/",
+      "p": "v.",
+      "z": "允许",
+      "e": "Smoking isn't allowed in the building.",
+      "ez": "楼内不允许吸烟。"
+    },
+    {
+      "w": "promise",
+      "i": "/ˈprɑːmɪs/",
+      "p": "v.",
+      "z": "承诺",
+      "e": "I promise I'll call you tonight.",
+      "ez": "我保证今晚给你打电话。"
+    },
+    {
+      "w": "worry",
+      "i": "/ˈwɜːri/",
+      "p": "v.",
+      "z": "担心",
+      "e": "Don't worry, I'll handle the rest.",
+      "ez": "别担心，剩下的我来处理。"
+    },
+    {
+      "w": "hope",
+      "i": "/hoʊp/",
+      "p": "v.",
+      "z": "希望（可实现）",
+      "e": "I hope so, but we can't be sure.",
+      "ez": "我希望如此，但我们不能确定。"
+    },
+    {
+      "w": "wish",
+      "i": "/wɪʃ/",
+      "p": "v.",
+      "z": "希望（多用于虚拟）",
+      "e": "I wish I could.",
+      "ez": "我真希望我能。"
+    },
+    {
+      "w": "enjoy",
+      "i": "/ɪnˈdʒɔɪ/",
+      "p": "v.",
+      "z": "享受",
+      "e": "Enjoy your meal, call me if needed.",
+      "ez": "慢慢吃，需要就叫我。"
+    },
+    {
+      "w": "prefer",
+      "i": "/prɪˈfɜːr/",
+      "p": "v.",
+      "z": "更喜欢",
+      "e": "I prefer tea to coffee in the morning.",
+      "ez": "早上我更喜欢茶而不是咖啡。"
+    },
+    {
+      "w": "hate",
+      "i": "/heɪt/",
+      "p": "v.",
+      "z": "讨厌",
+      "e": "I hate waiting in long lines.",
+      "ez": "我讨厌排长队等。"
+    },
+    {
+      "w": "miss",
+      "i": "/mɪs/",
+      "p": "v.",
+      "z": "错过；想念",
+      "e": "I miss you more than words can say.",
+      "ez": "我比言语所能表达的更想你。"
+    },
+    {
+      "w": "catch",
+      "i": "/kætʃ/",
+      "p": "v.",
+      "z": "赶上；抓住",
+      "e": "I'll catch the next train.",
+      "ez": "我赶下一班车。"
+    },
+    {
+      "w": "hold",
+      "i": "/hoʊld/",
+      "p": "v.",
+      "z": "拿着；等一下",
+      "e": "Hold on a second.",
+      "ez": "稍等一下。"
+    },
+    {
+      "w": "turn",
+      "i": "/tɜːrn/",
+      "p": "v./n.",
+      "z": "转；轮流",
+      "e": "Turn left at the next light.",
+      "ez": "下一个红绿灯左转。"
+    },
+    {
+      "w": "move",
+      "i": "/muːv/",
+      "p": "v./n.",
+      "z": "移动；搬家",
+      "e": "I'm moving to a new flat next month.",
+      "ez": "我下个月搬到新公寓。"
+    },
+    {
+      "w": "follow",
+      "i": "/ˈfɑːloʊ/",
+      "p": "v.",
+      "z": "跟着；听懂",
+      "e": "I don't follow you.",
+      "ez": "我没听懂你的意思。"
+    },
+    {
+      "w": "show",
+      "i": "/ʃoʊ/",
+      "p": "v.",
+      "z": "展示；带领",
+      "e": "Let me show you.",
+      "ez": "我带你看。"
+    },
+    {
+      "w": "share",
+      "i": "/ʃer/",
+      "p": "v.",
+      "z": "分享",
+      "e": "Thanks for sharing your lunch with me.",
+      "ez": "谢谢你和我分享午饭。"
+    },
+    {
+      "w": "check",
+      "i": "/tʃek/",
+      "p": "v.",
+      "z": "查看；核对",
+      "e": "Let me check the schedule again.",
+      "ez": "我再查一下日程。"
+    },
+    {
+      "w": "fix",
+      "i": "/fɪks/",
+      "p": "v.",
+      "z": "修理；解决",
+      "e": "I can fix it.",
+      "ez": "我能修好。"
+    },
+    {
+      "w": "pick",
+      "i": "/pɪk/",
+      "p": "v.",
+      "z": "挑选；接人",
+      "e": "I'll pick you up at six.",
+      "ez": "我六点来接你。"
+    },
+    {
+      "w": "drop",
+      "i": "/drɑːp/",
+      "p": "v.",
+      "z": "掉落；送一下",
+      "e": "Can you drop me here?",
+      "ez": "能在这儿放我下来吗？"
+    },
+    {
+      "w": "join",
+      "i": "/dʒɔɪn/",
+      "p": "v.",
+      "z": "加入",
+      "e": "Join us for dinner.",
+      "ez": "跟我们一起吃饭吧。"
+    },
+    {
+      "w": "mind",
+      "i": "/maɪnd/",
+      "p": "n.",
+      "z": "想法；头脑",
+      "e": "Never mind, it wasn't important.",
+      "ez": "算了，不重要。"
+    },
+    {
+      "w": "school",
+      "i": "/skuːl/",
+      "p": "n.",
+      "z": "学校",
+      "e": "I'm at school until five today.",
+      "ez": "我今天在学校待到五点。"
+    },
+    {
+      "w": "office",
+      "i": "/ˈɔːfɪs/",
+      "p": "n.",
+      "z": "办公室",
+      "e": "I'm at the office.",
+      "ez": "我在办公室。"
+    },
+    {
+      "w": "company",
+      "i": "/ˈkʌmpəni/",
+      "p": "n.",
+      "z": "公司",
+      "e": "Which company do you work for?",
+      "ez": "你在哪家公司上班？"
+    },
+    {
+      "w": "meeting",
+      "i": "/ˈmiːtɪŋ/",
+      "p": "n.",
+      "z": "会议",
+      "e": "I have a meeting at ten.",
+      "ez": "我十点有个会。"
+    },
+    {
+      "w": "city",
+      "i": "/ˈsɪti/",
+      "p": "n.",
+      "z": "城市",
+      "e": "I love this city.",
+      "ez": "我喜欢这座城市。"
+    },
+    {
+      "w": "country",
+      "i": "/ˈkʌntri/",
+      "p": "n.",
+      "z": "国家；乡村",
+      "e": "Which country are you from?",
+      "ez": "你来自哪个国家？"
+    },
+    {
+      "w": "world",
+      "i": "/wɜːrld/",
+      "p": "n.",
+      "z": "世界",
+      "e": "It's a small world after all.",
+      "ez": "这世界真小。"
+    },
+    {
+      "w": "story",
+      "i": "/ˈstɔːri/",
+      "p": "n.",
+      "z": "故事",
+      "e": "Long story, I'll tell you later.",
+      "ez": "说来话长，我以后告诉你。"
+    },
+    {
+      "w": "life",
+      "i": "/laɪf/",
+      "p": "n.",
+      "z": "生活；生命",
+      "e": "That's life, we just move on.",
+      "ez": "生活就是这样，我们只能往前看。"
+    },
+    {
+      "w": "health",
+      "i": "/helθ/",
+      "p": "n.",
+      "z": "健康",
+      "e": "Health comes first, work can wait.",
+      "ez": "健康第一，工作可以等。"
+    },
+    {
+      "w": "sport",
+      "i": "/spɔːrt/",
+      "p": "n.",
+      "z": "运动",
+      "e": "What sport do you play on weekends?",
+      "ez": "你周末做什么运动？"
+    },
+    {
+      "w": "music",
+      "i": "/ˈmjuːzɪk/",
+      "p": "n.",
+      "z": "音乐",
+      "e": "I like pop music.",
+      "ez": "我喜欢流行音乐。"
+    },
+    {
+      "w": "movie",
+      "i": "/ˈmuːvi/",
+      "p": "n.",
+      "z": "电影",
+      "e": "Let's watch a movie.",
+      "ez": "我们看个电影吧。"
+    },
+    {
+      "w": "game",
+      "i": "/ɡeɪm/",
+      "p": "n.",
+      "z": "游戏；比赛",
+      "e": "Good game, you played really well.",
+      "ez": "好比赛，你打得真好。"
+    },
+    {
+      "w": "party",
+      "i": "/ˈpɑːrti/",
+      "p": "n.",
+      "z": "聚会",
+      "e": "Are you coming to the party?",
+      "ez": "你来参加聚会吗？"
+    },
+    {
+      "w": "holiday",
+      "i": "/ˈhɑːlədeɪ/",
+      "p": "n.",
+      "z": "假期",
+      "e": "Enjoy your holiday and rest well.",
+      "ez": "假期愉快，好好休息。"
+    },
+    {
+      "w": "weekend",
+      "i": "/ˈwiːkend/",
+      "p": "n.",
+      "z": "周末",
+      "e": "Have a good weekend.",
+      "ez": "周末愉快。"
+    },
+    {
+      "w": "birthday",
+      "i": "/ˈbɜːrθdeɪ/",
+      "p": "n.",
+      "z": "生日",
+      "e": "Happy birthday, this gift is for you.",
+      "ez": "生日快乐，这个礼物给你。"
+    },
+    {
+      "w": "gift",
+      "i": "/ɡɪft/",
+      "p": "n.",
+      "z": "礼物",
+      "e": "A small gift for you.",
+      "ez": "给你个小礼物。"
+    },
+    {
+      "w": "address",
+      "i": "/əˈdres/",
+      "p": "n.",
+      "z": "地址",
+      "e": "What's the address of the restaurant?",
+      "ez": "那家餐厅的地址是什么？"
+    },
+    {
+      "w": "message",
+      "i": "/ˈmesɪdʒ/",
+      "p": "n.",
+      "z": "消息；留言",
+      "e": "I got your message.",
+      "ez": "我收到你的消息了。"
+    },
+    {
+      "w": "news",
+      "i": "/nuːz/",
+      "p": "n.",
+      "z": "消息；新闻",
+      "e": "No news is good news.",
+      "ez": "没消息就是好消息。"
+    },
+    {
+      "w": "information",
+      "i": "/ˌɪnfərˈmeɪʃn/",
+      "p": "n.",
+      "z": "信息",
+      "e": "Thanks for the information.",
+      "ez": "谢谢提供信息。"
+    },
+    {
+      "w": "advice",
+      "i": "/ədˈvaɪs/",
+      "p": "n.",
+      "z": "建议",
+      "e": "Thanks for the advice.",
+      "ez": "谢谢你的建议。"
+    },
+    {
+      "w": "experience",
+      "i": "/ɪkˈspɪriəns/",
+      "p": "n.",
+      "z": "经验；经历",
+      "e": "It was a great experience.",
+      "ez": "那是一次很棒的经历。"
+    },
+    {
+      "w": "chance",
+      "i": "/tʃæns/",
+      "p": "n.",
+      "z": "机会",
+      "e": "Give me a chance.",
+      "ez": "给我个机会。"
+    },
+    {
+      "w": "choice",
+      "i": "/tʃɔɪs/",
+      "p": "n.",
+      "z": "选择",
+      "e": "It's your choice, I won't push.",
+      "ez": "这是你的选择，我不强求。"
+    },
+    {
+      "w": "mistake",
+      "i": "/mɪˈsteɪk/",
+      "p": "n.",
+      "z": "错误",
+      "e": "It was my mistake.",
+      "ez": "是我的错。"
+    },
+    {
+      "w": "difference",
+      "i": "/ˈdɪfrəns/",
+      "p": "n.",
+      "z": "差别",
+      "e": "It makes no difference.",
+      "ez": "没什么区别。"
+    },
+    {
+      "w": "trouble",
+      "i": "/ˈtrʌbl/",
+      "p": "n.",
+      "z": "麻烦",
+      "e": "Sorry for the trouble.",
+      "ez": "抱歉添麻烦了。"
+    },
+    {
+      "w": "luck",
+      "i": "/lʌk/",
+      "p": "n.",
+      "z": "运气",
+      "e": "Good luck with your interview tomorrow.",
+      "ez": "祝你明天面试顺利。"
+    },
+    {
+      "w": "beautiful",
+      "i": "/ˈbjuːtɪfl/",
+      "p": "adj.",
+      "z": "美丽的",
+      "e": "What a beautiful day.",
+      "ez": "多好的一天。"
+    },
+    {
+      "w": "quiet",
+      "i": "/ˈkwaɪət/",
+      "p": "adj.",
+      "z": "安静的",
+      "e": "Could you be quiet?",
+      "ez": "能安静点吗？"
+    },
+    {
+      "w": "safe",
+      "i": "/seɪf/",
+      "p": "adj.",
+      "z": "安全的",
+      "e": "Is it safe here?",
+      "ez": "这安全吗？"
+    },
+    {
+      "w": "dangerous",
+      "i": "/ˈdeɪndʒərəs/",
+      "p": "adj.",
+      "z": "危险的",
+      "e": "That's dangerous, don't try it alone.",
+      "ez": "那很危险，别一个人试。"
+    },
+    {
+      "w": "clean",
+      "i": "/kliːn/",
+      "p": "v./adj.",
+      "z": "干净的",
+      "e": "The room is clean.",
+      "ez": "房间很干净。"
+    },
+    {
+      "w": "dirty",
+      "i": "/ˈdɜːrti/",
+      "p": "adj.",
+      "z": "脏的",
+      "e": "My hands are dirty.",
+      "ez": "我手脏。"
+    },
+    {
+      "w": "full",
+      "i": "/fʊl/",
+      "p": "adj.",
+      "z": "满的；吃饱的",
+      "e": "I'm full, thanks, it was delicious.",
+      "ez": "我吃饱了，谢谢，很好吃。"
+    },
+    {
+      "w": "empty",
+      "i": "/ˈempti/",
+      "p": "adj.",
+      "z": "空的",
+      "e": "The street is empty.",
+      "ez": "街上空空的。"
+    },
+    {
+      "w": "strong",
+      "i": "/strɔːŋ/",
+      "p": "adj.",
+      "z": "强壮的；浓的",
+      "e": "That's strong coffee, be careful.",
+      "ez": "这咖啡很浓，小心点。"
+    },
+    {
+      "w": "funny",
+      "i": "/ˈfʌni/",
+      "p": "adj.",
+      "z": "好笑的",
+      "e": "You're funny, I like your jokes.",
+      "ez": "你真逗，我喜欢你的笑话。"
+    },
+    {
+      "w": "serious",
+      "i": "/ˈsɪriəs/",
+      "p": "adj.",
+      "z": "严肃的；认真的",
+      "e": "Are you serious about moving abroad?",
+      "ez": "你说要出国是认真的吗？"
+    },
+    {
+      "w": "polite",
+      "i": "/pəˈlaɪt/",
+      "p": "adj.",
+      "z": "礼貌的",
+      "e": "He's very polite to everyone here.",
+      "ez": "他对这里每个人都很礼貌。"
+    },
+    {
+      "w": "careful",
+      "i": "/ˈkerfl/",
+      "p": "adj.",
+      "z": "小心的",
+      "e": "Be careful, the floor is wet.",
+      "ez": "小心，地板是湿的。"
+    },
+    {
+      "w": "kind",
+      "i": "/kaɪnd/",
+      "p": "adj.",
+      "z": "友善的；种类",
+      "e": "That's so kind of you.",
+      "ez": "你真是太好了。"
+    },
+    {
+      "w": "friendly",
+      "i": "/ˈfrendli/",
+      "p": "adj.",
+      "z": "友好的",
+      "e": "People here are friendly.",
+      "ez": "这儿的人很友好。"
+    },
+    {
+      "w": "strange",
+      "i": "/streɪndʒ/",
+      "p": "adj.",
+      "z": "奇怪的",
+      "e": "That's strange, the door was locked.",
+      "ez": "奇怪，门本来是锁着的。"
+    },
+    {
+      "w": "possible",
+      "i": "/ˈpɑːsəbl/",
+      "p": "adj.",
+      "z": "可能的",
+      "e": "Is it possible to change the date?",
+      "ez": "有可能改日期吗？"
+    },
+    {
+      "w": "difficult",
+      "i": "/ˈdɪfɪkəlt/",
+      "p": "adj.",
+      "z": "困难的",
+      "e": "It's a bit difficult.",
+      "ez": "有点难。"
+    },
+    {
+      "w": "comfortable",
+      "i": "/ˈkʌmftəbl/",
+      "p": "adj.",
+      "z": "舒服的",
+      "e": "Make yourself comfortable, I'll get tea.",
+      "ez": "随便坐，我去倒茶。"
+    },
+    {
+      "w": "convenient",
+      "i": "/kənˈviːniənt/",
+      "p": "adj.",
+      "z": "方便的",
+      "e": "Is tomorrow morning convenient for you?",
+      "ez": "明天上午你方便吗？"
+    },
+    {
+      "w": "delicious",
+      "i": "/dɪˈlɪʃəs/",
+      "p": "adj.",
+      "z": "好吃的",
+      "e": "This soup is delicious, what's in it?",
+      "ez": "这汤真好喝，里面放了什么？"
+    },
+    {
+      "w": "amazing",
+      "i": "/əˈmeɪzɪŋ/",
+      "p": "adj.",
+      "z": "惊人的；太棒了",
+      "e": "That's amazing, how did you do it?",
+      "ez": "太厉害了，你怎么做到的？"
+    },
+    {
+      "w": "boring",
+      "i": "/ˈbɔːrɪŋ/",
+      "p": "adj.",
+      "z": "无聊的",
+      "e": "The movie was boring.",
+      "ez": "电影很无聊。"
+    },
+    {
+      "w": "interesting",
+      "i": "/ˈɪntrəstɪŋ/",
+      "p": "adj.",
+      "z": "有趣的",
+      "e": "That's interesting, tell me more.",
+      "ez": "有意思，再多说点。"
+    },
+    {
+      "w": "popular",
+      "i": "/ˈpɑːpjələr/",
+      "p": "adj.",
+      "z": "受欢迎的",
+      "e": "It's very popular here.",
+      "ez": "这儿很受欢迎。"
+    },
+    {
+      "w": "famous",
+      "i": "/ˈfeɪməs/",
+      "p": "adj.",
+      "z": "有名的",
+      "e": "This place is famous.",
+      "ez": "这地方很有名。"
+    },
+    {
+      "w": "rich",
+      "i": "/rɪtʃ/",
+      "p": "adj.",
+      "z": "富有的；浓郁的",
+      "e": "He's rich but he never shows off.",
+      "ez": "他很有钱，但从不炫耀。"
+    },
+    {
+      "w": "healthy",
+      "i": "/ˈhelθi/",
+      "p": "adj.",
+      "z": "健康的",
+      "e": "Eat healthy food and sleep more.",
+      "ez": "吃点健康的食物，多睡觉。"
+    },
+    {
+      "w": "sick",
+      "i": "/sɪk/",
+      "p": "adj.",
+      "z": "生病的",
+      "e": "I feel sick, I'll stay home today.",
+      "ez": "我不舒服，今天待在家。"
+    },
+    {
+      "w": "heavy",
+      "i": "/ˈhevi/",
+      "p": "adj.",
+      "z": "重的",
+      "e": "This bag is heavy.",
+      "ez": "这包很重。"
+    },
+    {
+      "w": "light",
+      "i": "/laɪt/",
+      "p": "n./adj.",
+      "z": "轻的；浅的",
+      "e": "It's very light, you can carry it.",
+      "ez": "它很轻，你拿得动。"
+    },
+    {
+      "w": "add",
+      "i": "/æd/",
+      "p": "v.",
+      "z": "添加；加起来",
+      "e": "Add some salt to the soup.",
+      "ez": "往汤里加点盐。"
+    },
+    {
+      "w": "admit",
+      "i": "/ədˈmɪt/",
+      "p": "v.",
+      "z": "承认；允许进入",
+      "e": "I admit I was wrong about it.",
+      "ez": "我承认这事我错了。"
+    },
+    {
+      "w": "afford",
+      "i": "/əˈfɔːrd/",
+      "p": "v.",
+      "z": "负担得起",
+      "e": "We can't afford a new car now.",
+      "ez": "我们现在买不起新车。"
+    },
+    {
+      "w": "aim",
+      "i": "/eɪm/",
+      "p": "v.",
+      "z": "瞄准；目标在于",
+      "e": "We aim to finish the work by Friday.",
+      "ez": "我们打算周五前完成工作。"
+    },
+    {
+      "w": "answer",
+      "i": "/ˈænsər/",
+      "p": "n./v.",
+      "z": "回答；接（电话）",
+      "e": "Please answer my question honestly.",
+      "ez": "请诚实回答我的问题。"
+    },
+    {
+      "w": "appear",
+      "i": "/əˈpɪr/",
+      "p": "v.",
+      "z": "出现；似乎",
+      "e": "A man appeared at the door suddenly.",
+      "ez": "一个男人突然出现在门口。"
+    },
+    {
+      "w": "apply",
+      "i": "/əˈplaɪ/",
+      "p": "v.",
+      "z": "申请；适用于",
+      "e": "I want to apply for that job.",
+      "ez": "我想申请那份工作。"
+    },
+    {
+      "w": "arrive",
+      "i": "/əˈraɪv/",
+      "p": "v.",
+      "z": "到达",
+      "e": "We arrive at the station at nine.",
+      "ez": "我们九点到车站。"
+    },
+    {
+      "w": "attack",
+      "i": "/əˈtæk/",
+      "p": "v.",
+      "z": "攻击；发作",
+      "e": "The dog may attack if you run.",
+      "ez": "你要是跑，狗可能会攻击。"
+    },
+    {
+      "w": "attempt",
+      "i": "/əˈtempt/",
+      "p": "v.",
+      "z": "尝试（较正式）",
+      "e": "He attempted to open the locked door.",
+      "ez": "他试图打开那扇锁着的门。"
+    },
+    {
+      "w": "attract",
+      "i": "/əˈtrækt/",
+      "p": "v.",
+      "z": "吸引",
+      "e": "The show attracts many young people.",
+      "ez": "这个节目吸引了很多年轻人。"
+    },
+    {
+      "w": "bake",
+      "i": "/beɪk/",
+      "p": "v.",
+      "z": "烤（面包、蛋糕）",
+      "e": "My mother bakes bread every Sunday.",
+      "ez": "我妈妈每周日烤面包。"
+    },
+    {
+      "w": "beat",
+      "i": "/biːt/",
+      "p": "v.",
+      "z": "打败；敲打",
+      "e": "Our team beat them three to one.",
+      "ez": "我们队三比一赢了他们。"
+    },
+    {
+      "w": "believe",
+      "i": "/bɪˈliːv/",
+      "p": "v.",
+      "z": "相信",
+      "e": "I believe he is telling the truth.",
+      "ez": "我相信他说的是实话。"
+    },
+    {
+      "w": "belong",
+      "i": "/bɪˈlɔːŋ/",
+      "p": "v.",
+      "z": "属于（to）",
+      "e": "This book belongs to my sister.",
+      "ez": "这本书是我妹妹的。"
+    },
+    {
+      "w": "blame",
+      "i": "/bleɪm/",
+      "p": "v.",
+      "z": "责备；归咎",
+      "e": "Don't blame me for the mistake.",
+      "ez": "别把这个错怪到我头上。"
+    },
+    {
+      "w": "boil",
+      "i": "/bɔɪl/",
+      "p": "v.",
+      "z": "煮沸；烧开",
+      "e": "Boil the water before you drink it.",
+      "ez": "水烧开了再喝。"
+    },
+    {
+      "w": "bother",
+      "i": "/ˈbɑːðər/",
+      "p": "v.",
+      "z": "打扰；费心",
+      "e": "Sorry to bother you at this hour.",
+      "ez": "这个点打扰你真抱歉。"
+    },
+    {
+      "w": "breathe",
+      "i": "/briːð/",
+      "p": "v.",
+      "z": "呼吸",
+      "e": "Breathe slowly and try to relax.",
+      "ez": "慢慢呼吸，试着放松。"
+    },
+    {
+      "w": "brush",
+      "i": "/brʌʃ/",
+      "p": "v.",
+      "z": "刷",
+      "e": "I brush my teeth twice a day.",
+      "ez": "我一天刷两次牙。"
+    },
+    {
+      "w": "burn",
+      "i": "/bɜːrn/",
+      "p": "v.",
+      "z": "燃烧；烧焦",
+      "e": "Be careful not to burn the rice.",
+      "ez": "小心别把米饭烧糊了。"
+    },
+    {
+      "w": "carry",
+      "i": "/ˈkæri/",
+      "p": "v.",
+      "z": "携带；搬",
+      "e": "Can you carry this box upstairs?",
+      "ez": "你能把这个箱子搬上楼吗？"
+    },
+    {
+      "w": "cause",
+      "i": "/kɔːz/",
+      "p": "v.",
+      "z": "导致；引起",
+      "e": "Heavy rain caused the delay.",
+      "ez": "大雨造成了延误。"
+    },
+    {
+      "w": "celebrate",
+      "i": "/ˈselɪbreɪt/",
+      "p": "v.",
+      "z": "庆祝",
+      "e": "We celebrate her birthday at home.",
+      "ez": "我们在家给她过生日。"
+    },
+    {
+      "w": "challenge",
+      "i": "/ˈtʃælɪndʒ/",
+      "p": "v.",
+      "z": "挑战；质疑",
+      "e": "This job challenges me every day.",
+      "ez": "这份工作每天在挑战我。"
+    },
+    {
+      "w": "charge",
+      "i": "/tʃɑːrdʒ/",
+      "p": "v.",
+      "z": "收费；充电",
+      "e": "They charge ten yuan for delivery.",
+      "ez": "他们收十块钱运费。"
+    },
+    {
+      "w": "cheat",
+      "i": "/tʃiːt/",
+      "p": "v.",
+      "z": "作弊；欺骗",
+      "e": "Never cheat in an exam.",
+      "ez": "考试绝不能作弊。"
+    },
+    {
+      "w": "cheer",
+      "i": "/tʃɪr/",
+      "p": "v.",
+      "z": "欢呼；使振奋",
+      "e": "The crowd cheered when he scored.",
+      "ez": "他进球时观众欢呼起来。"
+    },
+    {
+      "w": "climb",
+      "i": "/klaɪm/",
+      "p": "v.",
+      "z": "爬；攀登",
+      "e": "We climbed the hill before sunrise.",
+      "ez": "我们在日出前爬上了山。"
+    },
+    {
+      "w": "collect",
+      "i": "/kəˈlekt/",
+      "p": "v.",
+      "z": "收集；收取",
+      "e": "He collects old train tickets.",
+      "ez": "他收集旧火车票。"
+    },
+    {
+      "w": "combine",
+      "i": "/kəmˈbaɪn/",
+      "p": "v.",
+      "z": "结合；合并",
+      "e": "Combine the two lists into one.",
+      "ez": "把这两份名单合成一份。"
+    },
+    {
+      "w": "compete",
+      "i": "/kəmˈpiːt/",
+      "p": "v.",
+      "z": "竞争；比赛",
+      "e": "Ten teams compete for the prize.",
+      "ez": "十支队伍争夺这个奖。"
+    },
+    {
+      "w": "complete",
+      "i": "/kəmˈpliːt/",
+      "p": "v.",
+      "z": "完成",
+      "e": "Please complete the form in black ink.",
+      "ez": "请用黑笔填完这张表。"
+    },
+    {
+      "w": "concentrate",
+      "i": "/ˈkɑːnsntreɪt/",
+      "p": "v.",
+      "z": "集中（注意力）",
+      "e": "I can't concentrate with that noise.",
+      "ez": "那么吵我没法集中注意力。"
+    },
+    {
+      "w": "connect",
+      "i": "/kəˈnekt/",
+      "p": "v.",
+      "z": "连接；联系",
+      "e": "Connect the phone to the wifi first.",
+      "ez": "先把手机连上无线网。"
+    },
+    {
+      "w": "contain",
+      "i": "/kənˈteɪn/",
+      "p": "v.",
+      "z": "包含；含有",
+      "e": "This drink contains too much sugar.",
+      "ez": "这饮料含糖太多了。"
+    },
+    {
+      "w": "copy",
+      "i": "/ˈkɑːpi/",
+      "p": "v.",
+      "z": "复制；抄写",
+      "e": "Copy these notes before Friday.",
+      "ez": "周五前把这些笔记复印一下。"
+    },
+    {
+      "w": "cost",
+      "i": "/kɔːst/",
+      "p": "v.",
+      "z": "花费（钱）",
+      "e": "The tickets cost fifty yuan each.",
+      "ez": "每张票五十块。"
+    },
+    {
+      "w": "cough",
+      "i": "/kɔːf/",
+      "p": "v.",
+      "z": "咳嗽",
+      "e": "He coughed all night and couldn't sleep.",
+      "ez": "他咳了一晚上，睡不着。"
+    },
+    {
+      "w": "cross",
+      "i": "/krɔːs/",
+      "p": "v.",
+      "z": "穿过；越过",
+      "e": "Cross the street at the light.",
+      "ez": "在红绿灯那儿过马路。"
+    },
+    {
+      "w": "cry",
+      "i": "/kraɪ/",
+      "p": "v.",
+      "z": "哭；喊叫",
+      "e": "The baby cried when she left.",
+      "ez": "她走的时候孩子哭了。"
+    },
+    {
+      "w": "cut",
+      "i": "/kʌt/",
+      "p": "v.",
+      "z": "切；削减",
+      "e": "Cut the cake into eight pieces.",
+      "ez": "把蛋糕切成八块。"
+    },
+    {
+      "w": "damage",
+      "i": "/ˈdæmɪdʒ/",
+      "p": "v.",
+      "z": "损坏",
+      "e": "The rain damaged the wooden floor.",
+      "ez": "雨把木地板泡坏了。"
+    },
+    {
+      "w": "dance",
+      "i": "/dæns/",
+      "p": "v.",
+      "z": "跳舞",
+      "e": "They danced until midnight.",
+      "ez": "他们跳舞跳到半夜。"
+    },
+    {
+      "w": "dare",
+      "i": "/der/",
+      "p": "v.",
+      "z": "敢",
+      "e": "I don't dare ask him again.",
+      "ez": "我不敢再问他了。"
+    },
+    {
+      "w": "defend",
+      "i": "/dɪˈfend/",
+      "p": "v.",
+      "z": "保卫；辩护",
+      "e": "He defended his idea in the meeting.",
+      "ez": "他在会上为自己的想法辩护。"
+    },
+    {
+      "w": "delay",
+      "i": "/dɪˈleɪ/",
+      "p": "v.",
+      "z": "推迟；延误",
+      "e": "They delayed the flight by two hours.",
+      "ez": "他们把航班延后了两小时。"
+    },
+    {
+      "w": "demand",
+      "i": "/dɪˈmænd/",
+      "p": "v.",
+      "z": "要求；需求",
+      "e": "The workers demand higher pay.",
+      "ez": "工人们要求提高工资。"
+    },
+    {
+      "w": "deny",
+      "i": "/dɪˈnaɪ/",
+      "p": "v.",
+      "z": "否认；拒绝给予",
+      "e": "He denied taking the money.",
+      "ez": "他否认拿了那笔钱。"
+    },
+    {
+      "w": "design",
+      "i": "/dɪˈzaɪn/",
+      "p": "v.",
+      "z": "设计",
+      "e": "She designed this room herself.",
+      "ez": "这个房间是她自己设计的。"
+    },
+    {
+      "w": "destroy",
+      "i": "/dɪˈstrɔɪ/",
+      "p": "v.",
+      "z": "摧毁；毁坏",
+      "e": "The fire destroyed the whole market.",
+      "ez": "大火烧毁了整个市场。"
+    },
+    {
+      "w": "die",
+      "i": "/daɪ/",
+      "p": "v.",
+      "z": "死；消失",
+      "e": "The old tree died last winter.",
+      "ez": "那棵老树去年冬天死了。"
+    },
+    {
+      "w": "discover",
+      "i": "/dɪˈskʌvər/",
+      "p": "v.",
+      "z": "发现",
+      "e": "I discovered a small cafe nearby.",
+      "ez": "我发现附近有家小咖啡馆。"
+    },
+    {
+      "w": "divide",
+      "i": "/dɪˈvaɪd/",
+      "p": "v.",
+      "z": "分开；划分",
+      "e": "Divide the class into four groups.",
+      "ez": "把全班分成四组。"
+    },
+    {
+      "w": "drag",
+      "i": "/dræɡ/",
+      "p": "v.",
+      "z": "拖；拽",
+      "e": "He dragged the box across the floor.",
+      "ez": "他把箱子从地板上拖过去。"
+    },
+    {
+      "w": "dress",
+      "i": "/dres/",
+      "p": "v.",
+      "z": "穿衣",
+      "e": "Dress warmly, it's cold outside.",
+      "ez": "穿暖点，外面冷。"
+    },
+    {
+      "w": "dry",
+      "i": "/draɪ/",
+      "p": "v.",
+      "z": "弄干；变干",
+      "e": "Dry your hands before you eat.",
+      "ez": "吃东西前把手擦干。"
+    },
+    {
+      "w": "enter",
+      "i": "/ˈentər/",
+      "p": "v.",
+      "z": "进入；输入",
+      "e": "Enter your name and click next.",
+      "ez": "输入你的名字然后点下一步。"
+    },
+    {
+      "w": "exercise",
+      "i": "/ˈeksərsaɪz/",
+      "p": "v.",
+      "z": "锻炼",
+      "e": "I exercise for thirty minutes daily.",
+      "ez": "我每天锻炼三十分钟。"
+    },
+    {
+      "w": "fill",
+      "i": "/fɪl/",
+      "p": "v.",
+      "z": "填满；装满",
+      "e": "Fill the bottle with warm water.",
+      "ez": "往瓶子里装满温水。"
+    },
+    {
+      "w": "finish",
+      "i": "/ˈfɪnɪʃ/",
+      "p": "v.",
+      "z": "完成；结束",
+      "e": "I finish work at six every day.",
+      "ez": "我每天六点下班。"
+    },
+    {
+      "w": "fit",
+      "i": "/fɪt/",
+      "p": "v.",
+      "z": "合身；适合",
+      "e": "This shirt doesn't fit me at all.",
+      "ez": "这件衬衫我穿着完全不合身。"
+    },
+    {
+      "w": "fly",
+      "i": "/flaɪ/",
+      "p": "v.",
+      "z": "飞；乘飞机",
+      "e": "We fly to Shanghai on Monday.",
+      "ez": "我们周一下上海。"
+    },
+    {
+      "w": "fold",
+      "i": "/foʊld/",
+      "p": "v.",
+      "z": "折叠",
+      "e": "Fold the paper into four parts.",
+      "ez": "把纸折成四份。"
+    },
+    {
+      "w": "greet",
+      "i": "/ɡriːt/",
+      "p": "v.",
+      "z": "问候；迎接",
+      "e": "She greeted us with a big smile.",
+      "ez": "她笑着迎接我们。"
+    },
+    {
+      "w": "hang",
+      "i": "/hæŋ/",
+      "p": "v.",
+      "z": "悬挂；挂",
+      "e": "Hang your coat behind the door.",
+      "ez": "把外套挂在门后。"
+    },
+    {
+      "w": "hit",
+      "i": "/hɪt/",
+      "p": "v.",
+      "z": "打；撞击",
+      "e": "The ball hit the window hard.",
+      "ez": "球重重地撞在窗户上。"
+    },
+    {
+      "w": "hop",
+      "i": "/hɑːp/",
+      "p": "v.",
+      "z": "单脚跳；蹦",
+      "e": "The rabbit hopped across the grass.",
+      "ez": "兔子蹦跳着穿过草地。"
+    },
+    {
+      "w": "hug",
+      "i": "/hʌɡ/",
+      "p": "v.",
+      "z": "拥抱",
+      "e": "She hugged her son at the airport.",
+      "ez": "她在机场抱住了儿子。"
+    },
+    {
+      "w": "hunt",
+      "i": "/hʌnt/",
+      "p": "v.",
+      "z": "打猎；搜寻",
+      "e": "I'm hunting for a cheap flat.",
+      "ez": "我在找便宜的房子。"
+    },
+    {
+      "w": "hurt",
+      "i": "/hɜːrt/",
+      "p": "v.",
+      "z": "疼；伤害",
+      "e": "My back hurts after the trip.",
+      "ez": "旅行之后我背疼。"
+    },
+    {
+      "w": "jump",
+      "i": "/dʒʌmp/",
+      "p": "v.",
+      "z": "跳",
+      "e": "The cat jumped onto the table.",
+      "ez": "猫跳上了桌子。"
+    },
+    {
+      "w": "kick",
+      "i": "/kɪk/",
+      "p": "v.",
+      "z": "踢",
+      "e": "He kicked the ball into the goal.",
+      "ez": "他把球踢进了球门。"
+    },
+    {
+      "w": "kill",
+      "i": "/kɪl/",
+      "p": "v.",
+      "z": "杀死；消磨（时间）",
+      "e": "We killed an hour at the airport.",
+      "ez": "我们在机场消磨了一小时。"
+    },
+    {
+      "w": "knock",
+      "i": "/nɑːk/",
+      "p": "v.",
+      "z": "敲；撞",
+      "e": "Someone knocked at the door twice.",
+      "ez": "有人敲了两下门。"
+    },
+    {
+      "w": "laugh",
+      "i": "/læf/",
+      "p": "v.",
+      "z": "笑",
+      "e": "Everyone laughed at his joke.",
+      "ez": "大家都被他的笑话逗笑了。"
+    },
+    {
+      "w": "lay",
+      "i": "/leɪ/",
+      "p": "v.",
+      "z": "放置；下（蛋）",
+      "e": "Lay the baby on the bed gently.",
+      "ez": "轻轻把宝宝放到床上。"
+    },
+    {
+      "w": "lift",
+      "i": "/lɪft/",
+      "p": "v.",
+      "z": "举起；抬起",
+      "e": "Can you lift this box for me?",
+      "ez": "你能帮我抬一下这个箱子吗？"
+    },
+    {
+      "w": "lock",
+      "i": "/lɑːk/",
+      "p": "v.",
+      "z": "锁上",
+      "e": "Don't forget to lock the door.",
+      "ez": "别忘了锁门。"
+    },
+    {
+      "w": "mix",
+      "i": "/mɪks/",
+      "p": "v.",
+      "z": "混合",
+      "e": "Mix the eggs with a little salt.",
+      "ez": "把鸡蛋和一点盐搅匀。"
+    },
+    {
+      "w": "nod",
+      "i": "/nɑːd/",
+      "p": "v.",
+      "z": "点头",
+      "e": "He nodded and said nothing.",
+      "ez": "他点了点头，什么也没说。"
+    },
+    {
+      "w": "pull",
+      "i": "/pʊl/",
+      "p": "v.",
+      "z": "拉；拖",
+      "e": "Pull the handle to open the door.",
+      "ez": "拉把手开门。"
+    },
+    {
+      "w": "push",
+      "i": "/pʊʃ/",
+      "p": "v.",
+      "z": "推",
+      "e": "Don't push, wait for your turn.",
+      "ez": "别挤，排队等。"
+    },
+    {
+      "w": "rest",
+      "i": "/rest/",
+      "p": "n./v.",
+      "z": "休息",
+      "e": "You should rest for a few days.",
+      "ez": "你应该休息几天。"
+    },
+    {
+      "w": "ride",
+      "i": "/raɪd/",
+      "p": "v.",
+      "z": "骑；乘",
+      "e": "I ride my bike to school.",
+      "ez": "我骑车上学。"
+    },
+    {
+      "w": "shake",
+      "i": "/ʃeɪk/",
+      "p": "v.",
+      "z": "摇；抖",
+      "e": "Shake the bottle before you open it.",
+      "ez": "打开前先摇一摇瓶子。"
+    },
+    {
+      "w": "shout",
+      "i": "/ʃaʊt/",
+      "p": "v.",
+      "z": "喊；叫",
+      "e": "Don't shout, I can hear you.",
+      "ez": "别喊，我听得见。"
+    },
+    {
+      "w": "adult",
+      "i": "/əˈdʌlt/",
+      "p": "n.",
+      "z": "成年人",
+      "e": "Every adult needs to sign the form.",
+      "ez": "每个成年人都要在这张表上签字。"
+    },
+    {
+      "w": "age",
+      "i": "/eɪdʒ/",
+      "p": "n.",
+      "z": "年龄；时代",
+      "e": "Children of his age love cartoons.",
+      "ez": "他这个年纪的孩子都爱看动画。"
+    },
+    {
+      "w": "air",
+      "i": "/er/",
+      "p": "n.",
+      "z": "空气",
+      "e": "The air here is clean in winter.",
+      "ez": "这里冬天空气很干净。"
+    },
+    {
+      "w": "airport",
+      "i": "/ˈerpɔːrt/",
+      "p": "n.",
+      "z": "机场",
+      "e": "I'll meet you at the airport.",
+      "ez": "我在机场接你。"
+    },
+    {
+      "w": "animal",
+      "i": "/ˈænɪml/",
+      "p": "n.",
+      "z": "动物",
+      "e": "Some animals sleep all through winter.",
+      "ez": "有些动物整个冬天都在睡。"
+    },
+    {
+      "w": "apartment",
+      "i": "/əˈpɑːrtmənt/",
+      "p": "n.",
+      "z": "公寓",
+      "e": "Her apartment is on the fifth floor.",
+      "ez": "她的公寓在五楼。"
+    },
+    {
+      "w": "area",
+      "i": "/ˈeriə/",
+      "p": "n.",
+      "z": "地区；面积",
+      "e": "This area is quiet at night.",
+      "ez": "这一带晚上很安静。"
+    },
+    {
+      "w": "art",
+      "i": "/ɑːrt/",
+      "p": "n.",
+      "z": "艺术",
+      "e": "She studies art at university.",
+      "ez": "她在大学学艺术。"
+    },
+    {
+      "w": "article",
+      "i": "/ˈɑːrtɪkl/",
+      "p": "n.",
+      "z": "文章；文章条",
+      "e": "I read an article about sleep.",
+      "ez": "我读了一篇关于睡眠的文章。"
+    },
+    {
+      "w": "baby",
+      "i": "/ˈbeɪbi/",
+      "p": "n.",
+      "z": "婴儿",
+      "e": "The baby slept for three hours.",
+      "ez": "婴儿睡了三个小时。"
+    },
+    {
+      "w": "bank",
+      "i": "/bæŋk/",
+      "p": "n.",
+      "z": "银行；河岸",
+      "e": "The bank opens at nine sharp.",
+      "ez": "银行九点整开门。"
+    },
+    {
+      "w": "bathroom",
+      "i": "/ˈbæθruːm/",
+      "p": "n.",
+      "z": "浴室；洗手间",
+      "e": "The bathroom is at the end.",
+      "ez": "洗手间在走廊尽头。"
+    },
+    {
+      "w": "beach",
+      "i": "/biːtʃ/",
+      "p": "n.",
+      "z": "海滩",
+      "e": "We walked along the beach at sunset.",
+      "ez": "日落时我们沿着海滩走。"
+    },
+    {
+      "w": "bed",
+      "i": "/bed/",
+      "p": "n.",
+      "z": "床",
+      "e": "Go to bed early tonight.",
+      "ez": "今晚早点睡。"
+    },
+    {
+      "w": "bill",
+      "i": "/bɪl/",
+      "p": "n.",
+      "z": "账单；钞票",
+      "e": "Could we have the bill, please?",
+      "ez": "可以给我们结账吗？"
+    },
+    {
+      "w": "bird",
+      "i": "/bɜːrd/",
+      "p": "n.",
+      "z": "鸟",
+      "e": "A bird flew in through the window.",
+      "ez": "一只鸟从窗户飞了进来。"
+    },
+    {
+      "w": "blood",
+      "i": "/blʌd/",
+      "p": "n.",
+      "z": "血",
+      "e": "He lost a lot of blood.",
+      "ez": "他失了很多血。"
+    },
+    {
+      "w": "boat",
+      "i": "/boʊt/",
+      "p": "n.",
+      "z": "船",
+      "e": "We took a boat across the river.",
+      "ez": "我们坐船过了河。"
+    },
+    {
+      "w": "body",
+      "i": "/ˈbɑːdi/",
+      "p": "n.",
+      "z": "身体",
+      "e": "Your body needs enough sleep.",
+      "ez": "你的身体需要充足的睡眠。"
+    },
+    {
+      "w": "bottle",
+      "i": "/ˈbɑːtl/",
+      "p": "n.",
+      "z": "瓶子",
+      "e": "Bring a bottle of water with you.",
+      "ez": "随身带一瓶水。"
+    },
+    {
+      "w": "box",
+      "i": "/bɑːks/",
+      "p": "n.",
+      "z": "盒子；箱子",
+      "e": "Put the papers in this box.",
+      "ez": "把文件放进这个盒子。"
+    },
+    {
+      "w": "boy",
+      "i": "/bɔɪ/",
+      "p": "n.",
+      "z": "男孩",
+      "e": "The boy next door plays the piano.",
+      "ez": "隔壁的男孩会弹钢琴。"
+    },
+    {
+      "w": "brain",
+      "i": "/breɪn/",
+      "p": "n.",
+      "z": "大脑",
+      "e": "The brain needs rest to work well.",
+      "ez": "大脑需要休息才能好好工作。"
+    },
+    {
+      "w": "bread",
+      "i": "/bred/",
+      "p": "n.",
+      "z": "面包",
+      "e": "I bought fresh bread this morning.",
+      "ez": "我今早买了新鲜面包。"
+    },
+    {
+      "w": "breakfast",
+      "i": "/ˈbrekfəst/",
+      "p": "n.",
+      "z": "早餐",
+      "e": "I skip breakfast on busy days.",
+      "ez": "忙的时候我不吃早饭。"
+    },
+    {
+      "w": "bridge",
+      "i": "/brɪdʒ/",
+      "p": "n.",
+      "z": "桥",
+      "e": "The bridge is closed for repairs.",
+      "ez": "这座桥因维修关闭了。"
+    },
+    {
+      "w": "brother",
+      "i": "/ˈbrʌðər/",
+      "p": "n.",
+      "z": "兄弟",
+      "e": "My brother works in a hospital.",
+      "ez": "我哥在医院工作。"
+    },
+    {
+      "w": "building",
+      "i": "/ˈbɪldɪŋ/",
+      "p": "n.",
+      "z": "建筑物",
+      "e": "That tall building is a hotel.",
+      "ez": "那栋高楼是家酒店。"
+    },
+    {
+      "w": "business",
+      "i": "/ˈbɪznəs/",
+      "p": "n.",
+      "z": "生意；事务",
+      "e": "He runs a small family business.",
+      "ez": "他经营一家小家族生意。"
+    },
+    {
+      "w": "camera",
+      "i": "/ˈkæmərə/",
+      "p": "n.",
+      "z": "照相机",
+      "e": "My camera broke during the trip.",
+      "ez": "我的相机在旅行中坏了。"
+    },
+    {
+      "w": "card",
+      "i": "/kɑːrd/",
+      "p": "n.",
+      "z": "卡片；银行卡",
+      "e": "Can I pay by card here?",
+      "ez": "这里能刷卡吗？"
+    },
+    {
+      "w": "case",
+      "i": "/keɪs/",
+      "p": "n.",
+      "z": "情况；案例；箱子",
+      "e": "In that case, we should wait.",
+      "ez": "那样的话我们就该等。"
+    },
+    {
+      "w": "cat",
+      "i": "/kæt/",
+      "p": "n.",
+      "z": "猫",
+      "e": "The cat sleeps on the sofa all day.",
+      "ez": "那只猫整天睡在沙发上。"
+    },
+    {
+      "w": "center",
+      "i": "/ˈsentər/",
+      "p": "n.",
+      "z": "中心；中央",
+      "e": "The shop is in the city center.",
+      "ez": "那家店在市中心。"
+    },
+    {
+      "w": "chair",
+      "i": "/tʃer/",
+      "p": "n.",
+      "z": "椅子",
+      "e": "Please take a chair and sit down.",
+      "ez": "请拿把椅子坐下。"
+    },
+    {
+      "w": "cheese",
+      "i": "/tʃiːz/",
+      "p": "n.",
+      "z": "奶酪",
+      "e": "Add some cheese on top of it.",
+      "ez": "在上面加些奶酪。"
+    },
+    {
+      "w": "chicken",
+      "i": "/ˈtʃɪkɪn/",
+      "p": "n.",
+      "z": "鸡；鸡肉",
+      "e": "We had chicken soup for dinner.",
+      "ez": "我们晚饭喝了鸡汤。"
+    },
+    {
+      "w": "child",
+      "i": "/tʃaɪld/",
+      "p": "n.",
+      "z": "孩子",
+      "e": "Every child needs someone to talk to.",
+      "ez": "每个孩子都需要有人能说说话。"
+    },
+    {
+      "w": "chocolate",
+      "i": "/ˈtʃɑːklət/",
+      "p": "n.",
+      "z": "巧克力",
+      "e": "She gave me a box of chocolate.",
+      "ez": "她给了我一盒巧克力。"
+    },
+    {
+      "w": "class",
+      "i": "/klæs/",
+      "p": "n.",
+      "z": "班级；课",
+      "e": "Our class starts at eight thirty.",
+      "ez": "我们八点半上课。"
+    },
+    {
+      "w": "clock",
+      "i": "/klɑːk/",
+      "p": "n.",
+      "z": "钟",
+      "e": "The clock on the wall is slow.",
+      "ez": "墙上的钟慢了。"
+    },
+    {
+      "w": "clothes",
+      "i": "/kloʊðz/",
+      "p": "n.",
+      "z": "衣服",
+      "e": "Pack some warm clothes for the trip.",
+      "ez": "带几件厚衣服去旅行。"
+    },
+    {
+      "w": "cloud",
+      "i": "/klaʊd/",
+      "p": "n.",
+      "z": "云",
+      "e": "Dark clouds mean it will rain.",
+      "ez": "乌云意味着要下雨了。"
+    },
+    {
+      "w": "club",
+      "i": "/klʌb/",
+      "p": "n.",
+      "z": "俱乐部；社团",
+      "e": "I joined the reading club last month.",
+      "ez": "我上个月加入了读书社。"
+    },
+    {
+      "w": "coat",
+      "i": "/koʊt/",
+      "p": "n.",
+      "z": "外套",
+      "e": "Take a coat, it's windy outside.",
+      "ez": "带件外套，外面风大。"
+    },
+    {
+      "w": "coin",
+      "i": "/kɔɪn/",
+      "p": "n.",
+      "z": "硬币",
+      "e": "He dropped a coin under the table.",
+      "ez": "他把一枚硬币掉到桌子底下了。"
+    },
+    {
+      "w": "color",
+      "i": "/ˈkʌlər/",
+      "p": "n.",
+      "z": "颜色",
+      "e": "What color do you like best?",
+      "ez": "你最喜欢什么颜色？"
+    },
+    {
+      "w": "computer",
+      "i": "/kəmˈpjuːtər/",
+      "p": "n.",
+      "z": "电脑",
+      "e": "My computer is too slow to work.",
+      "ez": "我的电脑慢得没法用。"
+    },
+    {
+      "w": "corner",
+      "i": "/ˈkɔːrnər/",
+      "p": "n.",
+      "z": "角落；街角",
+      "e": "There's a shop on the corner.",
+      "ez": "街角有家店。"
+    },
+    {
+      "w": "cup",
+      "i": "/kʌp/",
+      "p": "n.",
+      "z": "杯子",
+      "e": "Give me a cup of hot tea.",
+      "ez": "给我一杯热茶。"
+    },
+    {
+      "w": "customer",
+      "i": "/ˈkʌstəmər/",
+      "p": "n.",
+      "z": "顾客",
+      "e": "The customer asked for a refund.",
+      "ez": "那位顾客要求退款。"
+    },
+    {
+      "w": "dad",
+      "i": "/dæd/",
+      "p": "n.",
+      "z": "爸爸",
+      "e": "My dad taught me to swim.",
+      "ez": "我爸教我游泳。"
+    },
+    {
+      "w": "daughter",
+      "i": "/ˈdɔːtər/",
+      "p": "n.",
+      "z": "女儿",
+      "e": "Their daughter is in middle school.",
+      "ez": "他们的女儿在上初中。"
+    },
+    {
+      "w": "doctor",
+      "i": "/ˈdɑːktər/",
+      "p": "n.",
+      "z": "医生",
+      "e": "You should see a doctor today.",
+      "ez": "你今天该去看医生。"
+    },
+    {
+      "w": "dog",
+      "i": "/dɔːɡ/",
+      "p": "n.",
+      "z": "狗",
+      "e": "The dog barked at the stranger.",
+      "ez": "狗对陌生人叫。"
+    },
+    {
+      "w": "dream",
+      "i": "/driːm/",
+      "p": "n.",
+      "z": "梦；梦想",
+      "e": "Her dream is to study abroad.",
+      "ez": "她的梦想是出国读书。"
+    },
+    {
+      "w": "ear",
+      "i": "/ɪr/",
+      "p": "n.",
+      "z": "耳朵",
+      "e": "He whispered in my ear.",
+      "ez": "他在我耳边小声说。"
+    },
+    {
+      "w": "earth",
+      "i": "/ɜːrθ/",
+      "p": "n.",
+      "z": "地球；泥土",
+      "e": "We only have one earth.",
+      "ez": "我们只有一个地球。"
+    },
+    {
+      "w": "egg",
+      "i": "/eɡ/",
+      "p": "n.",
+      "z": "蛋",
+      "e": "I eat an egg every morning.",
+      "ez": "我每天早上吃一个蛋。"
+    },
+    {
+      "w": "eye",
+      "i": "/aɪ/",
+      "p": "n.",
+      "z": "眼睛",
+      "e": "Close your eyes and count to ten.",
+      "ez": "闭上眼数到十。"
+    },
+    {
+      "w": "face",
+      "i": "/feɪs/",
+      "p": "n./v.",
+      "z": "脸",
+      "e": "She washed her face with cold water.",
+      "ez": "她用冷水洗了脸。"
+    },
+    {
+      "w": "farm",
+      "i": "/fɑːrm/",
+      "p": "n.",
+      "z": "农场",
+      "e": "His parents live on a farm.",
+      "ez": "他父母住在农场。"
+    },
+    {
+      "w": "father",
+      "i": "/ˈfɑːðər/",
+      "p": "n.",
+      "z": "父亲",
+      "e": "My father retired last year.",
+      "ez": "我爸去年退休了。"
+    },
+    {
+      "w": "finger",
+      "i": "/ˈfɪŋɡər/",
+      "p": "n.",
+      "z": "手指",
+      "e": "He cut his finger while cooking.",
+      "ez": "他做饭时切到了手指。"
+    },
+    {
+      "w": "fire",
+      "i": "/ˈfaɪər/",
+      "p": "n.",
+      "z": "火；火灾",
+      "e": "They sat around the fire and talked.",
+      "ez": "他们围坐在火边聊天。"
+    },
+    {
+      "w": "fish",
+      "i": "/fɪʃ/",
+      "p": "n.",
+      "z": "鱼",
+      "e": "We had fish for lunch today.",
+      "ez": "我们今天午饭吃鱼。"
+    },
+    {
+      "w": "floor",
+      "i": "/flɔːr/",
+      "p": "n.",
+      "z": "地板；楼层",
+      "e": "The keys fell on the floor.",
+      "ez": "钥匙掉在地上。"
+    },
+    {
+      "w": "flower",
+      "i": "/ˈflaʊər/",
+      "p": "n.",
+      "z": "花",
+      "e": "These flowers need water every day.",
+      "ez": "这些花每天都要浇水。"
+    },
+    {
+      "w": "foot",
+      "i": "/fʊt/",
+      "p": "n.",
+      "z": "脚；英尺",
+      "e": "My foot hurts from walking.",
+      "ez": "走路走得我脚疼。"
+    },
+    {
+      "w": "forest",
+      "i": "/ˈfɔːrɪst/",
+      "p": "n.",
+      "z": "森林",
+      "e": "We walked through the forest at dawn.",
+      "ez": "黎明时我们穿过了森林。"
+    },
+    {
+      "w": "fruit",
+      "i": "/fruːt/",
+      "p": "n.",
+      "z": "水果",
+      "e": "Eat more fruit and less sugar.",
+      "ez": "多吃水果，少吃糖。"
+    },
+    {
+      "w": "garden",
+      "i": "/ˈɡɑːrdn/",
+      "p": "n.",
+      "z": "花园",
+      "e": "She grows tomatoes in her garden.",
+      "ez": "她在花园里种西红柿。"
+    },
+    {
+      "w": "glass",
+      "i": "/ɡlæs/",
+      "p": "n.",
+      "z": "玻璃；玻璃杯",
+      "e": "Be careful, the glass is hot.",
+      "ez": "小心，杯子很烫。"
+    },
+    {
+      "w": "grandfather",
+      "i": "/ˈɡrænfɑːðər/",
+      "p": "n.",
+      "z": "祖父",
+      "e": "My grandfather tells great stories.",
+      "ez": "我爷爷很会讲故事。"
+    },
+    {
+      "w": "grass",
+      "i": "/ɡræs/",
+      "p": "n.",
+      "z": "草",
+      "e": "Don't walk on the grass here.",
+      "ez": "这里别踩草坪。"
+    },
+    {
+      "w": "group",
+      "i": "/ɡruːp/",
+      "p": "n.",
+      "z": "小组；群体",
+      "e": "Our group meets every Tuesday.",
+      "ez": "我们小组每周二碰面。"
+    },
+    {
+      "w": "guest",
+      "i": "/ɡest/",
+      "p": "n.",
+      "z": "客人",
+      "e": "We have two guests this weekend.",
+      "ez": "这个周末我们有两位客人。"
+    },
+    {
+      "w": "hair",
+      "i": "/her/",
+      "p": "n.",
+      "z": "头发",
+      "e": "She cut her hair very short.",
+      "ez": "她把头发剪得很短。"
+    },
+    {
+      "w": "hand",
+      "i": "/hænd/",
+      "p": "n.",
+      "z": "手",
+      "e": "Raise your hand if you know.",
+      "ez": "知道的话就举手。"
+    },
+    {
+      "w": "head",
+      "i": "/hed/",
+      "p": "n.",
+      "z": "头；负责人",
+      "e": "Turn your head slowly to the left.",
+      "ez": "把头慢慢向左转。"
+    },
+    {
+      "w": "heart",
+      "i": "/hɑːrt/",
+      "p": "n.",
+      "z": "心脏；内心",
+      "e": "Running is good for your heart.",
+      "ez": "跑步对心脏有好处。"
+    },
+    {
+      "w": "hill",
+      "i": "/hɪl/",
+      "p": "n.",
+      "z": "小山",
+      "e": "The school sits on a small hill.",
+      "ez": "学校坐落在一座小山上。"
+    },
+    {
+      "w": "hospital",
+      "i": "/ˈhɑːspɪtl/",
+      "p": "n.",
+      "z": "医院",
+      "e": "He was in hospital for a week.",
+      "ez": "他住院了一周。"
+    },
+    {
+      "w": "hotel",
+      "i": "/hoʊˈtel/",
+      "p": "n.",
+      "z": "酒店",
+      "e": "The hotel is near the station.",
+      "ez": "这家酒店离车站很近。"
+    },
+    {
+      "w": "island",
+      "i": "/ˈaɪlənd/",
+      "p": "n.",
+      "z": "岛",
+      "e": "They spent a week on the island.",
+      "ez": "他们在岛上待了一周。"
+    },
+    {
+      "w": "key",
+      "i": "/kiː/",
+      "p": "n.",
+      "z": "钥匙；关键",
+      "e": "I left my key in the office.",
+      "ez": "我把钥匙落在办公室了。"
+    },
+    {
+      "w": "kid",
+      "i": "/kɪd/",
+      "p": "n.",
+      "z": "小孩",
+      "e": "The kids are playing outside.",
+      "ez": "孩子们在外面玩。"
+    },
+    {
+      "w": "kitchen",
+      "i": "/ˈkɪtʃɪn/",
+      "p": "n.",
+      "z": "厨房",
+      "e": "The kitchen smells really good.",
+      "ez": "厨房里香味真不错。"
+    },
+    {
+      "w": "lake",
+      "i": "/leɪk/",
+      "p": "n.",
+      "z": "湖",
+      "e": "We walked around the lake slowly.",
+      "ez": "我们慢慢绕着湖走。"
+    },
+    {
+      "w": "lamp",
+      "i": "/læmp/",
+      "p": "n.",
+      "z": "台灯",
+      "e": "Turn on the lamp, it's dark.",
+      "ez": "开下灯，太暗了。"
+    },
+    {
+      "w": "leg",
+      "i": "/leɡ/",
+      "p": "n.",
+      "z": "腿",
+      "e": "My legs hurt after the long walk.",
+      "ez": "走太久我腿疼。"
+    },
+    {
+      "w": "letter",
+      "i": "/ˈletər/",
+      "p": "n.",
+      "z": "信；字母",
+      "e": "I wrote a letter to my teacher.",
+      "ez": "我给老师写了封信。"
+    },
+    {
+      "w": "library",
+      "i": "/ˈlaɪbreri/",
+      "p": "n.",
+      "z": "图书馆",
+      "e": "The library closes at nine.",
+      "ez": "图书馆九点关门。"
+    },
+    {
+      "w": "machine",
+      "i": "/məˈʃiːn/",
+      "p": "n.",
+      "z": "机器",
+      "e": "This machine makes coffee fast.",
+      "ez": "这台机器做咖啡很快。"
+    },
+    {
+      "w": "market",
+      "i": "/ˈmɑːrkɪt/",
+      "p": "n.",
+      "z": "市场",
+      "e": "She buys vegetables at the market.",
+      "ez": "她在市场买菜。"
+    },
+    {
+      "w": "meal",
+      "i": "/miːl/",
+      "p": "n.",
+      "z": "一餐",
+      "e": "We had a light meal at noon.",
+      "ez": "我们中午吃得比较简单。"
+    },
+    {
+      "w": "meat",
+      "i": "/miːt/",
+      "p": "n.",
+      "z": "肉",
+      "e": "He stopped eating meat last year.",
+      "ez": "他去年开始不吃肉了。"
+    },
+    {
+      "w": "medicine",
+      "i": "/ˈmedɪsn/",
+      "p": "n.",
+      "z": "药",
+      "e": "Take this medicine after each meal.",
+      "ez": "这药饭后吃。"
+    },
+    {
+      "w": "menu",
+      "i": "/ˈmenjuː/",
+      "p": "n.",
+      "z": "菜单",
+      "e": "Could I see the menu, please?",
+      "ez": "可以看一下菜单吗？"
+    },
+    {
+      "w": "milk",
+      "i": "/mɪlk/",
+      "p": "n.",
+      "z": "牛奶",
+      "e": "I drink milk before going to bed.",
+      "ez": "我睡前喝牛奶。"
+    },
+    {
+      "w": "moment",
+      "i": "/ˈmoʊmənt/",
+      "p": "n.",
+      "z": "片刻；时刻",
+      "e": "Wait a moment, he is coming.",
+      "ez": "等一下，他就来。"
+    },
+    {
+      "w": "mountain",
+      "i": "/ˈmaʊntn/",
+      "p": "n.",
+      "z": "山",
+      "e": "The mountain is covered with snow.",
+      "ez": "那座山上覆盖着雪。"
+    },
+    {
+      "w": "mouth",
+      "i": "/maʊθ/",
+      "p": "n.",
+      "z": "嘴",
+      "e": "Don't talk with your mouth full.",
+      "ez": "嘴里有东西时别说话。"
+    },
+    {
+      "w": "museum",
+      "i": "/mjuˈziːəm/",
+      "p": "n.",
+      "z": "博物馆",
+      "e": "The museum is free on Sundays.",
+      "ez": "博物馆周日免费。"
+    },
+    {
+      "w": "nature",
+      "i": "/ˈneɪtʃər/",
+      "p": "n.",
+      "z": "自然；本性",
+      "e": "Living close to nature calms me.",
+      "ez": "亲近自然让我平静。"
+    },
+    {
+      "w": "neck",
+      "i": "/nek/",
+      "p": "n.",
+      "z": "脖子",
+      "e": "My neck aches from sitting too long.",
+      "ez": "坐太久我脖子疼。"
+    },
+    {
+      "w": "neighbor",
+      "i": "/ˈneɪbər/",
+      "p": "n.",
+      "z": "邻居",
+      "e": "Our neighbor waters the plants daily.",
+      "ez": "我们邻居每天给植物浇水。"
+    },
+    {
+      "w": "nose",
+      "i": "/noʊz/",
+      "p": "n.",
+      "z": "鼻子",
+      "e": "My nose is blocked because of a cold.",
+      "ez": "我感冒鼻子不通。"
+    },
+    {
+      "w": "note",
+      "i": "/noʊt/",
+      "p": "n.",
+      "z": "笔记；便条",
+      "e": "I left a note on your desk.",
+      "ez": "我在你桌上留了张便条。"
+    },
+    {
+      "w": "ocean",
+      "i": "/ˈoʊʃn/",
+      "p": "n.",
+      "z": "海洋",
+      "e": "The ocean looks calm this morning.",
+      "ez": "今天早上海面看起来很平静。"
+    },
+    {
+      "w": "oil",
+      "i": "/ɔɪl/",
+      "p": "n.",
+      "z": "油",
+      "e": "Add a little oil to the pan.",
+      "ez": "锅里加点油。"
+    },
+    {
+      "w": "paper",
+      "i": "/ˈpeɪpər/",
+      "p": "n.",
+      "z": "纸；论文",
+      "e": "I need a piece of paper.",
+      "ez": "我需要一张纸。"
+    },
+    {
+      "w": "park",
+      "i": "/pɑːrk/",
+      "p": "n.",
+      "z": "公园",
+      "e": "We walk in the park after dinner.",
+      "ez": "晚饭后我们去公园散步。"
+    },
+    {
+      "w": "pen",
+      "i": "/pen/",
+      "p": "n.",
+      "z": "钢笔",
+      "e": "Can I borrow your pen for a minute?",
+      "ez": "能借你的笔用一下吗？"
+    },
+    {
+      "w": "picture",
+      "i": "/ˈpɪktʃər/",
+      "p": "n.",
+      "z": "图片；照片",
+      "e": "Send me a picture of the room.",
+      "ez": "把房间的照片发给我。"
+    },
+    {
+      "w": "piece",
+      "i": "/piːs/",
+      "p": "n.",
+      "z": "块；片；一件",
+      "e": "Give me a piece of that cake.",
+      "ez": "给我一块那个蛋糕。"
+    },
+    {
+      "w": "plane",
+      "i": "/pleɪn/",
+      "p": "n.",
+      "z": "飞机",
+      "e": "The plane leaves at seven sharp.",
+      "ez": "飞机七点整起飞。"
+    },
+    {
+      "w": "plant",
+      "i": "/plænt/",
+      "p": "n.",
+      "z": "植物；工厂",
+      "e": "This plant needs more sunlight.",
+      "ez": "这株植物需要更多阳光。"
+    },
+    {
+      "w": "plate",
+      "i": "/pleɪt/",
+      "p": "n.",
+      "z": "盘子",
+      "e": "Put the fish on a clean plate.",
+      "ez": "把鱼放到干净的盘子里。"
+    },
+    {
+      "w": "pocket",
+      "i": "/ˈpɑːkɪt/",
+      "p": "n.",
+      "z": "口袋",
+      "e": "My keys are in my coat pocket.",
+      "ez": "钥匙在我外套口袋里。"
+    },
+    {
+      "w": "point",
+      "i": "/pɔɪnt/",
+      "p": "n.",
+      "z": "点；要点",
+      "e": "That's a good point to remember.",
+      "ez": "那是个值得记住的要点。"
+    },
+    {
+      "w": "present",
+      "i": "/ˈpreznt/",
+      "p": "n.",
+      "z": "礼物；现在",
+      "e": "She gave me a present for my birthday.",
+      "ez": "她送了我一份生日礼物。"
+    },
+    {
+      "w": "rain",
+      "i": "/reɪn/",
+      "p": "n.",
+      "z": "雨",
+      "e": "The rain stopped before we left.",
+      "ez": "我们出发前雨停了。"
+    },
+    {
+      "w": "rice",
+      "i": "/raɪs/",
+      "p": "n.",
+      "z": "米饭；大米",
+      "e": "We eat rice almost every day.",
+      "ez": "我们几乎天天吃米饭。"
+    },
+    {
+      "w": "river",
+      "i": "/ˈrɪvər/",
+      "p": "n.",
+      "z": "河",
+      "e": "A small river runs behind the village.",
+      "ez": "村子后面有条小河。"
+    },
+    {
+      "w": "road",
+      "i": "/roʊd/",
+      "p": "n.",
+      "z": "路",
+      "e": "The road is wet after the rain.",
+      "ez": "雨后路上是湿的。"
+    },
+    {
+      "w": "rock",
+      "i": "/rɑːk/",
+      "p": "n.",
+      "z": "岩石；石头",
+      "e": "He sat on a rock by the sea.",
+      "ez": "他坐在海边的岩石上。"
+    },
+    {
+      "w": "roof",
+      "i": "/ruːf/",
+      "p": "n.",
+      "z": "屋顶",
+      "e": "The roof leaks when it rains.",
+      "ez": "下雨时屋顶会漏水。"
+    },
+    {
+      "w": "salt",
+      "i": "/sɔːlt/",
+      "p": "n.",
+      "z": "盐",
+      "e": "This soup needs a little salt.",
+      "ez": "这汤要再加点盐。"
+    },
+    {
+      "w": "sea",
+      "i": "/siː/",
+      "p": "n.",
+      "z": "海",
+      "e": "They sailed across the sea last summer.",
+      "ez": "他们去年夏天航海穿过了大海。"
+    },
+    {
+      "w": "seat",
+      "i": "/siːt/",
+      "p": "n.",
+      "z": "座位",
+      "e": "Is this seat taken?",
+      "ez": "这个位子有人吗？"
+    },
+    {
+      "w": "shop",
+      "i": "/ʃɑːp/",
+      "p": "n.",
+      "z": "商店",
+      "e": "There's a shop open all night.",
+      "ez": "有家店通宵开门。"
+    },
+    {
+      "w": "shoulder",
+      "i": "/ˈʃoʊldər/",
+      "p": "n.",
+      "z": "肩膀",
+      "e": "He carries a heavy bag on one shoulder.",
+      "ez": "他把重包挂在一边肩上。"
+    },
+    {
+      "w": "sister",
+      "i": "/ˈsɪstər/",
+      "p": "n.",
+      "z": "姐妹",
+      "e": "My sister is two years older.",
+      "ez": "我姐比我大两岁。"
+    },
+    {
+      "w": "sky",
+      "i": "/skaɪ/",
+      "p": "n.",
+      "z": "天空",
+      "e": "The sky turned red at sunset.",
+      "ez": "日落时天空变红了。"
+    },
+    {
+      "w": "snow",
+      "i": "/snoʊ/",
+      "p": "n.",
+      "z": "雪",
+      "e": "The snow covered the whole town.",
+      "ez": "雪覆盖了整个小镇。"
+    },
+    {
+      "w": "son",
+      "i": "/sʌn/",
+      "p": "n.",
+      "z": "儿子",
+      "e": "Their son studies in Beijing.",
+      "ez": "他们的儿子在北京上学。"
+    },
+    {
+      "w": "song",
+      "i": "/sɔːŋ/",
+      "p": "n.",
+      "z": "歌",
+      "e": "This song reminds me of school.",
+      "ez": "这首歌让我想起学校。"
+    },
+    {
+      "w": "soup",
+      "i": "/suːp/",
+      "p": "n.",
+      "z": "汤",
+      "e": "The soup is too hot to drink.",
+      "ez": "汤太烫了，喝不了。"
+    },
+    {
+      "w": "space",
+      "i": "/speɪs/",
+      "p": "n.",
+      "z": "空间；太空",
+      "e": "There isn't enough space for the desk.",
+      "ez": "没地方放这张桌子。"
+    },
+    {
+      "w": "star",
+      "i": "/stɑːr/",
+      "p": "n.",
+      "z": "星星；明星",
+      "e": "You can see many stars tonight.",
+      "ez": "今晚能看到很多星星。"
+    },
+    {
+      "w": "station",
+      "i": "/ˈsteɪʃn/",
+      "p": "n.",
+      "z": "车站",
+      "e": "I'll wait for you at the station.",
+      "ez": "我在车站等你。"
+    },
+    {
+      "w": "stone",
+      "i": "/stoʊn/",
+      "p": "n.",
+      "z": "石头",
+      "e": "He threw a stone into the water.",
+      "ez": "他往水里扔了块石头。"
+    },
+    {
+      "w": "street",
+      "i": "/striːt/",
+      "p": "n.",
+      "z": "街道",
+      "e": "The street is full of small shops.",
+      "ez": "这条街上全是小店。"
+    },
+    {
+      "w": "student",
+      "i": "/ˈstuːdnt/",
+      "p": "n.",
+      "z": "学生",
+      "e": "She is a student at that school.",
+      "ez": "她是那所学校的学生。"
+    },
+    {
+      "w": "summer",
+      "i": "/ˈsʌmər/",
+      "p": "n.",
+      "z": "夏天",
+      "e": "We stay home most of the summer.",
+      "ez": "夏天大部分时间我们待在家。"
+    },
+    {
+      "w": "sun",
+      "i": "/sʌn/",
+      "p": "n.",
+      "z": "太阳",
+      "e": "The sun came out after the rain.",
+      "ez": "雨后太阳出来了。"
+    },
+    {
+      "w": "table",
+      "i": "/ˈteɪbl/",
+      "p": "n.",
+      "z": "桌子；表格",
+      "e": "Put the dishes on the table.",
+      "ez": "把餐具放到桌上。"
+    },
+    {
+      "w": "teacher",
+      "i": "/ˈtiːtʃər/",
+      "p": "n.",
+      "z": "老师",
+      "e": "Our teacher explains things clearly.",
+      "ez": "我们老师讲得很清楚。"
+    },
+    {
+      "w": "team",
+      "i": "/tiːm/",
+      "p": "n.",
+      "z": "团队；队伍",
+      "e": "Our team won the match yesterday.",
+      "ez": "我们队昨天赢了比赛。"
+    },
+    {
+      "w": "television",
+      "i": "/ˈtelɪvɪʒn/",
+      "p": "n.",
+      "z": "电视",
+      "e": "He watches television after dinner.",
+      "ez": "他晚饭后看电视。"
+    },
+    {
+      "w": "temperature",
+      "i": "/ˈtemprətʃər/",
+      "p": "n.",
+      "z": "温度",
+      "e": "The temperature drops at night.",
+      "ez": "晚上温度会降。"
+    },
+    {
+      "w": "town",
+      "i": "/taʊn/",
+      "p": "n.",
+      "z": "城镇",
+      "e": "I grew up in a small town.",
+      "ez": "我在一个小镇长大。"
+    },
+    {
+      "w": "tree",
+      "i": "/triː/",
+      "p": "n.",
+      "z": "树",
+      "e": "A tall tree stands in front of the house.",
+      "ez": "房子前面有棵大树。"
+    },
+    {
+      "w": "village",
+      "i": "/ˈvɪlɪdʒ/",
+      "p": "n.",
+      "z": "村庄",
+      "e": "The village has only one road.",
+      "ez": "这个村子只有一条路。"
+    },
+    {
+      "w": "voice",
+      "i": "/vɔɪs/",
+      "p": "n.",
+      "z": "声音；嗓音",
+      "e": "Her voice sounds tired today.",
+      "ez": "她今天声音听起来很累。"
+    },
+    {
+      "w": "wall",
+      "i": "/wɔːl/",
+      "p": "n.",
+      "z": "墙",
+      "e": "There's a map on the wall.",
+      "ez": "墙上有一张地图。"
+    },
+    {
+      "w": "wind",
+      "i": "/wɪnd/",
+      "p": "n.",
+      "z": "风",
+      "e": "A cold wind blew all night.",
+      "ez": "整夜刮着冷风。"
+    },
+    {
+      "w": "window",
+      "i": "/ˈwɪndoʊ/",
+      "p": "n.",
+      "z": "窗户",
+      "e": "Could you close the window, please?",
+      "ez": "能把窗户关一下吗？"
+    },
+    {
+      "w": "winter",
+      "i": "/ˈwɪntər/",
+      "p": "n.",
+      "z": "冬天",
+      "e": "It snows a lot here in winter.",
+      "ez": "这里冬天雪很多。"
+    },
+    {
+      "w": "woman",
+      "i": "/ˈwʊmən/",
+      "p": "n.",
+      "z": "女人",
+      "e": "A woman asked about the price.",
+      "ez": "一个女人问了价格。"
+    },
+    {
+      "w": "word",
+      "i": "/wɜːrd/",
+      "p": "n.",
+      "z": "词；话",
+      "e": "I don't know this word.",
+      "ez": "我不认识这个词。"
+    },
+    {
+      "w": "worker",
+      "i": "/ˈwɜːrkər/",
+      "p": "n.",
+      "z": "工人",
+      "e": "The workers finished the road early.",
+      "ez": "工人们提前修完了路。"
+    },
+    {
+      "w": "writer",
+      "i": "/ˈraɪtər/",
+      "p": "n.",
+      "z": "作家",
+      "e": "She became a writer at thirty.",
+      "ez": "她三十岁成了作家。"
+    },
+    {
+      "w": "step",
+      "i": "/step/",
+      "p": "n.",
+      "z": "步骤；台阶",
+      "e": "The first step is to make a plan.",
+      "ez": "第一步是做个计划。"
+    },
+    {
+      "w": "task",
+      "i": "/tæsk/",
+      "p": "n.",
+      "z": "任务",
+      "e": "This task takes about two hours.",
+      "ez": "这项任务大约要两小时。"
+    },
+    {
+      "w": "topic",
+      "i": "/ˈtɑːpɪk/",
+      "p": "n.",
+      "z": "话题",
+      "e": "Let's change the topic, please.",
+      "ez": "我们换个话题吧。"
+    },
+    {
+      "w": "goal",
+      "i": "/ɡoʊl/",
+      "p": "n.",
+      "z": "目标；进球",
+      "e": "My goal is to speak fluently.",
+      "ez": "我的目标是把话说流利。"
+    },
+    {
+      "w": "level",
+      "i": "/ˈlevl/",
+      "p": "n.",
+      "z": "水平；层级",
+      "e": "His English level is quite good.",
+      "ez": "他的英语水平挺不错。"
+    },
+    {
+      "w": "rule",
+      "i": "/ruːl/",
+      "p": "n.",
+      "z": "规则",
+      "e": "Everyone must follow the same rule.",
+      "ez": "所有人都得遵守同一条规则。"
+    },
+    {
+      "w": "term",
+      "i": "/tɜːrm/",
+      "p": "n.",
+      "z": "学期；术语",
+      "e": "The new term starts next week.",
+      "ez": "新学期下周开始。"
+    },
+    {
+      "w": "type",
+      "i": "/taɪp/",
+      "p": "n.",
+      "z": "类型",
+      "e": "What type of music do you like?",
+      "ez": "你喜欢哪种类型的音乐？"
+    },
+    {
+      "w": "energy",
+      "i": "/ˈenərdʒi/",
+      "p": "n.",
+      "z": "能量；精力",
+      "e": "I have no energy after work.",
+      "ez": "下班后我一点精力都没有。"
+    },
+    {
+      "w": "example",
+      "i": "/ɪɡˈzæmpl/",
+      "p": "n.",
+      "z": "例子；榜样",
+      "e": "Give me an example of that.",
+      "ez": "给我举个那样的例子。"
+    },
+    {
+      "w": "future",
+      "i": "/ˈfjuːtʃər/",
+      "p": "n.",
+      "z": "未来",
+      "e": "Nobody knows the future for sure.",
+      "ez": "没人确切知道未来。"
+    },
+    {
+      "w": "history",
+      "i": "/ˈhɪstri/",
+      "p": "n.",
+      "z": "历史",
+      "e": "I read history books on weekends.",
+      "ez": "我周末读历史书。"
+    },
+    {
+      "w": "law",
+      "i": "/lɔː/",
+      "p": "n.",
+      "z": "法律",
+      "e": "The new law starts next month.",
+      "ez": "新法律下个月生效。"
+    },
+    {
+      "w": "safety",
+      "i": "/ˈseɪfti/",
+      "p": "n.",
+      "z": "安全",
+      "e": "Safety comes first on the road.",
+      "ez": "在路上安全第一。"
+    },
+    {
+      "w": "able",
+      "i": "/ˈeɪbl/",
+      "p": "adj.",
+      "z": "能够的",
+      "e": "Will you be able to come tonight?",
+      "ez": "你今晚能来吗？"
+    },
+    {
+      "w": "afraid",
+      "i": "/əˈfreɪd/",
+      "p": "adj.",
+      "z": "害怕的；恐怕",
+      "e": "I'm afraid I can't help you.",
+      "ez": "恐怕我帮不了你。"
+    },
+    {
+      "w": "angry",
+      "i": "/ˈæŋɡri/",
+      "p": "adj.",
+      "z": "生气的",
+      "e": "He got angry over a small thing.",
+      "ez": "他因为一件小事生气了。"
+    },
+    {
+      "w": "basic",
+      "i": "/ˈbeɪsɪk/",
+      "p": "adj.",
+      "z": "基本的",
+      "e": "Everyone should know basic first aid.",
+      "ez": "每个人都该懂点基本急救。"
+    },
+    {
+      "w": "bitter",
+      "i": "/ˈbɪtər/",
+      "p": "adj.",
+      "z": "苦的；尖刻的",
+      "e": "This coffee tastes a bit bitter.",
+      "ez": "这咖啡有点苦。"
+    },
+    {
+      "w": "blind",
+      "i": "/blaɪnd/",
+      "p": "adj.",
+      "z": "瞎的",
+      "e": "The old man went blind last year.",
+      "ez": "那位老人去年失明了。"
+    },
+    {
+      "w": "brave",
+      "i": "/breɪv/",
+      "p": "adj.",
+      "z": "勇敢的",
+      "e": "It was brave of you to say that.",
+      "ez": "你敢那样说很勇敢。"
+    },
+    {
+      "w": "bright",
+      "i": "/braɪt/",
+      "p": "adj.",
+      "z": "明亮的；聪明的",
+      "e": "The room is bright in the morning.",
+      "ez": "早上房间很亮。"
+    },
+    {
+      "w": "calm",
+      "i": "/kɑːm/",
+      "p": "adj.",
+      "z": "冷静的；平静的",
+      "e": "Stay calm and answer slowly.",
+      "ez": "保持冷静，慢慢回答。"
+    },
+    {
+      "w": "certain",
+      "i": "/ˈsɜːrtn/",
+      "p": "adj.",
+      "z": "确定的；某些",
+      "e": "I'm not certain about the date.",
+      "ez": "日期我不确定。"
+    },
+    {
+      "w": "clever",
+      "i": "/ˈklevər/",
+      "p": "adj.",
+      "z": "聪明的",
+      "e": "That's a clever way to save time.",
+      "ez": "那是个省时间的聪明办法。"
+    },
+    {
+      "w": "common",
+      "i": "/ˈkɑːmən/",
+      "p": "adj.",
+      "z": "常见的；共同的",
+      "e": "This mistake is common for beginners.",
+      "ez": "这个错误初学者常犯。"
+    },
+    {
+      "w": "cool",
+      "i": "/kuːl/",
+      "p": "adj.",
+      "z": "凉爽的；酷的",
+      "e": "The evening air feels cool now.",
+      "ez": "傍晚的空气现在很凉爽。"
+    },
+    {
+      "w": "correct",
+      "i": "/kəˈrekt/",
+      "p": "adj.",
+      "z": "正确的",
+      "e": "Is this the correct address?",
+      "ez": "这是正确的地址吗？"
+    },
+    {
+      "w": "crowded",
+      "i": "/ˈkraʊdɪd/",
+      "p": "adj.",
+      "z": "拥挤的",
+      "e": "The bus is crowded in the morning.",
+      "ez": "早上公交车很挤。"
+    },
+    {
+      "w": "curious",
+      "i": "/ˈkjʊriəs/",
+      "p": "adj.",
+      "z": "好奇的",
+      "e": "Children are curious about everything.",
+      "ez": "孩子对什么都好奇。"
+    },
+    {
+      "w": "daily",
+      "i": "/ˈdeɪli/",
+      "p": "adj.",
+      "z": "每日的",
+      "e": "Reading is part of my daily routine.",
+      "ez": "阅读是我日常的一部分。"
+    },
+    {
+      "w": "deep",
+      "i": "/diːp/",
+      "p": "adj.",
+      "z": "深的",
+      "e": "The water here is quite deep.",
+      "ez": "这里的水相当深。"
+    },
+    {
+      "w": "direct",
+      "i": "/dəˈrekt/",
+      "p": "adj.",
+      "z": "直接的",
+      "e": "There's no direct train to that town.",
+      "ez": "去那个镇没有直达车。"
+    },
+    {
+      "w": "double",
+      "i": "/ˈdʌbl/",
+      "p": "adj.",
+      "z": "双倍的；双人的",
+      "e": "We booked a double room for two nights.",
+      "ez": "我们订了两晚的双人房。"
+    },
+    {
+      "w": "early",
+      "i": "/ˈɜːrli/",
+      "p": "adj.",
+      "z": "早的",
+      "e": "I catch an early train every day.",
+      "ez": "我每天坐早班车。"
+    },
+    {
+      "w": "excellent",
+      "i": "/ˈeksələnt/",
+      "p": "adj.",
+      "z": "极好的",
+      "e": "Her English is excellent for a beginner.",
+      "ez": "对初学者来说她的英语非常好。"
+    },
+    {
+      "w": "fair",
+      "i": "/fer/",
+      "p": "adj.",
+      "z": "公平的",
+      "e": "That's not a fair way to decide.",
+      "ez": "那样决定不公平。"
+    },
+    {
+      "w": "false",
+      "i": "/fɔːls/",
+      "p": "adj.",
+      "z": "错误的；假的",
+      "e": "Say whether it's true or false.",
+      "ez": "说说这是真还是假。"
+    },
+    {
+      "w": "familiar",
+      "i": "/fəˈmɪliər/",
+      "p": "adj.",
+      "z": "熟悉的",
+      "e": "That voice sounds familiar to me.",
+      "ez": "那个声音我听着耳熟。"
+    },
+    {
+      "w": "fat",
+      "i": "/fæt/",
+      "p": "adj.",
+      "z": "胖的；肥的",
+      "e": "The cat got fat over the winter.",
+      "ez": "这只猫过冬胖了。"
+    },
+    {
+      "w": "final",
+      "i": "/ˈfaɪnl/",
+      "p": "adj.",
+      "z": "最后的",
+      "e": "This is my final answer.",
+      "ez": "这是我最后的答案。"
+    },
+    {
+      "w": "foreign",
+      "i": "/ˈfɔːrən/",
+      "p": "adj.",
+      "z": "外国的",
+      "e": "He speaks two foreign languages.",
+      "ez": "他会两门外语。"
+    },
+    {
+      "w": "fresh",
+      "i": "/freʃ/",
+      "p": "adj.",
+      "z": "新鲜的",
+      "e": "The bread is still fresh today.",
+      "ez": "面包今天还很新鲜。"
+    },
+    {
+      "w": "gentle",
+      "i": "/ˈdʒentl/",
+      "p": "adj.",
+      "z": "温和的；轻柔的",
+      "e": "He spoke in a gentle voice.",
+      "ez": "他用温和的声音说话。"
+    },
+    {
+      "w": "glad",
+      "i": "/ɡlæd/",
+      "p": "adj.",
+      "z": "高兴的",
+      "e": "I'm glad you could make it.",
+      "ez": "很高兴你能来。"
+    },
+    {
+      "w": "helpful",
+      "i": "/ˈhelpfl/",
+      "p": "adj.",
+      "z": "有帮助的",
+      "e": "Your advice was really helpful.",
+      "ez": "你的建议真的很有帮助。"
+    },
+    {
+      "w": "honest",
+      "i": "/ˈɑːnɪst/",
+      "p": "adj.",
+      "z": "诚实的",
+      "e": "Be honest with me about the plan.",
+      "ez": "关于这个计划跟我说实话。"
+    },
+    {
+      "w": "huge",
+      "i": "/hjuːdʒ/",
+      "p": "adj.",
+      "z": "巨大的",
+      "e": "They live in a huge old house.",
+      "ez": "他们住在一栋很大的老房子里。"
+    },
+    {
+      "w": "impossible",
+      "i": "/ɪmˈpɑːsəbl/",
+      "p": "adj.",
+      "z": "不可能的",
+      "e": "It's impossible to finish today.",
+      "ez": "今天完成是不可能的。"
+    },
+    {
+      "w": "large",
+      "i": "/lɑːrdʒ/",
+      "p": "adj.",
+      "z": "大的",
+      "e": "We need a large table for six.",
+      "ez": "我们需要一张坐六人的大桌子。"
+    },
+    {
+      "w": "local",
+      "i": "/ˈloʊkl/",
+      "p": "adj.",
+      "z": "当地的",
+      "e": "Try the local food while you're there.",
+      "ez": "在那儿尝尝当地的食物。"
+    },
+    {
+      "w": "lonely",
+      "i": "/ˈloʊnli/",
+      "p": "adj.",
+      "z": "孤独的",
+      "e": "He felt lonely in the new city.",
+      "ez": "在新城市他感到孤独。"
+    },
+    {
+      "w": "loud",
+      "i": "/laʊd/",
+      "p": "adj.",
+      "z": "大声的",
+      "e": "The music is too loud here.",
+      "ez": "这里的音乐太吵了。"
+    },
+    {
+      "w": "lucky",
+      "i": "/ˈlʌki/",
+      "p": "adj.",
+      "z": "幸运的",
+      "e": "You're lucky to have such friends.",
+      "ez": "你有这样的朋友真幸运。"
+    },
+    {
+      "w": "main",
+      "i": "/meɪn/",
+      "p": "adj.",
+      "z": "主要的",
+      "e": "The main problem is the price.",
+      "ez": "主要问题是价格。"
+    },
+    {
+      "w": "modern",
+      "i": "/ˈmɑːdərn/",
+      "p": "adj.",
+      "z": "现代的",
+      "e": "The library is very modern inside.",
+      "ez": "图书馆里面很现代。"
+    },
+    {
+      "w": "natural",
+      "i": "/ˈnætʃrəl/",
+      "p": "adj.",
+      "z": "自然的；天然的",
+      "e": "Her smile looks natural and warm.",
+      "ez": "她的笑容自然又温暖。"
+    },
+    {
+      "w": "necessary",
+      "i": "/ˈnesəseri/",
+      "p": "adj.",
+      "z": "必要的",
+      "e": "It's necessary to book in advance.",
+      "ez": "需要提前预订。"
+    },
+    {
+      "w": "nervous",
+      "i": "/ˈnɜːrvəs/",
+      "p": "adj.",
+      "z": "紧张的",
+      "e": "I get nervous before speaking in public.",
+      "ez": "公开讲话前我会紧张。"
+    },
+    {
+      "w": "normal",
+      "i": "/ˈnɔːrml/",
+      "p": "adj.",
+      "z": "正常的",
+      "e": "It's normal to feel tired after work.",
+      "ez": "下班后觉得累是正常的。"
+    },
+    {
+      "w": "personal",
+      "i": "/ˈpɜːrsənl/",
+      "p": "adj.",
+      "z": "个人的",
+      "e": "That's a personal question, sorry.",
+      "ez": "抱歉，那是私人的问题。"
+    },
+    {
+      "w": "poor",
+      "i": "/pʊr/",
+      "p": "adj.",
+      "z": "贫穷的；差的",
+      "e": "The signal is poor in this area.",
+      "ez": "这区域信号很差。"
+    },
+    {
+      "w": "private",
+      "i": "/ˈpraɪvət/",
+      "p": "adj.",
+      "z": "私人的",
+      "e": "This is a private conversation.",
+      "ez": "这是私人谈话。"
+    },
+    {
+      "w": "public",
+      "i": "/ˈpʌblɪk/",
+      "p": "adj.",
+      "z": "公共的",
+      "e": "Smoking is not allowed in public.",
+      "ez": "公共场所禁止吸烟。"
+    },
+    {
+      "w": "quick",
+      "i": "/kwɪk/",
+      "p": "adj.",
+      "z": "快的",
+      "e": "Let's have a quick lunch today.",
+      "ez": "今天我们吃个快手午饭。"
+    },
+    {
+      "w": "rare",
+      "i": "/rer/",
+      "p": "adj.",
+      "z": "稀少的",
+      "e": "Snow is rare in this city.",
+      "ez": "这座城市很少下雪。"
+    },
+    {
+      "w": "real",
+      "i": "/ˈriːəl/",
+      "p": "adj.",
+      "z": "真实的",
+      "e": "Is that a real story or a joke?",
+      "ez": "那是真事还是笑话？"
+    },
+    {
+      "w": "rude",
+      "i": "/ruːd/",
+      "p": "adj.",
+      "z": "无礼的",
+      "e": "It's rude to answer a question that way.",
+      "ez": "那样回答问题很无礼。"
+    },
+    {
+      "w": "sharp",
+      "i": "/ʃɑːrp/",
+      "p": "adj.",
+      "z": "锋利的；准时的",
+      "e": "Be careful, the knife is sharp.",
+      "ez": "小心，刀很锋利。"
+    },
+    {
+      "w": "short",
+      "i": "/ʃɔːrt/",
+      "p": "adj.",
+      "z": "短的；矮的",
+      "e": "We had a short break at noon.",
+      "ez": "中午我们短暂休息了一下。"
+    },
+    {
+      "w": "similar",
+      "i": "/ˈsɪmələr/",
+      "p": "adj.",
+      "z": "相似的",
+      "e": "Our answers are very similar.",
+      "ez": "我们的答案很相似。"
+    },
+    {
+      "w": "simple",
+      "i": "/ˈsɪmpl/",
+      "p": "adj.",
+      "z": "简单的",
+      "e": "Keep the plan simple and clear.",
+      "ez": "让计划简单清楚。"
+    },
+    {
+      "w": "smart",
+      "i": "/smɑːrt/",
+      "p": "adj.",
+      "z": "聪明的；时髦的",
+      "e": "That was a smart move.",
+      "ez": "那是个聪明的举动。"
+    },
+    {
+      "w": "soft",
+      "i": "/sɔːft/",
+      "p": "adj.",
+      "z": "软的；柔和的",
+      "e": "The bed is too soft for me.",
+      "ez": "这床对我来说太软了。"
+    },
+    {
+      "w": "special",
+      "i": "/ˈspeʃl/",
+      "p": "adj.",
+      "z": "特别的",
+      "e": "Today is a special day for us.",
+      "ez": "今天对我们很特别。"
+    },
+    {
+      "w": "successful",
+      "i": "/səkˈsesfl/",
+      "p": "adj.",
+      "z": "成功的",
+      "e": "The meeting was very successful.",
+      "ez": "这次会议非常成功。"
+    },
+    {
+      "w": "sudden",
+      "i": "/ˈsʌdn/",
+      "p": "adj.",
+      "z": "突然的",
+      "e": "There was a sudden change of plan.",
+      "ez": "计划突然变了。"
+    },
+    {
+      "w": "thirsty",
+      "i": "/ˈθɜːrsti/",
+      "p": "adj.",
+      "z": "渴的",
+      "e": "I'm thirsty after the long walk.",
+      "ez": "走了很久我渴了。"
+    },
+    {
+      "w": "thick",
+      "i": "/θɪk/",
+      "p": "adj.",
+      "z": "厚的；浓的",
+      "e": "Wear a thick coat outside today.",
+      "ez": "今天出门穿厚外套。"
+    },
+    {
+      "w": "thin",
+      "i": "/θɪn/",
+      "p": "adj.",
+      "z": "薄的；瘦的",
+      "e": "The ice is too thin to walk on.",
+      "ez": "冰太薄了，不能走上去。"
+    },
+    {
+      "w": "true",
+      "i": "/truː/",
+      "p": "adj.",
+      "z": "真的",
+      "e": "Is it true that you're leaving?",
+      "ez": "你要走是真的吗？"
+    },
+    {
+      "w": "useful",
+      "i": "/ˈjuːsfl/",
+      "p": "adj.",
+      "z": "有用的",
+      "e": "This app is useful for learning words.",
+      "ez": "这个应用对背单词很有用。"
+    },
+    {
+      "w": "usual",
+      "i": "/ˈjuːʒuəl/",
+      "p": "adj.",
+      "z": "通常的",
+      "e": "I'll take my usual seat.",
+      "ez": "我坐我常坐的位子。"
+    },
+    {
+      "w": "warm",
+      "i": "/wɔːrm/",
+      "p": "adj./v.",
+      "z": "暖的；热情的",
+      "e": "They gave us a warm welcome.",
+      "ez": "他们热情地欢迎了我们。"
+    },
+    {
+      "w": "weak",
+      "i": "/wiːk/",
+      "p": "adj.",
+      "z": "弱的",
+      "e": "My English writing is still weak.",
+      "ez": "我的英语写作还比较弱。"
+    },
+    {
+      "w": "wide",
+      "i": "/waɪd/",
+      "p": "adj.",
+      "z": "宽的；广泛的",
+      "e": "The room has a wide window.",
+      "ez": "这房间有个很宽的窗。"
+    },
+    {
+      "w": "abroad",
+      "i": "/əˈbrɔːd/",
+      "p": "adv.",
+      "z": "在国外",
+      "e": "She studied abroad for two years.",
+      "ez": "她在国外读了两年书。"
+    },
+    {
+      "w": "afterwards",
+      "i": "/ˈæftərwərdz/",
+      "p": "adv.",
+      "z": "之后",
+      "e": "We had dinner and talked afterwards.",
+      "ez": "我们吃了饭，之后聊了聊。"
+    },
+    {
+      "w": "anymore",
+      "i": "/ˌeniˈmɔːr/",
+      "p": "adv.",
+      "z": "（不）再",
+      "e": "He doesn't work here anymore.",
+      "ez": "他不再在这里工作了。"
+    },
+    {
+      "w": "apart",
+      "i": "/əˈpɑːrt/",
+      "p": "adv.",
+      "z": "分开地；相隔",
+      "e": "The two houses stand far apart.",
+      "ez": "这两栋房子相隔很远。"
+    },
+    {
+      "w": "around",
+      "i": "/əˈraʊnd/",
+      "p": "adv.",
+      "z": "周围；大约",
+      "e": "Let's walk around the old town.",
+      "ez": "我们在老城区转转吧。"
+    },
+    {
+      "w": "away",
+      "i": "/əˈweɪ/",
+      "p": "adv.",
+      "z": "离开；在远处",
+      "e": "He is away on business this week.",
+      "ez": "他这周出差不在。"
+    },
+    {
+      "w": "barely",
+      "i": "/ˈberli/",
+      "p": "adv.",
+      "z": "几乎不",
+      "e": "I could barely hear his voice.",
+      "ez": "我几乎听不见他的声音。"
+    },
+    {
+      "w": "carefully",
+      "i": "/ˈkerfəli/",
+      "p": "adv.",
+      "z": "仔细地",
+      "e": "Read the question carefully before answering.",
+      "ez": "答题前仔细读题。"
+    },
+    {
+      "w": "certainly",
+      "i": "/ˈsɜːrtnli/",
+      "p": "adv.",
+      "z": "当然；肯定",
+      "e": "Certainly, I can help you with that.",
+      "ez": "当然，这事我可以帮你。"
+    },
+    {
+      "w": "clearly",
+      "i": "/ˈklɪrli/",
+      "p": "adv.",
+      "z": "清楚地",
+      "e": "Please speak clearly and slowly.",
+      "ez": "请说清楚，说慢一点。"
+    },
+    {
+      "w": "closely",
+      "i": "/ˈkloʊsli/",
+      "p": "adv.",
+      "z": "密切地",
+      "e": "We work closely with that team.",
+      "ez": "我们和那个团队合作紧密。"
+    },
+    {
+      "w": "completely",
+      "i": "/kəmˈpliːtli/",
+      "p": "adv.",
+      "z": "完全地",
+      "e": "I completely forgot about the meeting.",
+      "ez": "我完全忘了这个会。"
+    },
+    {
+      "w": "directly",
+      "i": "/dəˈrektli/",
+      "p": "adv.",
+      "z": "直接地",
+      "e": "Go directly to the office, don't stop.",
+      "ez": "直接去办公室，别停。"
+    },
+    {
+      "w": "easily",
+      "i": "/ˈiːzəli/",
+      "p": "adv.",
+      "z": "容易地",
+      "e": "He learns new words easily.",
+      "ez": "他背新词很轻松。"
+    },
+    {
+      "w": "eventually",
+      "i": "/ɪˈventʃuəli/",
+      "p": "adv.",
+      "z": "最终",
+      "e": "Eventually, everything worked out fine.",
+      "ez": "最终一切都顺利解决了。"
+    },
+    {
+      "w": "ever",
+      "i": "/ˈevər/",
+      "p": "adv.",
+      "z": "曾经；到底",
+      "e": "Have you ever tried this food?",
+      "ez": "你尝过这种食物吗？"
+    },
+    {
+      "w": "extremely",
+      "i": "/ɪkˈstriːmli/",
+      "p": "adv.",
+      "z": "极其",
+      "e": "The test was extremely difficult.",
+      "ez": "这次考试极其难。"
+    },
+    {
+      "w": "fairly",
+      "i": "/ˈferli/",
+      "p": "adv.",
+      "z": "相当；公平地",
+      "e": "The price is fairly reasonable.",
+      "ez": "这个价格相当合理。"
+    },
+    {
+      "w": "far",
+      "i": "/fɑːr/",
+      "p": "adv.",
+      "z": "远",
+      "e": "How far is the station from here?",
+      "ez": "车站离这儿有多远？"
+    },
+    {
+      "w": "forward",
+      "i": "/ˈfɔːrwərd/",
+      "p": "adv.",
+      "z": "向前；期待",
+      "e": "I look forward to your reply.",
+      "ez": "期待你的回复。"
+    },
+    {
+      "w": "frequently",
+      "i": "/ˈfriːkwəntli/",
+      "p": "adv.",
+      "z": "频繁地",
+      "e": "He frequently works late on Fridays.",
+      "ez": "他周五经常加班。"
+    },
+    {
+      "w": "hardly",
+      "i": "/ˈhɑːrdli/",
+      "p": "adv.",
+      "z": "几乎不",
+      "e": "I hardly know him at all.",
+      "ez": "我几乎不认识他。"
+    },
+    {
+      "w": "immediately",
+      "i": "/ɪˈmiːdiətli/",
+      "p": "adv.",
+      "z": "立刻",
+      "e": "Call me immediately if anything happens.",
+      "ez": "有事立刻给我打电话。"
+    },
+    {
+      "w": "likely",
+      "i": "/ˈlaɪkli/",
+      "p": "adv.",
+      "z": "很可能",
+      "e": "It will likely rain this afternoon.",
+      "ez": "下午很可能下雨。"
+    },
+    {
+      "w": "mostly",
+      "i": "/ˈmoʊstli/",
+      "p": "adv.",
+      "z": "大多；主要",
+      "e": "The class is mostly girls this year.",
+      "ez": "今年班里大多是女生。"
+    },
+    {
+      "w": "nearly",
+      "i": "/ˈnɪrli/",
+      "p": "adv.",
+      "z": "几乎",
+      "e": "I nearly missed the last bus.",
+      "ez": "我差点错过末班车。"
+    },
+    {
+      "w": "obviously",
+      "i": "/ˈɑːbviəsli/",
+      "p": "adv.",
+      "z": "显然",
+      "e": "He was obviously tired last night.",
+      "ez": "他昨晚显然很累。"
+    },
+    {
+      "w": "once",
+      "i": "/wʌns/",
+      "p": "adv.",
+      "z": "一次；曾经",
+      "e": "I go swimming once a week.",
+      "ez": "我一周游一次泳。"
+    },
+    {
+      "w": "perfectly",
+      "i": "/ˈpɜːrfɪktli/",
+      "p": "adv.",
+      "z": "完全地；完美地",
+      "e": "The plan worked perfectly well.",
+      "ez": "这个计划完全奏效。"
+    },
+    {
+      "w": "possibly",
+      "i": "/ˈpɑːsəbli/",
+      "p": "adv.",
+      "z": "可能；或许",
+      "e": "Could you possibly help me now?",
+      "ez": "你现在能帮我一下吗？"
+    },
+    {
+      "w": "quickly",
+      "i": "/ˈkwɪkli/",
+      "p": "adv.",
+      "z": "快速地",
+      "e": "He finished the work quickly.",
+      "ez": "他很快做完了工作。"
+    },
+    {
+      "w": "rarely",
+      "i": "/ˈrerli/",
+      "p": "adv.",
+      "z": "很少",
+      "e": "She rarely eats breakfast at home.",
+      "ez": "她很少在家吃早饭。"
+    },
+    {
+      "w": "rather",
+      "i": "/ˈræðər/",
+      "p": "adv.",
+      "z": "相当；宁可",
+      "e": "It's rather cold in this room.",
+      "ez": "这屋里相当冷。"
+    },
+    {
+      "w": "recently",
+      "i": "/ˈriːsntli/",
+      "p": "adv.",
+      "z": "最近",
+      "e": "I've been very busy recently.",
+      "ez": "我最近很忙。"
+    },
+    {
+      "w": "sadly",
+      "i": "/ˈsædli/",
+      "p": "adv.",
+      "z": "遗憾地；悲伤地",
+      "e": "Sadly, the shop closed last month.",
+      "ez": "很遗憾，那家店上个月关门了。"
+    },
+    {
+      "w": "seriously",
+      "i": "/ˈsɪriəsli/",
+      "p": "adv.",
+      "z": "认真地；严重地",
+      "e": "Take this advice seriously, please.",
+      "ez": "请认真对待这个建议。"
+    },
+    {
+      "w": "simply",
+      "i": "/ˈsɪmpli/",
+      "p": "adv.",
+      "z": "仅仅；简单地",
+      "e": "I simply don't have the time.",
+      "ez": "我只是没时间。"
+    },
+    {
+      "w": "slightly",
+      "i": "/ˈslaɪtli/",
+      "p": "adv.",
+      "z": "稍微",
+      "e": "The price went up slightly.",
+      "ez": "价格稍微涨了一点。"
+    },
+    {
+      "w": "slowly",
+      "i": "/ˈsloʊli/",
+      "p": "adv.",
+      "z": "慢慢地",
+      "e": "Please explain it slowly again.",
+      "ez": "请再慢慢解释一遍。"
+    },
+    {
+      "w": "straight",
+      "i": "/streɪt/",
+      "p": "adv.",
+      "z": "直地；直接",
+      "e": "Go straight and turn at the bank.",
+      "ez": "一直走，到银行那儿拐。"
+    },
+    {
+      "w": "strongly",
+      "i": "/ˈstrɔːŋli/",
+      "p": "adv.",
+      "z": "强烈地",
+      "e": "I strongly agree with your point.",
+      "ez": "我非常同意你的观点。"
+    },
+    {
+      "w": "totally",
+      "i": "/ˈtoʊtəli/",
+      "p": "adv.",
+      "z": "完全地",
+      "e": "I totally forgot to call you.",
+      "ez": "我完全忘了给你打电话。"
+    },
+    {
+      "w": "truly",
+      "i": "/ˈtruːli/",
+      "p": "adv.",
+      "z": "真正地",
+      "e": "I'm truly sorry for the mistake.",
+      "ez": "这个错我真的很抱歉。"
+    },
+    {
+      "w": "unfortunately",
+      "i": "/ʌnˈfɔːrtʃənətli/",
+      "p": "adv.",
+      "z": "不幸的是",
+      "e": "Unfortunately, the tickets are sold out.",
+      "ez": "很遗憾，票卖完了。"
+    },
+    {
+      "w": "widely",
+      "i": "/ˈwaɪdli/",
+      "p": "adv.",
+      "z": "广泛地",
+      "e": "English is widely used in business.",
+      "ez": "英语在商务中被广泛使用。"
+    },
+    {
+      "w": "yet",
+      "i": "/jet/",
+      "p": "adv.",
+      "z": "还（没）；然而",
+      "e": "I haven't decided yet.",
+      "ez": "我还没决定。"
+    },
+    {
+      "w": "above",
+      "i": "/əˈbʌv/",
+      "p": "prep.",
+      "z": "在……上方",
+      "e": "The clock hangs above the door.",
+      "ez": "钟挂在门上方。"
+    },
+    {
+      "w": "across",
+      "i": "/əˈkrɔːs/",
+      "p": "prep.",
+      "z": "穿过；在对面",
+      "e": "The bank is across the street.",
+      "ez": "银行在街对面。"
+    },
+    {
+      "w": "against",
+      "i": "/əˈɡenst/",
+      "p": "prep.",
+      "z": "反对；靠着",
+      "e": "He leaned against the wall and waited.",
+      "ez": "他靠着墙等。"
+    },
+    {
+      "w": "along",
+      "i": "/əˈlɔːŋ/",
+      "p": "prep.",
+      "z": "沿着",
+      "e": "We walked along the river together.",
+      "ez": "我们一起沿着河走。"
+    },
+    {
+      "w": "behind",
+      "i": "/bɪˈhaɪnd/",
+      "p": "prep.",
+      "z": "在……后面",
+      "e": "The car is parked behind the house.",
+      "ez": "车停在房子后面。"
+    },
+    {
+      "w": "beside",
+      "i": "/bɪˈsaɪd/",
+      "p": "prep.",
+      "z": "在……旁边",
+      "e": "Sit beside me, we can talk.",
+      "ez": "坐我旁边，我们聊聊。"
+    },
+    {
+      "w": "during",
+      "i": "/ˈdʊrɪŋ/",
+      "p": "prep.",
+      "z": "在……期间",
+      "e": "Don't talk during the movie.",
+      "ez": "看电影时别说话。"
+    },
+    {
+      "w": "except",
+      "i": "/ɪkˈsept/",
+      "p": "prep.",
+      "z": "除了",
+      "e": "Everyone came except Tom.",
+      "ez": "除了汤姆，大家都来了。"
+    },
+    {
+      "w": "inside",
+      "i": "/ɪnˈsaɪd/",
+      "p": "prep.",
+      "z": "在……里面",
+      "e": "The keys are inside my bag.",
+      "ez": "钥匙在我包里。"
+    },
+    {
+      "w": "near",
+      "i": "/nɪr/",
+      "p": "prep.",
+      "z": "靠近",
+      "e": "There's a good cafe near here.",
+      "ez": "附近有家不错的咖啡馆。"
+    },
+    {
+      "w": "outside",
+      "i": "/ˌaʊtˈsaɪd/",
+      "p": "prep.",
+      "z": "在……外面",
+      "e": "Wait for me outside the office.",
+      "ez": "在办公室外面等我。"
+    },
+    {
+      "w": "through",
+      "i": "/θruː/",
+      "p": "prep.",
+      "z": "穿过；通过",
+      "e": "We drove through a long tunnel.",
+      "ez": "我们开过了一条长隧道。"
+    },
+    {
+      "w": "as",
+      "i": "/æz/",
+      "p": "conj.",
+      "z": "当……时；因为",
+      "e": "As I was leaving, he called me.",
+      "ez": "我正要走时他打来电话。"
+    },
+    {
+      "w": "than",
+      "i": "/ðæn/",
+      "p": "conj.",
+      "z": "比",
+      "e": "He runs faster than I do.",
+      "ez": "他跑得比我快。"
+    },
+    {
+      "w": "both",
+      "i": "/boʊθ/",
+      "p": "det.",
+      "z": "两者都",
+      "e": "Both answers are correct.",
+      "ez": "两个答案都对。"
+    },
+    {
+      "w": "either",
+      "i": "/ˈiːðər/",
+      "p": "det.",
+      "z": "两者之一",
+      "e": "Either day works for me.",
+      "ez": "哪天都行。"
+    },
+    {
+      "w": "neither",
+      "i": "/ˈniːðər/",
+      "p": "det.",
+      "z": "两者都不",
+      "e": "Neither of us knew the answer.",
+      "ez": "我们俩都不知道答案。"
+    },
+    {
+      "w": "several",
+      "i": "/ˈsevrəl/",
+      "p": "det.",
+      "z": "几个",
+      "e": "I called him several times today.",
+      "ez": "我今天给他打了好几次电话。"
+    },
+    {
+      "w": "such",
+      "i": "/sʌtʃ/",
+      "p": "det.",
+      "z": "这样的；如此",
+      "e": "I've never seen such a view.",
+      "ez": "我从没见过这样的景色。"
+    },
+    {
+      "w": "whole",
+      "i": "/hoʊl/",
+      "p": "adj.",
+      "z": "整个的",
+      "e": "He slept the whole afternoon.",
+      "ez": "他睡了一整个下午。"
+    },
+    {
+      "w": "plenty",
+      "i": "/ˈplenti/",
+      "p": "pron.",
+      "z": "充足的，大量",
+      "e": "There's plenty of food for everyone.",
+      "ez": "食物足够所有人吃。"
+    },
+    {
+      "w": "nobody",
+      "i": "/ˈnoʊbədi/",
+      "p": "pron.",
+      "z": "没有人",
+      "e": "Nobody told me about the change.",
+      "ez": "没人告诉我改动了。"
+    },
+    {
+      "w": "somebody",
+      "i": "/ˈsʌmbədi/",
+      "p": "pron.",
+      "z": "某人",
+      "e": "Somebody left a bag on the chair.",
+      "ez": "有人把包落在椅子上了。"
+    },
+    {
+      "w": "everybody",
+      "i": "/ˈevribɑːdi/",
+      "p": "pron.",
+      "z": "每个人",
+      "e": "Everybody knows about the new rule.",
+      "ez": "每个人都知道新规定。"
+    },
+    {
+      "w": "anything",
+      "i": "/ˈeniθɪŋ/",
+      "p": "pron.",
+      "z": "任何事物",
+      "e": "Is there anything I can do?",
+      "ez": "有我能做的吗？"
+    },
+    {
+      "w": "something",
+      "i": "/ˈsʌmθɪŋ/",
+      "p": "pron.",
+      "z": "某物；某事",
+      "e": "I have something to tell you.",
+      "ez": "有件事我要告诉你。"
+    },
+    {
+      "w": "nothing",
+      "i": "/ˈnʌθɪŋ/",
+      "p": "pron.",
+      "z": "没有什么",
+      "e": "There's nothing to worry about.",
+      "ez": "没什么可担心的。"
+    },
+    {
+      "w": "everything",
+      "i": "/ˈevriθɪŋ/",
+      "p": "pron.",
+      "z": "一切",
+      "e": "Everything is ready for the trip.",
+      "ez": "旅行的一切都准备好了。"
+    },
+    {
+      "w": "shut",
+      "i": "/ʃʌt/",
+      "p": "v.",
+      "z": "关上",
+      "e": "Please shut the door behind you.",
+      "ez": "请随手把门关上。"
+    },
+    {
+      "w": "throw",
+      "i": "/θroʊ/",
+      "p": "v.",
+      "z": "扔；抛",
+      "e": "Don't throw rubbish on the ground.",
+      "ez": "别往地上扔垃圾。"
+    },
+    {
+      "w": "draw",
+      "i": "/drɔː/",
+      "p": "v.",
+      "z": "画；拉",
+      "e": "She likes to draw animals in her free time.",
+      "ez": "她空闲时喜欢画动物。"
+    },
+    {
+      "w": "lie",
+      "i": "/laɪ/",
+      "p": "v.",
+      "z": "躺；位于",
+      "e": "Don't lie on the sofa all day.",
+      "ez": "别整天躺在沙发上。"
+    },
+    {
+      "w": "rise",
+      "i": "/raɪz/",
+      "p": "v.",
+      "z": "上升；起立",
+      "e": "The sun rises behind those hills.",
+      "ez": "太阳从那些山后面升起。"
+    },
+    {
+      "w": "steal",
+      "i": "/stiːl/",
+      "p": "v.",
+      "z": "偷",
+      "e": "Someone tried to steal my bag.",
+      "ez": "有人想偷我的包。"
+    },
+    {
+      "w": "swim",
+      "i": "/swɪm/",
+      "p": "v.",
+      "z": "游泳",
+      "e": "Can you swim across this river?",
+      "ez": "你能游过这条河吗？"
+    },
+    {
+      "w": "wake",
+      "i": "/weɪk/",
+      "p": "v.",
+      "z": "醒来；叫醒",
+      "e": "Please wake me up at six.",
+      "ez": "请六点叫醒我。"
+    },
+    {
+      "w": "beg",
+      "i": "/beɡ/",
+      "p": "v.",
+      "z": "恳求；乞讨",
+      "e": "I beg you to give me one more chance.",
+      "ez": "求你再给我一次机会。"
+    },
+    {
+      "w": "bend",
+      "i": "/bend/",
+      "p": "v.",
+      "z": "弯曲；弯腰",
+      "e": "Bend your knees when you lift it.",
+      "ez": "抬东西时屈膝。"
+    },
+    {
+      "w": "bite",
+      "i": "/baɪt/",
+      "p": "v.",
+      "z": "咬",
+      "e": "The dog might bite if you touch it.",
+      "ez": "你碰它的话狗可能会咬人。"
+    },
+    {
+      "w": "bury",
+      "i": "/ˈberi/",
+      "p": "v.",
+      "z": "埋葬；掩埋",
+      "e": "They buried the box under the tree.",
+      "ez": "他们把盒子埋在树下。"
+    },
+    {
+      "w": "cancel",
+      "i": "/ˈkænsl/",
+      "p": "v.",
+      "z": "取消",
+      "e": "We had to cancel the trip.",
+      "ez": "我们不得不取消这次旅行。"
+    },
+    {
+      "w": "chew",
+      "i": "/tʃuː/",
+      "p": "v.",
+      "z": "咀嚼",
+      "e": "Chew your food slowly and carefully.",
+      "ez": "吃东西慢慢嚼。"
+    },
+    {
+      "w": "claim",
+      "i": "/kleɪm/",
+      "p": "v.",
+      "z": "声称；索取",
+      "e": "He claims he never saw the message.",
+      "ez": "他声称从没看到那条消息。"
+    },
+    {
+      "w": "crush",
+      "i": "/krʌʃ/",
+      "p": "v.",
+      "z": "压碎；挤压",
+      "e": "Don't crush the box, it's fragile.",
+      "ez": "别压这个箱子，容易碎。"
+    },
+    {
+      "w": "define",
+      "i": "/dɪˈfaɪn/",
+      "p": "v.",
+      "z": "下定义；界定",
+      "e": "Can you define this word for me?",
+      "ez": "你能给我解释一下这个词吗？"
+    },
+    {
+      "w": "delete",
+      "i": "/dɪˈliːt/",
+      "p": "v.",
+      "z": "删除",
+      "e": "Delete that file, it's not needed.",
+      "ez": "把那个文件删了，不需要了。"
+    },
+    {
+      "w": "deserve",
+      "i": "/dɪˈzɜːrv/",
+      "p": "v.",
+      "z": "值得；应得",
+      "e": "You deserve a break after this week.",
+      "ez": "这周之后你该休息一下。"
+    },
+    {
+      "w": "disturb",
+      "i": "/dɪˈstɜːrb/",
+      "p": "v.",
+      "z": "打扰",
+      "e": "Please don't disturb him while he works.",
+      "ez": "他工作时请别打扰他。"
+    },
+    {
+      "w": "employ",
+      "i": "/ɪmˈplɔɪ/",
+      "p": "v.",
+      "z": "雇用",
+      "e": "The factory employs about two hundred people.",
+      "ez": "这家工厂雇了两百人左右。"
+    },
+    {
+      "w": "enable",
+      "i": "/ɪˈneɪbl/",
+      "p": "v.",
+      "z": "使能够",
+      "e": "This app enables you to learn anywhere.",
+      "ez": "这个应用让你随时随地学习。"
+    },
+    {
+      "w": "ensure",
+      "i": "/ɪnˈʃʊr/",
+      "p": "v.",
+      "z": "确保",
+      "e": "Please ensure the door is locked.",
+      "ez": "请确保门锁好了。"
+    },
+    {
+      "w": "examine",
+      "i": "/ɪɡˈzæmɪn/",
+      "p": "v.",
+      "z": "检查；审查",
+      "e": "The doctor examined my throat carefully.",
+      "ez": "医生仔细检查了我的喉咙。"
+    },
+    {
+      "w": "exist",
+      "i": "/ɪɡˈzɪst/",
+      "p": "v.",
+      "z": "存在",
+      "e": "That village no longer exists today.",
+      "ez": "那个村子今天已经不存在了。"
+    },
+    {
+      "w": "expand",
+      "i": "/ɪkˈspænd/",
+      "p": "v.",
+      "z": "扩大；扩张",
+      "e": "They plan to expand the business abroad.",
+      "ez": "他们计划把生意扩展到国外。"
+    },
+    {
+      "w": "feed",
+      "i": "/fiːd/",
+      "p": "v.",
+      "z": "喂养",
+      "e": "Who feeds the cat when you travel?",
+      "ez": "你出门时谁喂猫？"
+    },
+    {
+      "w": "fetch",
+      "i": "/fetʃ/",
+      "p": "v.",
+      "z": "去取来",
+      "e": "Could you fetch me a glass of water?",
+      "ez": "能给我拿杯水来吗？"
+    },
+    {
+      "w": "float",
+      "i": "/floʊt/",
+      "p": "v.",
+      "z": "漂浮",
+      "e": "Leaves float slowly down the river.",
+      "ez": "叶子顺着河水慢慢漂。"
+    },
+    {
+      "w": "flow",
+      "i": "/floʊ/",
+      "p": "v.",
+      "z": "流动",
+      "e": "The river flows through the whole city.",
+      "ez": "这条河流经整座城市。"
+    },
+    {
+      "w": "freeze",
+      "i": "/friːz/",
+      "p": "v.",
+      "z": "结冰；冻住",
+      "e": "Water freezes at zero degrees.",
+      "ez": "水在零度结冰。"
+    },
+    {
+      "w": "grab",
+      "i": "/ɡræb/",
+      "p": "v.",
+      "z": "抓取；赶紧拿",
+      "e": "Grab a coat before we leave.",
+      "ez": "走之前赶紧拿件外套。"
+    },
+    {
+      "w": "graduate",
+      "i": "/ˈɡrædʒueɪt/",
+      "p": "v.",
+      "z": "毕业",
+      "e": "She will graduate next June.",
+      "ez": "她明年六月毕业。"
+    },
+    {
+      "w": "handle",
+      "i": "/ˈhændl/",
+      "p": "v.",
+      "z": "处理；应付",
+      "e": "I can handle this problem alone.",
+      "ez": "这个问题我一个人能处理。"
+    },
+    {
+      "w": "heal",
+      "i": "/hiːl/",
+      "p": "v.",
+      "z": "愈合；治愈",
+      "e": "The cut healed in about a week.",
+      "ez": "伤口大约一周就好了。"
+    },
+    {
+      "w": "hesitate",
+      "i": "/ˈhezɪteɪt/",
+      "p": "v.",
+      "z": "犹豫",
+      "e": "Don't hesitate to ask me anything.",
+      "ez": "有什么尽管问我。"
+    },
+    {
+      "w": "hire",
+      "i": "/ˈhaɪər/",
+      "p": "v.",
+      "z": "雇用；租用",
+      "e": "We hired a car for the weekend.",
+      "ez": "我们周末租了辆车。"
+    },
+    {
+      "w": "identify",
+      "i": "/aɪˈdentɪfaɪ/",
+      "p": "v.",
+      "z": "识别；确认",
+      "e": "Can you identify the man in this photo?",
+      "ez": "你能认出照片里的人吗？"
+    },
+    {
+      "w": "ignore",
+      "i": "/ɪɡˈnɔːr/",
+      "p": "v.",
+      "z": "忽视；不理会",
+      "e": "Don't ignore the small warning signs.",
+      "ez": "别忽视那些小警告。"
+    },
+    {
+      "w": "inform",
+      "i": "/ɪnˈfɔːrm/",
+      "p": "v.",
+      "z": "通知",
+      "e": "Please inform me when you arrive.",
+      "ez": "到了请告诉我。"
+    },
+    {
+      "w": "insert",
+      "i": "/ɪnˈsɜːrt/",
+      "p": "v.",
+      "z": "插入",
+      "e": "Insert the card into the machine.",
+      "ez": "把卡插进机器里。"
+    },
+    {
+      "w": "inspire",
+      "i": "/ɪnˈspaɪər/",
+      "p": "v.",
+      "z": "激励；启发",
+      "e": "Her story inspired me to keep going.",
+      "ez": "她的故事激励我继续坚持。"
+    },
+    {
+      "w": "install",
+      "i": "/ɪnˈstɔːl/",
+      "p": "v.",
+      "z": "安装",
+      "e": "I need to install a new app.",
+      "ez": "我需要装一个新应用。"
+    },
+    {
+      "w": "intend",
+      "i": "/ɪnˈtend/",
+      "p": "v.",
+      "z": "打算",
+      "e": "I intend to finish this by Friday.",
+      "ez": "我打算周五前完成。"
+    },
+    {
+      "w": "interrupt",
+      "i": "/ˌɪntəˈrʌpt/",
+      "p": "v.",
+      "z": "打断",
+      "e": "Sorry to interrupt, but we are late.",
+      "ez": "抱歉打断，但我们迟到了。"
+    },
+    {
+      "w": "invest",
+      "i": "/ɪnˈvest/",
+      "p": "v.",
+      "z": "投资",
+      "e": "He invested all his savings in that shop.",
+      "ez": "他把所有积蓄都投到那家店里。"
+    },
+    {
+      "w": "judge",
+      "i": "/dʒʌdʒ/",
+      "p": "v.",
+      "z": "判断；评判",
+      "e": "Don't judge a person by appearance.",
+      "ez": "别以貌取人。"
+    },
+    {
+      "w": "launch",
+      "i": "/lɔːntʃ/",
+      "p": "v.",
+      "z": "发起；推出",
+      "e": "They will launch the product next month.",
+      "ez": "他们下个月推出这个产品。"
+    },
+    {
+      "w": "leak",
+      "i": "/liːk/",
+      "p": "v.",
+      "z": "漏；泄露",
+      "e": "The roof started to leak last night.",
+      "ez": "昨晚屋顶开始漏水。"
+    },
+    {
+      "w": "load",
+      "i": "/loʊd/",
+      "p": "v.",
+      "z": "装载；载入",
+      "e": "Wait for the page to load fully.",
+      "ez": "等页面完全加载。"
+    },
+    {
+      "w": "locate",
+      "i": "/ˈloʊkeɪt/",
+      "p": "v.",
+      "z": "找到；位于",
+      "e": "Can you locate the nearest station?",
+      "ez": "你能找到最近的车站吗？"
+    },
+    {
+      "w": "measure",
+      "i": "/ˈmeʒər/",
+      "p": "v.",
+      "z": "测量",
+      "e": "Measure the room before buying a sofa.",
+      "ez": "买沙发前先量一下房间。"
+    },
+    {
+      "w": "melt",
+      "i": "/melt/",
+      "p": "v.",
+      "z": "融化",
+      "e": "The snow melted by noon.",
+      "ez": "雪到中午就化了。"
+    },
+    {
+      "w": "obey",
+      "i": "/əˈbeɪ/",
+      "p": "v.",
+      "z": "服从",
+      "e": "Drivers must obey the traffic rules.",
+      "ez": "司机必须遵守交通规则。"
+    },
+    {
+      "w": "observe",
+      "i": "/əbˈzɜːrv/",
+      "p": "v.",
+      "z": "观察；遵守",
+      "e": "Watch carefully and observe the change.",
+      "ez": "仔细看，观察变化。"
+    },
+    {
+      "w": "operate",
+      "i": "/ˈɑːpəreɪt/",
+      "p": "v.",
+      "z": "操作；动手术",
+      "e": "Do you know how to operate this machine?",
+      "ez": "你知道怎么操作这台机器吗？"
+    },
+    {
+      "w": "oppose",
+      "i": "/əˈpoʊz/",
+      "p": "v.",
+      "z": "反对",
+      "e": "Many people oppose the new plan.",
+      "ez": "很多人反对这个新计划。"
+    },
+    {
+      "w": "owe",
+      "i": "/oʊ/",
+      "p": "v.",
+      "z": "欠（钱、情）",
+      "e": "I owe you twenty yuan.",
+      "ez": "我欠你二十块。"
+    },
+    {
+      "w": "own",
+      "i": "/oʊn/",
+      "p": "v.",
+      "z": "拥有",
+      "e": "They own two shops in the center.",
+      "ez": "他们在市中心有两家店。"
+    },
+    {
+      "w": "pack",
+      "i": "/pæk/",
+      "p": "v.",
+      "z": "打包；收拾行李",
+      "e": "I need to pack for the trip.",
+      "ez": "我得收拾行李了。"
+    },
+    {
+      "w": "perform",
+      "i": "/pərˈfɔːrm/",
+      "p": "v.",
+      "z": "表演；执行",
+      "e": "She will perform at the school show.",
+      "ez": "她将在学校演出上表演。"
+    },
+    {
+      "w": "permit",
+      "i": "/pərˈmɪt/",
+      "p": "v.",
+      "z": "允许",
+      "e": "The rules permit two guests per room.",
+      "ez": "规定每间房允许两位客人。"
+    },
+    {
+      "w": "persuade",
+      "i": "/pərˈsweɪd/",
+      "p": "v.",
+      "z": "说服",
+      "e": "I tried to persuade him to stay.",
+      "ez": "我试着说服他留下。"
+    },
+    {
+      "w": "pour",
+      "i": "/pɔːr/",
+      "p": "v.",
+      "z": "倒；倾泻",
+      "e": "Pour the milk into the cup slowly.",
+      "ez": "把牛奶慢慢倒进杯子。"
+    },
+    {
+      "w": "pray",
+      "i": "/preɪ/",
+      "p": "v.",
+      "z": "祈祷",
+      "e": "They prayed for good weather.",
+      "ez": "他们祈求好天气。"
+    },
+    {
+      "w": "predict",
+      "i": "/prɪˈdɪkt/",
+      "p": "v.",
+      "z": "预测",
+      "e": "Nobody can predict the result exactly.",
+      "ez": "没人能准确预测结果。"
+    },
+    {
+      "w": "pronounce",
+      "i": "/prəˈnaʊns/",
+      "p": "v.",
+      "z": "发音",
+      "e": "How do you pronounce this word?",
+      "ez": "这个词怎么念？"
+    },
+    {
+      "w": "publish",
+      "i": "/ˈpʌblɪʃ/",
+      "p": "v.",
+      "z": "出版；发布",
+      "e": "They published the report last week.",
+      "ez": "他们上周发布了报告。"
+    },
+    {
+      "w": "punish",
+      "i": "/ˈpʌnɪʃ/",
+      "p": "v.",
+      "z": "惩罚",
+      "e": "The school will punish students who cheat.",
+      "ez": "学校会处罚作弊的学生。"
+    },
+    {
+      "w": "quit",
+      "i": "/kwɪt/",
+      "p": "v.",
+      "z": "辞职；戒掉",
+      "e": "He quit smoking two years ago.",
+      "ez": "他两年前戒烟了。"
+    },
+    {
+      "w": "quote",
+      "i": "/kwoʊt/",
+      "p": "v.",
+      "z": "引用；报价",
+      "e": "She quoted a line from that poem.",
+      "ez": "她引用了那首诗里的一句。"
+    },
+    {
+      "w": "react",
+      "i": "/riˈækt/",
+      "p": "v.",
+      "z": "反应",
+      "e": "How did he react to the news?",
+      "ez": "他对这个消息有什么反应？"
+    },
+    {
+      "w": "recall",
+      "i": "/rɪˈkɔːl/",
+      "p": "v.",
+      "z": "回忆起",
+      "e": "I can't recall his name right now.",
+      "ez": "我现在想不起他的名字。"
+    },
+    {
+      "w": "reflect",
+      "i": "/rɪˈflekt/",
+      "p": "v.",
+      "z": "反映；反思",
+      "e": "The price reflects the quality here.",
+      "ez": "这里价格体现了质量。"
+    },
+    {
+      "w": "register",
+      "i": "/ˈredʒɪstər/",
+      "p": "v.",
+      "z": "登记；注册",
+      "e": "You need to register before the class.",
+      "ez": "上课前你需要在网上注册。"
+    },
+    {
+      "w": "regret",
+      "i": "/rɪˈɡret/",
+      "p": "v.",
+      "z": "后悔",
+      "e": "I regret not calling you earlier.",
+      "ez": "我后悔没早点给你打电话。"
+    },
+    {
+      "w": "reject",
+      "i": "/rɪˈdʒekt/",
+      "p": "v.",
+      "z": "拒绝；驳回",
+      "e": "They rejected his application again.",
+      "ez": "他们又驳回了他的申请。"
+    },
+    {
+      "w": "relax",
+      "i": "/rɪˈlæks/",
+      "p": "v.",
+      "z": "放松",
+      "e": "Relax, we still have plenty of time.",
+      "ez": "放松点，我们时间还多。"
+    },
+    {
+      "w": "release",
+      "i": "/rɪˈliːs/",
+      "p": "v.",
+      "z": "发布；释放",
+      "e": "The new film will release in May.",
+      "ez": "这部新片五月上映。"
+    },
+    {
+      "w": "rely",
+      "i": "/rɪˈlaɪ/",
+      "p": "v.",
+      "z": "依靠（on）",
+      "e": "You can rely on me for this.",
+      "ez": "这事你可以靠我。"
+    },
+    {
+      "w": "rent",
+      "i": "/rent/",
+      "p": "v.",
+      "z": "租",
+      "e": "We rent a small flat near school.",
+      "ez": "我们在学校附近租了个小公寓。"
+    },
+    {
+      "w": "rescue",
+      "i": "/ˈreskjuː/",
+      "p": "v.",
+      "z": "营救",
+      "e": "They rescued two people from the river.",
+      "ez": "他们从河里救起两个人。"
+    },
+    {
+      "w": "resist",
+      "i": "/rɪˈzɪst/",
+      "p": "v.",
+      "z": "抵抗；忍住",
+      "e": "I can't resist this chocolate cake.",
+      "ez": "我抵挡不住这个巧克力蛋糕。"
+    },
+    {
+      "w": "respond",
+      "i": "/rɪˈspɑːnd/",
+      "p": "v.",
+      "z": "回应",
+      "e": "He didn't respond to my message.",
+      "ez": "他没回应我的消息。"
+    },
+    {
+      "w": "retire",
+      "i": "/rɪˈtaɪər/",
+      "p": "v.",
+      "z": "退休",
+      "e": "My father will retire next spring.",
+      "ez": "我爸明年春天退休。"
+    },
+    {
+      "w": "review",
+      "i": "/rɪˈvjuː/",
+      "p": "v.",
+      "z": "复习；回顾",
+      "e": "Review the notes before the exam.",
+      "ez": "考前复习一下笔记。"
+    },
+    {
+      "w": "risk",
+      "i": "/rɪsk/",
+      "p": "v.",
+      "z": "冒险",
+      "e": "Don't risk your health for work.",
+      "ez": "别为了工作拿健康冒险。"
+    },
+    {
+      "w": "roll",
+      "i": "/roʊl/",
+      "p": "v.",
+      "z": "滚动；卷",
+      "e": "The ball rolled under the car.",
+      "ez": "球滚到车底下了。"
+    },
+    {
+      "w": "ruin",
+      "i": "/ˈruːɪn/",
+      "p": "v.",
+      "z": "毁掉",
+      "e": "The rain ruined our picnic.",
+      "ez": "这场雨毁了我们的野餐。"
+    },
+    {
+      "w": "rush",
+      "i": "/rʌʃ/",
+      "p": "v.",
+      "z": "匆忙行事",
+      "e": "Don't rush, we have enough time.",
+      "ez": "别急，我们时间够。"
+    },
+    {
+      "w": "sail",
+      "i": "/seɪl/",
+      "p": "v.",
+      "z": "航行",
+      "e": "They sailed along the coast for days.",
+      "ez": "他们沿着海岸航行了好几天。"
+    },
+    {
+      "w": "satisfy",
+      "i": "/ˈsætɪsfaɪ/",
+      "p": "v.",
+      "z": "使满意",
+      "e": "The result didn't satisfy the customer.",
+      "ez": "这个结果没能让顾客满意。"
+    },
+    {
+      "w": "scare",
+      "i": "/sker/",
+      "p": "v.",
+      "z": "吓唬",
+      "e": "You scared me with that noise.",
+      "ez": "你那声音把我吓着了。"
+    },
+    {
+      "w": "scratch",
+      "i": "/skrætʃ/",
+      "p": "v.",
+      "z": "抓；挠",
+      "e": "The cat scratched my arm.",
+      "ez": "猫抓了我的手臂。"
+    },
+    {
+      "w": "scream",
+      "i": "/skriːm/",
+      "p": "v.",
+      "z": "尖叫",
+      "e": "She screamed when she saw the dog.",
+      "ez": "她看到狗时尖叫起来。"
+    },
+    {
+      "w": "search",
+      "i": "/sɜːrtʃ/",
+      "p": "v.",
+      "z": "搜索",
+      "e": "I searched everywhere but found nothing.",
+      "ez": "我到处找，但什么都没找到。"
+    },
+    {
+      "w": "seek",
+      "i": "/siːk/",
+      "p": "v.",
+      "z": "寻求",
+      "e": "He is seeking a better job now.",
+      "ez": "他现在在找更好的工作。"
+    },
+    {
+      "w": "select",
+      "i": "/sɪˈlekt/",
+      "p": "v.",
+      "z": "挑选",
+      "e": "Select one answer from the list.",
+      "ez": "从列表里选一个答案。"
+    },
+    {
+      "w": "serve",
+      "i": "/sɜːrv/",
+      "p": "v.",
+      "z": "服务；上菜",
+      "e": "They serve breakfast until ten.",
+      "ez": "他们供应早餐到十点。"
+    },
+    {
+      "w": "settle",
+      "i": "/ˈsetl/",
+      "p": "v.",
+      "z": "解决；安顿",
+      "e": "Let's settle this problem today.",
+      "ez": "我们今天把这个解决掉。"
+    },
+    {
+      "w": "shine",
+      "i": "/ʃaɪn/",
+      "p": "v.",
+      "z": "照耀；发光",
+      "e": "The sun is shining through the window.",
+      "ez": "阳光从窗户照进来。"
+    },
+    {
+      "w": "skip",
+      "i": "/skɪp/",
+      "p": "v.",
+      "z": "跳过；略过",
+      "e": "Don't skip breakfast, it's important.",
+      "ez": "别不吃早饭，这很重要。"
+    },
+    {
+      "w": "slip",
+      "i": "/slɪp/",
+      "p": "v.",
+      "z": "滑倒；溜走",
+      "e": "Be careful, you might slip on the ice.",
+      "ez": "小心，你可能会在冰上滑倒。"
+    },
+    {
+      "w": "smell",
+      "i": "/smel/",
+      "p": "v.",
+      "z": "闻起来",
+      "e": "The kitchen smells of fresh bread.",
+      "ez": "厨房里有新鲜面包的香味。"
+    },
+    {
+      "w": "sort",
+      "i": "/sɔːrt/",
+      "p": "v.",
+      "z": "分类；整理",
+      "e": "Sort the papers into two piles.",
+      "ez": "把文件分成两堆。"
+    },
+    {
+      "w": "spare",
+      "i": "/sper/",
+      "p": "v.",
+      "z": "抽出；让出",
+      "e": "Can you spare ten minutes for me?",
+      "ez": "能抽十分钟给我吗？"
+    },
+    {
+      "w": "squeeze",
+      "i": "/skwiːz/",
+      "p": "v.",
+      "z": "挤压；挤进",
+      "e": "Squeeze some lemon on the fish.",
+      "ez": "在鱼上挤点柠檬。"
+    },
+    {
+      "w": "stare",
+      "i": "/ster/",
+      "p": "v.",
+      "z": "盯着看",
+      "e": "Don't stare at people, it's rude.",
+      "ez": "别盯着人看，这很无礼。"
+    },
+    {
+      "w": "stir",
+      "i": "/stɜːr/",
+      "p": "v.",
+      "z": "搅拌",
+      "e": "Stir the soup for a few minutes.",
+      "ez": "把汤搅几分钟。"
+    },
+    {
+      "w": "store",
+      "i": "/stɔːr/",
+      "p": "v.",
+      "z": "储存",
+      "e": "Store the files on the cloud.",
+      "ez": "把文件存到云上。"
+    },
+    {
+      "w": "stretch",
+      "i": "/stretʃ/",
+      "p": "v.",
+      "z": "伸展",
+      "e": "Stand up and stretch your legs.",
+      "ez": "站起来伸展一下腿。"
+    },
+    {
+      "w": "submit",
+      "i": "/səbˈmɪt/",
+      "p": "v.",
+      "z": "提交",
+      "e": "Please submit the form by Monday.",
+      "ez": "请在周一前提交表格。"
+    },
+    {
+      "w": "supply",
+      "i": "/səˈplaɪ/",
+      "p": "v.",
+      "z": "供应",
+      "e": "They supply fresh food to the school.",
+      "ez": "他们给学校供应新鲜食材。"
+    },
+    {
+      "w": "support",
+      "i": "/səˈpɔːrt/",
+      "p": "v.",
+      "z": "支持",
+      "e": "My family supports my decision fully.",
+      "ez": "我家人完全支持我的决定。"
+    },
+    {
+      "w": "survive",
+      "i": "/sərˈvaɪv/",
+      "p": "v.",
+      "z": "存活；挺过",
+      "e": "Few plants survive this cold winter.",
+      "ez": "很少植物能挺过这个寒冬。"
+    },
+    {
+      "w": "swallow",
+      "i": "/ˈswɑːloʊ/",
+      "p": "v.",
+      "z": "吞下",
+      "e": "Swallow the pill with warm water.",
+      "ez": "用温水把药吞下去。"
+    },
+    {
+      "w": "sweep",
+      "i": "/swiːp/",
+      "p": "v.",
+      "z": "扫",
+      "e": "Sweep the floor after dinner.",
+      "ez": "晚饭后扫一下地。"
+    },
+    {
+      "w": "switch",
+      "i": "/swɪtʃ/",
+      "p": "v.",
+      "z": "转换；切换",
+      "e": "Switch off the light when you leave.",
+      "ez": "走的时候把灯关掉。"
+    },
+    {
+      "w": "tend",
+      "i": "/tend/",
+      "p": "v.",
+      "z": "倾向；照料",
+      "e": "People tend to forget names quickly.",
+      "ez": "人们往往很快就忘掉名字。"
+    },
+    {
+      "w": "test",
+      "i": "/test/",
+      "p": "v.",
+      "z": "测试",
+      "e": "We need to test the new system.",
+      "ez": "我们需要测试新系统。"
+    },
+    {
+      "w": "threaten",
+      "i": "/ˈθretn/",
+      "p": "v.",
+      "z": "威胁",
+      "e": "The rain threatens to ruin the crops.",
+      "ez": "这场雨有可能毁掉庄稼。"
+    },
+    {
+      "w": "tolerate",
+      "i": "/ˈtɑːləreɪt/",
+      "p": "v.",
+      "z": "容忍",
+      "e": "I can't tolerate that kind of noise.",
+      "ez": "那种噪音我受不了。"
+    },
+    {
+      "w": "translate",
+      "i": "/trænsˈleɪt/",
+      "p": "v.",
+      "z": "翻译",
+      "e": "Could you translate this sentence for me?",
+      "ez": "你能帮我翻译这句话吗？"
+    },
+    {
+      "w": "transport",
+      "i": "/trænˈspɔːrt/",
+      "p": "v.",
+      "z": "运输",
+      "e": "They transport goods by train.",
+      "ez": "他们用火车运货。"
+    },
+    {
+      "w": "trap",
+      "i": "/træp/",
+      "p": "v.",
+      "z": "困住；使陷入",
+      "e": "We got trapped in the lift.",
+      "ez": "我们被困在电梯里了。"
+    },
+    {
+      "w": "twist",
+      "i": "/twɪst/",
+      "p": "v.",
+      "z": "扭；拧",
+      "e": "He twisted his ankle on the stairs.",
+      "ez": "他在楼梯上扭了脚。"
+    },
+    {
+      "w": "urge",
+      "i": "/ɜːrdʒ/",
+      "p": "v.",
+      "z": "催促；力劝",
+      "e": "Doctors urge people to sleep more.",
+      "ez": "医生劝人们多睡觉。"
+    },
+    {
+      "w": "vary",
+      "i": "/ˈveri/",
+      "p": "v.",
+      "z": "变化；不同",
+      "e": "Prices vary from shop to shop.",
+      "ez": "各家店价格不一样。"
+    },
+    {
+      "w": "warn",
+      "i": "/wɔːrn/",
+      "p": "v.",
+      "z": "警告",
+      "e": "I warned him about the heavy traffic.",
+      "ez": "我提醒过他交通很堵。"
+    },
+    {
+      "w": "waste",
+      "i": "/weɪst/",
+      "p": "v.",
+      "z": "浪费",
+      "e": "Don't waste time on that argument.",
+      "ez": "别把时间浪费在那个争论上。"
+    },
+    {
+      "w": "weigh",
+      "i": "/weɪ/",
+      "p": "v.",
+      "z": "称重；重达",
+      "e": "This box weighs almost ten kilos.",
+      "ez": "这个箱子差不多十公斤。"
+    },
+    {
+      "w": "whisper",
+      "i": "/ˈwɪspər/",
+      "p": "v.",
+      "z": "小声说",
+      "e": "She whispered something in his ear.",
+      "ez": "她在他耳边小声说了句什么。"
+    },
+    {
+      "w": "wipe",
+      "i": "/waɪp/",
+      "p": "v.",
+      "z": "擦",
+      "e": "Wipe the table before we eat.",
+      "ez": "吃饭前把桌子擦一下。"
+    },
+    {
+      "w": "witness",
+      "i": "/ˈwɪtnəs/",
+      "p": "v.",
+      "z": "目睹",
+      "e": "I witnessed the whole accident.",
+      "ez": "我目睹了整个事故。"
+    },
+    {
+      "w": "wrap",
+      "i": "/ræp/",
+      "p": "v.",
+      "z": "包装；裹",
+      "e": "Wrap the gift in red paper.",
+      "ez": "用红纸把礼物包起来。"
+    },
+    {
+      "w": "yell",
+      "i": "/jel/",
+      "p": "v.",
+      "z": "大声叫喊",
+      "e": "Don't yell, the baby is sleeping.",
+      "ez": "别喊，孩子在睡觉。"
+    },
+    {
+      "w": "dig",
+      "i": "/dɪɡ/",
+      "p": "v.",
+      "z": "挖",
+      "e": "They dug a hole in the garden.",
+      "ez": "他们在花园里挖了个坑。"
+    },
+    {
+      "w": "fight",
+      "i": "/faɪt/",
+      "p": "v.",
+      "z": "战斗；争辩",
+      "e": "They fought over a small thing.",
+      "ez": "他们为一件小事吵了起来。"
+    },
+    {
+      "w": "hide",
+      "i": "/haɪd/",
+      "p": "v.",
+      "z": "藏；隐藏",
+      "e": "He hid the key under the mat.",
+      "ez": "他把钥匙藏在垫子下面。"
+    },
+    {
+      "w": "ring",
+      "i": "/rɪŋ/",
+      "p": "v.",
+      "z": "响；按铃",
+      "e": "The phone rang three times.",
+      "ez": "电话响了三次。"
+    },
+    {
+      "w": "potato",
+      "i": "/pəˈteɪtoʊ/",
+      "p": "n.",
+      "z": "土豆",
+      "e": "I'll cook potatoes with the chicken.",
+      "ez": "我把土豆和鸡肉一起做。"
+    },
+    {
+      "w": "blow",
+      "i": "/bloʊ/",
+      "p": "v.",
+      "z": "吹",
+      "e": "The wind blew my hat away.",
+      "ez": "风把我的帽子吹跑了。"
+    },
+    {
+      "w": "shoot",
+      "i": "/ʃuːt/",
+      "p": "v.",
+      "z": "射击；拍摄",
+      "e": "They shot the film in an old town.",
+      "ez": "他们在一座老城拍的这部电影。"
+    },
+    {
+      "w": "swing",
+      "i": "/swɪŋ/",
+      "p": "v.",
+      "z": "摇摆",
+      "e": "The door swung open in the wind.",
+      "ez": "门被风吹开了。"
+    }
+  ]
+}

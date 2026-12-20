@@ -1,0 +1,142 @@
+<UserControl x:Class="SentenceGym.Views.AiTutorView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:wv2="clr-namespace:Microsoft.Web.WebView2.Wpf;assembly=Microsoft.Web.WebView2.Wpf"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <!-- 顶部只留一条紧凑控制条：品牌、当前句、带入/复制都收在这里 -->
+        <Border Style="{StaticResource CardFlat}" Padding="14,10" Background="{DynamicResource SkySoftBrush}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+
+                <Border Width="38" Height="38" CornerRadius="10" Background="#4D6BFE"
+                        BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2"
+                        VerticalAlignment="Center">
+                    <TextBlock Text="DS" FontSize="15" FontWeight="Bold" Foreground="White"
+                               HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+
+                <StackPanel Grid.Column="1" Margin="12,0,12,0" VerticalAlignment="Center">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="DeepSeek 官网" FontSize="18" FontWeight="Bold" />
+                        <Border Background="#FFFFFF" CornerRadius="4" Padding="7,1" Margin="8,1,0,0"
+                                BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="1"
+                                VerticalAlignment="Center">
+                            <TextBlock Text="官网登录版" FontSize="10" FontWeight="Bold" Foreground="#3E5BD6" />
+                        </Border>
+                    </StackPanel>
+                    <TextBlock x:Name="HeaderSubtitle" Text="登录一次就记住 · 当前句可直接带入输入框"
+                               FontSize="11.5" Foreground="#3D4A66" Margin="0,2,0,0" />
+                    <TextBlock x:Name="ActionHint" Text="" FontSize="11.5" FontWeight="SemiBold"
+                               Foreground="{DynamicResource SuccessBrush}" Margin="0,2,0,0"
+                               TextWrapping="Wrap" Visibility="Collapsed" />
+                </StackPanel>
+
+                <!-- 所有动作收进当前句这一行，顶部只留品牌和状态，避免上方按钮被网页抢焦点 -->
+
+                <!-- 当前句：一条窄带，不再单独占一张卡 -->
+                <Border Grid.Row="1" Grid.ColumnSpan="3" Margin="0,8,0,0"
+                        Background="#F4F7FF" BorderBrush="#DCE5FF" BorderThickness="1"
+                        CornerRadius="8" Padding="10,5">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="2*" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <TextBlock x:Name="ContextLabel" Text="当前句" FontSize="10.5" FontWeight="Bold" Foreground="#64739B"
+                                   VerticalAlignment="Center" Margin="0,0,8,0" />
+
+                        <TextBlock x:Name="ContextEnglishText" Grid.Column="1" Text=""
+                                   FontSize="13" FontWeight="SemiBold" Foreground="#172033"
+                                   TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"
+                                   VerticalAlignment="Center" />
+
+                        <TextBlock x:Name="ContextChineseText" Grid.Column="2" Text=""
+                                   FontSize="11.5" Foreground="#6B7488" Margin="8,0,8,0"
+                                   TextWrapping="NoWrap" TextTrimming="CharacterEllipsis"
+                                   VerticalAlignment="Center" />
+
+                        <StackPanel Grid.Column="3" Orientation="Horizontal" VerticalAlignment="Center">
+                            <Button x:Name="ScopeButton" Content="范围：骨干" Style="{StaticResource SmallGhostButton}"
+                                    MinHeight="28" Padding="9,3" FontSize="11.5" Margin="0,0,7,0"
+                                    Click="Scope_Click" ToolTip="点一下切换：骨干 → 标准 → 完整；默认只看骨干" />
+                            <Button x:Name="InjectButton" Content="带入 DeepSeek" Style="{StaticResource ChunkyButton}"
+                                    MinHeight="30" Padding="11,4" FontSize="12" Click="InjectContext_Click" />
+                            <Button x:Name="CopyContextButton" Content="复制" Style="{StaticResource LinkButton}"
+                                    Margin="9,0,0,0" Click="CopyContext_Click" />
+                            <Button x:Name="ReloadButton" Content="刷新" Style="{StaticResource SmallGhostButton}"
+                                    MinHeight="28" Padding="9,3" FontSize="11.5" Margin="10,0,0,0"
+                                    Click="Reload_Click" />
+                            <Button x:Name="OpenExternalButton" Content="浏览器打开" Style="{StaticResource SmallGhostButton}"
+                                    MinHeight="28" Padding="9,3" FontSize="11.5" Margin="6,0,0,0"
+                                    Click="OpenExternal_Click" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Border>
+
+        <!-- 官网本体：占满剩余高度 -->
+        <Border Grid.Row="1" Margin="0,8,0,0" Style="{StaticResource CardFlat}" Padding="0"
+                ClipToBounds="True" Background="White">
+            <Grid>
+                <wv2:WebView2 x:Name="Browser" Visibility="Collapsed" />
+
+                <Border x:Name="LoadingPanel" Background="{DynamicResource WarmWhiteBrush}">
+                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" MaxWidth="520">
+                        <Border Width="42" Height="42" CornerRadius="12" Background="#4D6BFE"
+                                HorizontalAlignment="Center">
+                            <TextBlock Text="DS" FontSize="16" FontWeight="Bold" Foreground="White"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <TextBlock x:Name="LoadingTitle" Text="正在打开 DeepSeek 官网…" FontSize="16" FontWeight="Bold"
+                                   HorizontalAlignment="Center" Margin="0,14,0,0" />
+                        <TextBlock Text="第一次打开会慢一点；登录一次，之后会记住。"
+                                   FontSize="12" Foreground="{DynamicResource MutedBrush}"
+                                   HorizontalAlignment="Center" Margin="0,6,0,0" />
+                        <ProgressBar IsIndeterminate="True" Height="5" Width="220" Margin="0,18,0,0"
+                                     Foreground="#4D6BFE" Background="{DynamicResource SoftBrush}"
+                                     BorderThickness="0" />
+                        <TextBlock x:Name="LoadingDetail" Text="" FontSize="11"
+                                   Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap"
+                                   HorizontalAlignment="Center" Margin="0,14,0,0" TextAlignment="Center" />
+                    </StackPanel>
+                </Border>
+
+                <Border x:Name="FallbackPanel" Background="{DynamicResource WarmWhiteBrush}" Visibility="Collapsed">
+                    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" MaxWidth="560">
+                        <TextBlock Text="官网没能直接在应用里打开" FontSize="18" FontWeight="Bold"
+                                   HorizontalAlignment="Center" />
+                        <TextBlock x:Name="FallbackDetail" Text="可以先用默认浏览器登录 DeepSeek；登录状态会留在浏览器里。"
+                                   FontSize="12.5" Foreground="{DynamicResource MutedBrush}"
+                                   TextWrapping="Wrap" TextAlignment="Center" Margin="0,8,0,0" />
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,18,0,0">
+                            <Button Content="用浏览器打开 DeepSeek" Click="OpenExternal_Click" />
+                            <Button Content="再试一次" Style="{StaticResource GhostButton}" Margin="10,0,0,0"
+                                    Click="Retry_Click" />
+                        </StackPanel>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+    </Grid>
+</UserControl>

@@ -1,0 +1,130 @@
+<UserControl x:Class="SentenceGym.Views.WordLabView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="Transparent">
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel>
+
+            <!-- 1 素材 -->
+            <Border Style="{StaticResource CardFlat}">
+                <StackPanel>
+                    <TextBlock Text="1  素材" Style="{StaticResource SectionTitle}" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,10"
+                               Text="从哪儿来都行：B 站评论、网页里的句子、自己想到的一句。粘进来就能练。" />
+
+                    <TextBox x:Name="SrcBox" Height="92" FontSize="13" Padding="10,8"
+                             AcceptsReturn="True" TextWrapping="Wrap"
+                             VerticalScrollBarVisibility="Auto"
+                             TextChanged="SrcBox_TextChanged" />
+
+                    <Grid Margin="0,8,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBox x:Name="UrlBox" FontSize="12" Padding="9,7"
+                                 VerticalContentAlignment="Center" />
+                        <Button Grid.Column="1" Content="打开网页" Style="{StaticResource SmallGhostButton}"
+                                Margin="8,0,0,0" Click="OpenUrl_Click" />
+                        <Button Grid.Column="2" Content="抓正文" Style="{StaticResource SmallGhostButton}"
+                                Margin="8,0,0,0" Click="FetchUrl_Click" />
+                    </Grid>
+
+                    <Grid Margin="0,8,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="参考英文" Style="{StaticResource Caption}" VerticalAlignment="Center"
+                                   Margin="0,0,10,0" />
+                        <TextBox x:Name="RefBox" Grid.Column="1" FontSize="13" Padding="9,7"
+                                 TextChanged="RefBox_TextChanged" />
+                    </Grid>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
+                        <Button Content="拆成单词" Style="{StaticResource ChunkyButton}" Padding="16,8"
+                                MinHeight="38" FontSize="12.5" Click="BuildTiles_Click" />
+                        <Button Content="清空" Style="{StaticResource GhostButton}" Padding="14,8"
+                                MinHeight="38" FontSize="12.5" Margin="8,0,0,0" Click="Clear_Click" />
+                        <TextBlock x:Name="SourceMsg" Style="{StaticResource Caption}" VerticalAlignment="Center"
+                                   Margin="12,0,0,0" />
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- 2 拼单词 -->
+            <Border Style="{StaticResource CardFlat}" Margin="0,14,0,0">
+                <StackPanel>
+                    <DockPanel>
+                        <TextBlock Text="2  拼单词" Style="{StaticResource SectionTitle}" VerticalAlignment="Center" />
+                        <TextBlock x:Name="PuzzleHint" Style="{StaticResource Caption}" Margin="10,0,0,0"
+                                   VerticalAlignment="Center"
+                                   Text="拖动单词，按 从左到右 → 从上到下 摆好，再点检测" />
+                    </DockPanel>
+
+                    <Border x:Name="PuzzleHost" Height="250" Margin="0,10,0,0" ClipToBounds="True"
+                            Background="{StaticResource CanvasBrush}" BorderBrush="{StaticResource SoftBorderBrush}"
+                            BorderThickness="1" CornerRadius="14">
+                        <Grid>
+                            <Canvas x:Name="PuzzleCanvas" />
+                            <TextBlock x:Name="PuzzleEmpty" HorizontalAlignment="Center" VerticalAlignment="Center"
+                                       FontSize="13" Foreground="{StaticResource MutedBrush}"
+                                       Text="先把素材拆成单词" />
+                        </Grid>
+                    </Border>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                        <Button Content="检测顺序" Style="{StaticResource ChunkyButton}" Padding="14,7"
+                                MinHeight="36" FontSize="12.5" Click="CheckPuzzle_Click" />
+                        <Button Content="打乱重摆" Style="{StaticResource GhostButton}" Padding="14,7"
+                                MinHeight="36" FontSize="12.5" Margin="8,0,0,0" Click="ShufflePuzzle_Click" />
+                        <TextBlock x:Name="PuzzleMsg" Style="{StaticResource Caption}" VerticalAlignment="Center"
+                                   Margin="12,0,0,0" />
+                    </StackPanel>
+
+                    <Border Height="1" Background="{DynamicResource SoftBorderBrush}" Margin="0,14,0,12" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,0,0,8"
+                               Text="不想拖也行：点下面的词，按顺序点进「你的句子」，再检测。" />
+
+                    <WrapPanel x:Name="WordBank" />
+
+                    <Border Background="{DynamicResource SurfaceWarmBrush}" CornerRadius="10" Padding="10,8"
+                            Margin="0,10,0,0" MinHeight="52">
+                        <WrapPanel x:Name="LinePanel" />
+                    </Border>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                        <Button Content="检测点选" Style="{StaticResource GhostButton}" Padding="14,7"
+                                MinHeight="34" FontSize="12.5" Click="CheckLine_Click" />
+                        <Button Content="清空句子" Style="{StaticResource GhostButton}" Padding="14,7"
+                                MinHeight="34" FontSize="12.5" Margin="8,0,0,0" Click="ClearLine_Click" />
+                        <TextBlock x:Name="LineMsg" Style="{StaticResource Caption}" VerticalAlignment="Center"
+                                   Margin="12,0,0,0" />
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+
+            <!-- 3 直接打，马上对比 -->
+            <Border Style="{StaticResource CardFlat}" Margin="0,14,0,0">
+                <StackPanel>
+                    <TextBlock Text="3  直接打英文，马上对比" Style="{StaticResource SectionTitle}" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,10"
+                               Text="不走拼图，直接照着素材把英文打出来；每敲一个字都在比对，错了立刻看见。" />
+
+                    <TextBox x:Name="TypeBox" FontSize="15" Padding="11,9" TextWrapping="Wrap"
+                             AcceptsReturn="True" Height="70" TextChanged="TypeBox_TextChanged" />
+
+                    <Border Background="{StaticResource SurfaceWarmBrush}" CornerRadius="10" Padding="12,10"
+                            Margin="0,10,0,0">
+                        <StackPanel>
+                            <TextBlock x:Name="TargetText" FontSize="14" TextWrapping="Wrap" />
+                            <TextBlock x:Name="DiffText" Style="{StaticResource Caption}" Margin="0,6,0,0" />
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Border>
+
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

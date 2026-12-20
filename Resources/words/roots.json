@@ -1,0 +1,278 @@
+{
+  "Families": [
+    {
+      "Key": "ex-",
+      "Kind": "前缀",
+      "Meaning": "向外 · 出来",
+      "Note": "把动作从里面送到外面：出口、输出、暴露、表达。expensive 也在这棵树里，但它是「把钱花出去」，不是单纯的「向外」。",
+      "Words": [
+        { "Word": "exit", "Meaning": "出口；离开", "Formula": "ex（向外）+ it（走）→ 走出去", "Highlight": "ex" },
+        { "Word": "export", "Meaning": "出口；输出", "Formula": "ex（向外）+ port（带）→ 带出去", "Highlight": "ex" },
+        { "Word": "expose", "Meaning": "暴露；展示", "Formula": "ex（向外）+ pose（放）→ 放到外面", "Highlight": "ex" },
+        { "Word": "express", "Meaning": "表达；快递", "Formula": "ex（向外）+ press（压）→ 把想法压出来", "Highlight": "ex" },
+        { "Word": "expand", "Meaning": "扩大；展开", "Formula": "ex（向外）+ pand（展开）→ 向外展开", "Highlight": "ex" },
+        { "Word": "exclude", "Meaning": "排除；不包括", "Formula": "ex（向外）+ clude（关）→ 关在外面", "Highlight": "ex" },
+        { "Word": "expensive", "Meaning": "昂贵的", "Formula": "ex（向外）+ pens（称量 / 支付）→ 钱花出去", "Highlight": "ex" }
+      ]
+    },
+    {
+      "Key": "re-",
+      "Kind": "前缀",
+      "Meaning": "回 · 再",
+      "Note": "同一个动作再来一次，或者回到原处。复习、返回、重建，都是这一族。",
+      "Words": [
+        { "Word": "return", "Meaning": "返回；归还", "Formula": "re（回）+ turn（转）→ 转回来", "Highlight": "re" },
+        { "Word": "review", "Meaning": "复习；回顾", "Formula": "re（再）+ view（看）→ 再看一遍", "Highlight": "re" },
+        { "Word": "repeat", "Meaning": "重复", "Formula": "re（再）+ peat（请求）→ 再来一次", "Highlight": "re" },
+        { "Word": "rebuild", "Meaning": "重建", "Formula": "re（再）+ build（建）→ 再建一次", "Highlight": "re" },
+        { "Word": "remind", "Meaning": "提醒", "Formula": "re（再）+ mind（心 / 想）→ 再放进心里", "Highlight": "re" },
+        { "Word": "replay", "Meaning": "重播；重放", "Formula": "re（再）+ play（放）→ 再放一遍", "Highlight": "re" }
+      ]
+    },
+    {
+      "Key": "pre-",
+      "Kind": "前缀",
+      "Meaning": "前 · 预先",
+      "Note": "在事情发生之前先做：预习、预测、预付。看到 pre，就先想「提前」。",
+      "Words": [
+        { "Word": "preview", "Meaning": "预习；预览", "Formula": "pre（前）+ view（看）→ 先看", "Highlight": "pre" },
+        { "Word": "prepare", "Meaning": "准备", "Formula": "pre（前）+ pare（弄好）→ 事先弄好", "Highlight": "pre" },
+        { "Word": "predict", "Meaning": "预测", "Formula": "pre（前）+ dict（说）→ 提前说", "Highlight": "pre" },
+        { "Word": "prevent", "Meaning": "阻止；预防", "Formula": "pre（前）+ vent（来）→ 先来挡在前面", "Highlight": "pre" },
+        { "Word": "prepay", "Meaning": "预付", "Formula": "pre（前）+ pay（付）→ 先付钱", "Highlight": "pre" },
+        { "Word": "preschool", "Meaning": "学前班", "Formula": "pre（前）+ school（学校）→ 上学之前", "Highlight": "pre" }
+      ]
+    },
+    {
+      "Key": "un-",
+      "Kind": "前缀",
+      "Meaning": "不 · 相反动作",
+      "Note": "最直白的一个否定前缀：把后面的词反过来。unlock 不是「不锁」，而是「把锁打开」。",
+      "Words": [
+        { "Word": "unhappy", "Meaning": "不开心的", "Formula": "un（不）+ happy（开心）", "Highlight": "un" },
+        { "Word": "unable", "Meaning": "不能的", "Formula": "un（不）+ able（能）", "Highlight": "un" },
+        { "Word": "unlock", "Meaning": "解锁；打开", "Formula": "un（相反）+ lock（锁）→ 把锁打开", "Highlight": "un" },
+        { "Word": "unknown", "Meaning": "未知的", "Formula": "un（不）+ known（已知的）", "Highlight": "un" },
+        { "Word": "unfair", "Meaning": "不公平的", "Formula": "un（不）+ fair（公平）", "Highlight": "un" },
+        { "Word": "unpack", "Meaning": "打开包装；拆包", "Formula": "un（相反）+ pack（打包）→ 把包拆开", "Highlight": "un" }
+      ]
+    },
+    {
+      "Key": "dis-",
+      "Kind": "前缀",
+      "Meaning": "分开 · 否定",
+      "Note": "有时是「不」，有时是「分开、离开」。discover 是揭开盖子看见，不是「不覆盖」。",
+      "Words": [
+        { "Word": "disagree", "Meaning": "不同意", "Formula": "dis（不）+ agree（同意）", "Highlight": "dis" },
+        { "Word": "disappear", "Meaning": "消失", "Formula": "dis（不）+ appear（出现）→ 不出现了", "Highlight": "dis" },
+        { "Word": "discover", "Meaning": "发现", "Formula": "dis（分开）+ cover（盖）→ 揭开盖子", "Highlight": "dis" },
+        { "Word": "disconnect", "Meaning": "断开；脱节", "Formula": "dis（分开）+ connect（连接）", "Highlight": "dis" },
+        { "Word": "dislike", "Meaning": "不喜欢", "Formula": "dis（不）+ like（喜欢）", "Highlight": "dis" },
+        { "Word": "distrust", "Meaning": "不信任", "Formula": "dis（不）+ trust（信任）", "Highlight": "dis" }
+      ]
+    },
+    {
+      "Key": "inter-",
+      "Kind": "前缀",
+      "Meaning": "之间 · 相互",
+      "Note": "国家之间、网络之间、人和人之间。看到 inter，就想「中间那层关系」。",
+      "Words": [
+        { "Word": "international", "Meaning": "国际的", "Formula": "inter（之间）+ national（国家的）→ 国家之间", "Highlight": "inter" },
+        { "Word": "internet", "Meaning": "互联网", "Formula": "inter（之间）+ net（网络）→ 网络之间", "Highlight": "inter" },
+        { "Word": "interview", "Meaning": "面试；采访", "Formula": "inter（相互）+ view（看）→ 面对面看", "Highlight": "inter" },
+        { "Word": "interact", "Meaning": "互动", "Formula": "inter（相互）+ act（做）→ 相互做", "Highlight": "inter" },
+        { "Word": "interchange", "Meaning": "交换；互换", "Formula": "inter（相互）+ change（换）", "Highlight": "inter" }
+      ]
+    },
+    {
+      "Key": "trans-",
+      "Kind": "前缀",
+      "Meaning": "穿过 · 转移",
+      "Note": "从一边到另一边：运过去、翻过去、换过去。translate 是把意思带过语言这条河。",
+      "Words": [
+        { "Word": "transport", "Meaning": "运输", "Formula": "trans（穿过）+ port（带）→ 带过去", "Highlight": "trans" },
+        { "Word": "translate", "Meaning": "翻译", "Formula": "trans（穿过）+ late（带）→ 把意思带过去", "Highlight": "trans" },
+        { "Word": "transfer", "Meaning": "转移；换乘", "Formula": "trans（穿过）+ fer（带）→ 带到另一边", "Highlight": "trans" },
+        { "Word": "transform", "Meaning": "改变；转化", "Formula": "trans（穿过）+ form（形状）→ 换一个形状", "Highlight": "trans" },
+        { "Word": "transplant", "Meaning": "移植", "Formula": "trans（转移）+ plant（种）→ 移过去种", "Highlight": "trans" }
+      ]
+    },
+    {
+      "Key": "tele-",
+      "Kind": "前缀",
+      "Meaning": "远 · 远程",
+      "Note": "把声音、画面、工作送到远处。电话、电视、望远镜，都是「远」加一个动作。",
+      "Words": [
+        { "Word": "telephone", "Meaning": "电话", "Formula": "tele（远）+ phone（声音）→ 远处传声", "Highlight": "tele" },
+        { "Word": "television", "Meaning": "电视", "Formula": "tele（远）+ vision（看）→ 远处看", "Highlight": "tele" },
+        { "Word": "telescope", "Meaning": "望远镜", "Formula": "tele（远）+ scope（看）→ 看远处", "Highlight": "tele" },
+        { "Word": "telegram", "Meaning": "电报", "Formula": "tele（远）+ gram（写）→ 远处写来", "Highlight": "tele" },
+        { "Word": "telework", "Meaning": "远程办公", "Formula": "tele（远）+ work（工作）→ 远处工作", "Highlight": "tele" }
+      ]
+    },
+    {
+      "Key": "spect",
+      "Kind": "词根",
+      "Meaning": "看",
+      "Note": "spect 是「看」的骨架。inspect 往里看，respect 再看一眼，prospect 向前看。",
+      "Words": [
+        { "Word": "inspect", "Meaning": "检查；视察", "Formula": "in（往里）+ spect（看）→ 往里看", "Highlight": "spect" },
+        { "Word": "respect", "Meaning": "尊重", "Formula": "re（再）+ spect（看）→ 值得再看一眼", "Highlight": "spect" },
+        { "Word": "suspect", "Meaning": "怀疑；嫌疑人", "Formula": "sus（下面）+ spect（看）→ 从下面看", "Highlight": "spect" },
+        { "Word": "spectator", "Meaning": "观众", "Formula": "spect（看）+ ator（人）→ 看的人", "Highlight": "spect" },
+        { "Word": "prospect", "Meaning": "前景；可能性", "Formula": "pro（向前）+ spect（看）→ 向前看", "Highlight": "spect" },
+        { "Word": "spectacle", "Meaning": "景象；奇观", "Formula": "spect（看）+ acle（东西）→ 看的东西", "Highlight": "spect" }
+      ]
+    },
+    {
+      "Key": "port",
+      "Kind": "词根",
+      "Meaning": "带 · 运",
+      "Note": "port 是「带」。import 带进来，export 带出去，support 从下面托住。",
+      "Words": [
+        { "Word": "import", "Meaning": "进口；输入", "Formula": "im（进入）+ port（带）→ 带进来", "Highlight": "port" },
+        { "Word": "export", "Meaning": "出口；输出", "Formula": "ex（向外）+ port（带）→ 带出去", "Highlight": "port" },
+        { "Word": "transport", "Meaning": "运输", "Formula": "trans（穿过）+ port（带）→ 带过去", "Highlight": "port" },
+        { "Word": "portable", "Meaning": "便携的", "Formula": "port（带）+ able（能）→ 能带的", "Highlight": "port" },
+        { "Word": "support", "Meaning": "支持；支撑", "Formula": "sup（下面）+ port（带）→ 从下面托住", "Highlight": "port" },
+        { "Word": "report", "Meaning": "报告", "Formula": "re（回）+ port（带）→ 把消息带回来", "Highlight": "port" }
+      ]
+    },
+    {
+      "Key": "dict",
+      "Kind": "词根",
+      "Meaning": "说",
+      "Note": "dict 是「说」。predict 提前说，contradict 反着说，verdict 说真话。",
+      "Words": [
+        { "Word": "dictionary", "Meaning": "词典", "Formula": "dict（说）+ ionary（东西）→ 说话的工具书", "Highlight": "dict" },
+        { "Word": "predict", "Meaning": "预测", "Formula": "pre（前）+ dict（说）→ 提前说", "Highlight": "dict" },
+        { "Word": "dictate", "Meaning": "口述；命令", "Formula": "dict（说）+ ate（做）→ 说给人记", "Highlight": "dict" },
+        { "Word": "contradict", "Meaning": "反驳；矛盾", "Formula": "contra（相反）+ dict（说）→ 反着说", "Highlight": "dict" },
+        { "Word": "verdict", "Meaning": "裁决；结论", "Formula": "ver（真）+ dict（说）→ 说出真相", "Highlight": "dict" }
+      ]
+    },
+    {
+      "Key": "scrib / script",
+      "Kind": "词根",
+      "Meaning": "写",
+      "Note": "scrib 和 script 是一家人，都是「写」。describe 写下来，manuscript 手写，subscribe 在下面签名。",
+      "Words": [
+        { "Word": "describe", "Meaning": "描述", "Formula": "de（向下）+ scribe（写）→ 写下来", "Highlight": "scribe" },
+        { "Word": "prescription", "Meaning": "处方", "Formula": "pre（前）+ script（写）→ 事先写好的", "Highlight": "script" },
+        { "Word": "manuscript", "Meaning": "手稿", "Formula": "manu（手）+ script（写）→ 手写的稿子", "Highlight": "script" },
+        { "Word": "subscribe", "Meaning": "订阅；署名", "Formula": "sub（下面）+ scribe（写）→ 在下面签名", "Highlight": "scribe" },
+        { "Word": "script", "Meaning": "剧本；脚本", "Formula": "script（写）→ 写出来的东西", "Highlight": "script" },
+        { "Word": "transcript", "Meaning": "抄本；成绩单", "Formula": "trans（转移）+ script（写）→ 抄过去", "Highlight": "script" }
+      ]
+    },
+    {
+      "Key": "tract",
+      "Kind": "词根",
+      "Meaning": "拉 · 拖",
+      "Note": "tract 是「拉」。attract 拉向你，extract 拉出来，distract 把注意力拉走。",
+      "Words": [
+        { "Word": "attract", "Meaning": "吸引", "Formula": "at（向）+ tract（拉）→ 拉向你", "Highlight": "tract" },
+        { "Word": "contract", "Meaning": "合同；收缩", "Formula": "con（一起）+ tract（拉）→ 拉到一起", "Highlight": "tract" },
+        { "Word": "extract", "Meaning": "提取；拔出", "Formula": "ex（向外）+ tract（拉）→ 拉出来", "Highlight": "tract" },
+        { "Word": "distract", "Meaning": "分心", "Formula": "dis（分开）+ tract（拉）→ 把注意力拉走", "Highlight": "tract" },
+        { "Word": "tractor", "Meaning": "拖拉机", "Formula": "tract（拉）+ or（物）→ 拉东西的机器", "Highlight": "tract" },
+        { "Word": "subtract", "Meaning": "减去", "Formula": "sub（下面）+ tract（拉）→ 从下面拉走", "Highlight": "tract" }
+      ]
+    },
+    {
+      "Key": "form",
+      "Kind": "词根",
+      "Meaning": "形状 · 形成",
+      "Note": "form 是「形状」。transform 换形状，uniform 一个形状，inform 把信息放进脑子。",
+      "Words": [
+        { "Word": "transform", "Meaning": "改变；转化", "Formula": "trans（穿过）+ form（形状）→ 换形状", "Highlight": "form" },
+        { "Word": "uniform", "Meaning": "制服；统一的", "Formula": "uni（一）+ form（形状）→ 一个形状", "Highlight": "form" },
+        { "Word": "reform", "Meaning": "改革", "Formula": "re（再）+ form（形状）→ 重新塑形", "Highlight": "form" },
+        { "Word": "inform", "Meaning": "通知；告知", "Formula": "in（进入）+ form（形状）→ 把信息放进脑子", "Highlight": "form" },
+        { "Word": "format", "Meaning": "格式；版式", "Formula": "form（形状）+ at → 排成的样子", "Highlight": "form" },
+        { "Word": "formula", "Meaning": "公式；配方", "Formula": "form（形状）+ ula（小）→ 小模型", "Highlight": "form" }
+      ]
+    },
+    {
+      "Key": "vis / vid",
+      "Kind": "词根",
+      "Meaning": "看",
+      "Note": "vis 和 vid 都是「看」。visible 能看见，vision 视力，video 看的东西。",
+      "Words": [
+        { "Word": "visible", "Meaning": "可见的", "Formula": "vis（看）+ ible（能）→ 能看见的", "Highlight": "vis" },
+        { "Word": "vision", "Meaning": "视力；愿景", "Formula": "vis（看）+ ion（名词）→ 看的能力", "Highlight": "vis" },
+        { "Word": "video", "Meaning": "视频", "Formula": "vid（看）+ eo → 看的东西", "Highlight": "vid" },
+        { "Word": "provide", "Meaning": "提供", "Formula": "pro（向前）+ vide（看）→ 提前看到、准备好", "Highlight": "vid" },
+        { "Word": "evidence", "Meaning": "证据", "Formula": "e（出）+ vid（看）+ ence → 看出来的东西", "Highlight": "vid" },
+        { "Word": "revise", "Meaning": "复习；修改", "Formula": "re（再）+ vise（看）→ 再看一遍", "Highlight": "vis" }
+      ]
+    },
+    {
+      "Key": "graph",
+      "Kind": "词根",
+      "Meaning": "写 · 画",
+      "Note": "graph 是「写、画、记录」。photograph 用光画，biography 写一生，geography 画地球。",
+      "Words": [
+        { "Word": "photograph", "Meaning": "照片", "Formula": "photo（光）+ graph（画）→ 用光画下来", "Highlight": "graph" },
+        { "Word": "biography", "Meaning": "传记", "Formula": "bio（生命）+ graph（写）→ 写一生", "Highlight": "graph" },
+        { "Word": "geography", "Meaning": "地理", "Formula": "geo（地球）+ graph（画）→ 画地球", "Highlight": "graph" },
+        { "Word": "paragraph", "Meaning": "段落", "Formula": "para（旁边）+ graph（写）→ 写在旁边的一段", "Highlight": "graph" },
+        { "Word": "autograph", "Meaning": "签名", "Formula": "auto（自己）+ graph（写）→ 自己写", "Highlight": "graph" },
+        { "Word": "graph", "Meaning": "图表", "Formula": "graph（画）→ 画出来的东西", "Highlight": "graph" }
+      ]
+    },
+    {
+      "Key": "struct",
+      "Kind": "词根",
+      "Meaning": "建 · 堆",
+      "Note": "struct 是「建」。construct 建在一起，instruct 在脑子里建，obstruct 挡着不让建。",
+      "Words": [
+        { "Word": "construct", "Meaning": "建造；构建", "Formula": "con（一起）+ struct（建）→ 建在一起", "Highlight": "struct" },
+        { "Word": "structure", "Meaning": "结构", "Formula": "struct（建）+ ure（名词）→ 建法", "Highlight": "struct" },
+        { "Word": "instruct", "Meaning": "指导；指示", "Formula": "in（进入）+ struct（建）→ 在脑子里建起来", "Highlight": "struct" },
+        { "Word": "obstruct", "Meaning": "阻碍", "Formula": "ob（挡）+ struct（建）→ 挡着不让建", "Highlight": "struct" },
+        { "Word": "destruct", "Meaning": "破坏", "Formula": "de（向下）+ struct（建）→ 拆掉", "Highlight": "struct" }
+      ]
+    },
+    {
+      "Key": "aud",
+      "Kind": "词根",
+      "Meaning": "听",
+      "Note": "aud 是「听」。audio 听的东西，audience 听的人，audible 听得见。",
+      "Words": [
+        { "Word": "audio", "Meaning": "音频", "Formula": "aud（听）+ io → 听的东西", "Highlight": "aud" },
+        { "Word": "audience", "Meaning": "观众；听众", "Formula": "aud（听）+ ience（人）→ 听的人", "Highlight": "aud" },
+        { "Word": "audible", "Meaning": "听得见的", "Formula": "aud（听）+ ible（能）→ 能听见的", "Highlight": "aud" },
+        { "Word": "auditorium", "Meaning": "礼堂；观众席", "Formula": "aud（听）+ itorium（地方）→ 听的地方", "Highlight": "aud" },
+        { "Word": "audition", "Meaning": "试镜；试听", "Formula": "aud（听）+ ition（名词）→ 听一听", "Highlight": "aud" }
+      ]
+    },
+    {
+      "Key": "-ful",
+      "Kind": "后缀",
+      "Meaning": "充满 · 有…的",
+      "Note": "后缀放在词尾，负责改变词性。ful 就是「装满了」。helpful 是装满了帮助。",
+      "Words": [
+        { "Word": "helpful", "Meaning": "有帮助的", "Formula": "help（帮助）+ ful（充满）", "Highlight": "ful" },
+        { "Word": "useful", "Meaning": "有用的", "Formula": "use（用）+ ful（充满）", "Highlight": "ful" },
+        { "Word": "careful", "Meaning": "小心的", "Formula": "care（小心）+ ful（充满）", "Highlight": "ful" },
+        { "Word": "beautiful", "Meaning": "美丽的", "Formula": "beauty（美）+ ful（充满）", "Highlight": "ful" },
+        { "Word": "hopeful", "Meaning": "有希望的", "Formula": "hope（希望）+ ful（充满）", "Highlight": "ful" },
+        { "Word": "powerful", "Meaning": "强大的", "Formula": "power（力量）+ ful（充满）", "Highlight": "ful" }
+      ]
+    },
+    {
+      "Key": "-less",
+      "Kind": "后缀",
+      "Meaning": "没有 · 无…的",
+      "Note": "less 和 ful 正好相反：一个装满，一个没有。hopeful 有希望，hopeless 没希望。",
+      "Words": [
+        { "Word": "hopeless", "Meaning": "绝望的", "Formula": "hope（希望）+ less（没有）", "Highlight": "less" },
+        { "Word": "useless", "Meaning": "无用的", "Formula": "use（用）+ less（没有）", "Highlight": "less" },
+        { "Word": "careless", "Meaning": "粗心的", "Formula": "care（小心）+ less（没有）", "Highlight": "less" },
+        { "Word": "fearless", "Meaning": "无畏的", "Formula": "fear（害怕）+ less（没有）", "Highlight": "less" },
+        { "Word": "endless", "Meaning": "无尽的", "Formula": "end（尽头）+ less（没有）", "Highlight": "less" }
+      ]
+    }
+  ]
+}

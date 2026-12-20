@@ -1,0 +1,1168 @@
+{
+  "phonetic": {
+    "wi-fi": "/ˈwaɪ faɪ/",
+    "pin": "/pɪn/",
+    "ai": "/ˌeɪ ˈaɪ/",
+    "atm": "/ˌeɪ tiː ˈem/",
+    "mr": "/ˈmɪstər/",
+    "mrs": "/ˈmɪsɪz/",
+    "ms": "/mɪz/",
+    "dr": "/ˈdɑːktər/",
+    "a.m.": "/ˌeɪ ˈem/",
+    "p.m": "/ˌpiː ˈem/",
+    "p.m.": "/ˌpiː ˈem/",
+    "e-mail": "/ˈiː meɪl/",
+    "email": "/ˈiː meɪl/",
+    "ok": "/ˌoʊ ˈkeɪ/",
+    "xiao": "/ʃaʊ/",
+    "wang": "/wɑːŋ/",
+    "li": "/liː/",
+    "zhang": "/dʒɑːŋ/",
+    "liu": "/ljuː/",
+    "chen": "/tʃən/",
+    "xi'an": "/ˌʃiːˈɑːn/",
+    "shanghai": "/ˌʃæŋˈhaɪ/",
+    "china": "/ˈtʃaɪnə/",
+    "euro": "/ˈjʊroʊ/",
+    "euros": "/ˈjʊroʊz/",
+    "autumn": "/ˈɔːtəm/",
+    "afternoon": "/ˌæftərˈnuːn/",
+    "ahead": "/əˈhed/",
+    "aisle": "/aɪl/",
+    "ambitious": "/æmˈbɪʃəs/",
+    "arm": "/ɑːrm/",
+    "awareness": "/əˈwernəs/",
+    "back": "/bæk/",
+    "backup": "/ˈbækʌp/",
+    "basketball": "/ˈbæskɪtbɔːl/",
+    "big": "/bɪɡ/",
+    "bigger": "/ˈbɪɡər/",
+    "bit": "/bɪt/",
+    "blue": "/bluː/",
+    "break": "/breɪk/",
+    "cancel": "/ˈkænsl/",
+    "cancelled": "/ˈkænsld/",
+    "cannot": "/ˈkænɑːt/",
+    "care": "/ker/",
+    "check-out": "/ˈtʃek aʊt/",
+    "checkout": "/ˈtʃekaʊt/",
+    "check-up": "/ˈtʃekʌp/",
+    "classroom": "/ˈklæsruːm/",
+    "clear": "/klɪr/",
+    "client": "/ˈklaɪənt/",
+    "cloudy": "/ˈklaʊdi/",
+    "controversial": "/ˌkɑːntrəˈvɜːrʃl/",
+    "credit": "/ˈkredɪt/",
+    "dark": "/dɑːrk/",
+    "desk": "/desk/",
+    "development": "/dɪˈveləpmənt/",
+    "disconnect": "/ˌdɪskəˈnekt/",
+    "disconnecting": "/ˌdɪskəˈnektɪŋ/",
+    "dish": "/dɪʃ/",
+    "dizzy": "/ˈdɪzi/",
+    "downtown": "/ˈdaʊntaʊn/",
+    "drop": "/drɑːp/",
+    "dropped": "/ˈdrɑːpt/",
+    "environmental": "/ˌenvaɪrənˈmentl/",
+    "excuse": "/ɪkˈskjuːz/",
+    "film": "/fɪlm/",
+    "five": "/faɪv/",
+    "flaw": "/flɔː/",
+    "flawed": "/flɔːd/",
+    "flaws": "/flɔːz/",
+    "fluency": "/ˈfluːənsi/",
+    "football": "/ˈfʊtbɔːl/",
+    "grandparent": "/ˈɡrænperənt/",
+    "grandparents": "/ˈɡrænperənts/",
+    "grow": "/ɡroʊ/",
+    "growing": "/ˈɡroʊɪŋ/",
+    "hike": "/haɪk/",
+    "hiking": "/ˈhaɪkɪŋ/",
+    "hometown": "/ˈhoʊmtaʊn/",
+    "homework": "/ˈhoʊmwɜːrk/",
+    "hypothesis": "/haɪˈpɑːθəsɪs/",
+    "icy": "/ˈaɪsi/",
+    "internet": "/ˈɪntərnet/",
+    "judgment": "/ˈdʒʌdʒmənt/",
+    "long-held": "/ˌlɑːŋˈheld/",
+    "long-term": "/ˌlɑːŋˈtɜːrm/",
+    "meter": "/ˈmiːtər/",
+    "mine": "/maɪn/",
+    "napkin": "/ˈnæpkɪn/",
+    "napkins": "/ˈnæpkɪnz/",
+    "nine": "/naɪn/",
+    "noon": "/nuːn/",
+    "notwithstanding": "/ˌnɑːtwɪθˈstændɪŋ/",
+    "nurse": "/nɜːrs/",
+    "off": "/ɑːf/",
+    "online": "/ˌɑːnˈlaɪn/",
+    "outweigh": "/ˌaʊtˈweɪ/",
+    "parent": "/ˈperənt/",
+    "parents": "/ˈperənts/",
+    "passport": "/ˈpæspɔːrt/",
+    "password": "/ˈpæswɜːrd/",
+    "past": "/pæst/",
+    "peanut": "/ˈpiːnʌt/",
+    "peanuts": "/ˈpiːnʌts/",
+    "penicillin": "/ˌpenɪˈsɪlɪn/",
+    "per": "/pɜːr/",
+    "pharmacy": "/ˈfɑːrməsi/",
+    "pleasure": "/ˈpleʒər/",
+    "precisely": "/prɪˈsaɪsli/",
+    "prescription": "/prɪˈskrɪpʃn/",
+    "profound": "/prəˈfaʊnd/",
+    "provoke": "/proʊˈvoʊk/",
+    "provoked": "/proʊˈvoʊkt/",
+    "questionable": "/ˈkwestʃənəbl/",
+    "receipt": "/rɪˈsiːpt/",
+    "refund": "/ˈriːfʌnd/",
+    "round-trip": "/ˌraʊnd ˈtrɪp/",
+    "salty": "/ˈsɔːlti/",
+    "season": "/ˈsiːzn/",
+    "set": "/set/",
+    "shall": "/ʃæl/",
+    "shirt": "/ʃɜːrt/",
+    "shortcut": "/ˈʃɔːrtkʌt/",
+    "shortcuts": "/ˈʃɔːrtkʌts/",
+    "side": "/saɪd/",
+    "sing": "/sɪŋ/",
+    "single": "/ˈsɪŋɡl/",
+    "six": "/sɪks/",
+    "skeptical": "/ˈskeptɪkl/",
+    "someone": "/ˈsʌmwʌn/",
+    "spicy": "/ˈspaɪsi/",
+    "spring": "/sprɪŋ/",
+    "steak": "/steɪk/",
+    "tall": "/tɔːl/",
+    "taller": "/ˈtɔːlər/",
+    "taxi": "/ˈtæksi/",
+    "teamwork": "/ˈtiːmwɜːrk/",
+    "text": "/tekst/",
+    "thunderstorm": "/ˈθʌndərstɔːrm/",
+    "today's": "/təˈdeɪz/",
+    "tonight": "/təˈnaɪt/",
+    "transit": "/ˈtrænzɪt/",
+    "trip": "/trɪp/",
+    "twenty": "/ˈtwenti/",
+    "two": "/tuː/",
+    "umbrella": "/ʌmˈbrelə/",
+    "unclear": "/ˌʌnˈklɪr/",
+    "uncommon": "/ˌʌnˈkɑːmən/",
+    "undercooked": "/ˌʌndərˈkʊkt/",
+    "underlying": "/ˌʌndərˈlaɪɪŋ/",
+    "universally": "/ˌjuːnɪˈvɜːrsəli/",
+    "vegetarian": "/ˌvedʒəˈteriən/",
+    "visit": "/ˈvɪzɪt/",
+    "voicemail": "/ˈvɔːismeɪl/",
+    "wake-up": "/ˈweɪkʌp/",
+    "warranty": "/ˈwɔːrənti/",
+    "we'd": "/wɪd/",
+    "wear": "/wer/",
+    "you'd": "/juːd/",
+    "young": "/jʌŋ/",
+    "didn't": "/ˈdɪdnt/",
+    "3": "/θriː/",
+    "1918": "/ˌnaɪnˈtiːn ˌeɪˈtiːn/",
+    "monday": "/ˈmʌndeɪ/",
+    "data": "/ˈdeɪtə/",
+    "shoes": "/ʃuːz/",
+    "low": "/ləʊ/",
+    "man": "/mæn/",
+    "begin": "/bɪˈɡɪn/",
+    "welcome": "/ˈwelkəm/",
+    "evening": "/ˈiːvnɪŋ/",
+    "goodbye": "/ˈɡʊdbaɪ/",
+    "even": "/ˈiːvn/",
+    "travel": "/ˈtrævl/",
+    "dollar": "/ˈdɒlə/",
+    "pass": "/pɑːs/",
+    "passed": "/pɑːst/",
+    "smoking": "/ˈsmoʊkɪŋ/",
+    "sugar": "/ˈsʊɡər/",
+    "app": "/æp/",
+    "blew": "/bluː/",
+    "yuan": "/juˈɑːn/",
+    "children": "/ˈtʃɪldrən/",
+    "chinese": "/ˈtʃaɪˈniːz/",
+    "stopped": "/ˈstɑːpt/",
+    "fully": "/ˈfʊli/",
+    "thirty": "/ˈθɜːrti/",
+    "smile": "/smaɪl/",
+    "sold": "/soʊld/",
+    "sunday": "/ˈsʌndeɪ/",
+    "sundays": "/ˈsʌndeɪz/",
+    "swung": "/swʌŋ/",
+    "trapped": "/ˈtræpt/",
+    "tuesday": "/ˈtuːzdeɪ/",
+    "warmly": "/ˈwɔːrmli/",
+    "wet": "/wet/",
+    "wifi": "/ˈwaɪfaɪ/",
+    "windy": "/ˈwɪndi/",
+    "second": "/ˈsekənd/",
+    "politely": "/pəˈlaɪtli/",
+    "cartoons": "/kɑːrˈtuːnz/",
+    "click": "/klɪk/",
+    "conversation": "/ˌkɑːnvərˈseɪʃən/",
+    "dragged": "/dræɡd/",
+    "dug": "/dʌɡ/",
+    "earlier": "/ˈɜːrliər/",
+    "fluently": "/ˈfluːəntli/",
+    "fragile": "/frəˈdʒaɪl/",
+    "he'll": "/hiːl/",
+    "honestly": "/ˈɑːnɪstli/",
+    "hopped": "/ˈhɑːpt/",
+    "hugged": "/hʌɡd/",
+    "kilos": "/ˈkɪloʊz/",
+    "knew": "/nuː/",
+    "nodded": "/ˈnɑːdɪd/",
+    "panic": "/ˈpænɪk/",
+    "paperwork": "/ˈpeɪpərwɜːrk/",
+    "person's": "/ˈpɜːrsənz/",
+    "retake": "/ˌriːˈteɪk/",
+    "zero": "/ˈzɪroʊ/",
+    "rang": "/ræŋ/",
+    "sofa": "/ˈsoʊfə/",
+    "seven": "/ˈsevn/",
+    "bedroom": "/ˈbedruːm/",
+    "bedrooms": "/ˈbedruːmz/",
+    "white": "/waɪt/",
+    "trash": "/træʃ/",
+    "tv": "/ˌtiː ˈviː/",
+    "noodles": "/ˈnuːdlz/",
+    "sweet": "/swiːt/",
+    "ten-minute": "/ˌten ˈmɪnɪt/",
+    "teeth": "/tiːθ/",
+    "anna": "/ˈænə/",
+    "whose": "/huːz/"
+  },
+  "details": {
+    "wi-fi": [
+      "名词",
+      "无线网络"
+    ],
+    "pin": [
+      "名词",
+      "个人识别码；银行卡密码"
+    ],
+    "ai": [
+      "名词",
+      "人工智能"
+    ],
+    "atm": [
+      "名词",
+      "自动取款机"
+    ],
+    "mr": [
+      "名词",
+      "先生（用于姓名前）"
+    ],
+    "mrs": [
+      "名词",
+      "夫人（用于已婚女性姓名前）"
+    ],
+    "ms": [
+      "名词",
+      "女士（不指明婚姻状况）"
+    ],
+    "dr": [
+      "名词",
+      "博士；医生"
+    ],
+    "ok": [
+      "感叹词",
+      "好的；可以"
+    ],
+    "xiao": [
+      "名词",
+      "小（中文称呼前缀）"
+    ],
+    "wang": [
+      "名词",
+      "王（中文姓氏）"
+    ],
+    "li": [
+      "名词",
+      "李（中文姓氏）"
+    ],
+    "zhang": [
+      "名词",
+      "张（中文姓氏）"
+    ],
+    "xi'an": [
+      "名词",
+      "西安"
+    ],
+    "shanghai": [
+      "名词",
+      "上海"
+    ],
+    "china": [
+      "名词",
+      "中国"
+    ],
+    "euro": [
+      "名词",
+      "欧元"
+    ],
+    "euros": [
+      "名词",
+      "欧元（复数）"
+    ],
+    "autumn": [
+      "名词",
+      "秋天"
+    ],
+    "afternoon": [
+      "名词",
+      "下午"
+    ],
+    "ahead": [
+      "副词",
+      "在前面；向前"
+    ],
+    "aisle": [
+      "名词",
+      "过道"
+    ],
+    "ambitious": [
+      "形容词",
+      "有雄心的；目标宏大的"
+    ],
+    "arm": [
+      "名词",
+      "手臂"
+    ],
+    "awareness": [
+      "名词",
+      "意识；认识"
+    ],
+    "back": [
+      "名词/副词",
+      "背部；向后"
+    ],
+    "backup": [
+      "名词",
+      "备用方案；后备"
+    ],
+    "basketball": [
+      "名词",
+      "篮球"
+    ],
+    "big": [
+      "形容词",
+      "大的"
+    ],
+    "bigger": [
+      "形容词",
+      "更大的（big 的比较级）"
+    ],
+    "bit": [
+      "名词",
+      "一点；少量"
+    ],
+    "blue": [
+      "形容词/名词",
+      "蓝色的；蓝色"
+    ],
+    "break": [
+      "动词",
+      "打破；休息"
+    ],
+    "cancel": [
+      "动词",
+      "取消"
+    ],
+    "cancelled": [
+      "动词",
+      "取消了（cancel 的过去式）"
+    ],
+    "cannot": [
+      "情态动词",
+      "不能"
+    ],
+    "care": [
+      "动词/名词",
+      "在乎；关心"
+    ],
+    "check-out": [
+      "名词",
+      "退房；结账离开"
+    ],
+    "checkout": [
+      "名词",
+      "退房；结账"
+    ],
+    "check-up": [
+      "名词",
+      "体检"
+    ],
+    "classroom": [
+      "名词",
+      "教室"
+    ],
+    "clear": [
+      "形容词/动词",
+      "晴朗的；清除"
+    ],
+    "client": [
+      "名词",
+      "客户"
+    ],
+    "cloudy": [
+      "形容词",
+      "多云的"
+    ],
+    "controversial": [
+      "形容词",
+      "有争议的"
+    ],
+    "credit": [
+      "名词",
+      "信用；赊账"
+    ],
+    "dark": [
+      "形容词",
+      "黑暗的；天黑的"
+    ],
+    "desk": [
+      "名词",
+      "书桌；办公桌"
+    ],
+    "development": [
+      "名词",
+      "发展；开发"
+    ],
+    "disconnect": [
+      "动词",
+      "断开连接"
+    ],
+    "disconnecting": [
+      "动词",
+      "断开连接（进行时）"
+    ],
+    "dish": [
+      "名词",
+      "菜肴；盘子"
+    ],
+    "dizzy": [
+      "形容词",
+      "头晕的"
+    ],
+    "downtown": [
+      "副词/名词",
+      "在市中心"
+    ],
+    "drop": [
+      "动词",
+      "落下；下降"
+    ],
+    "dropped": [
+      "动词",
+      "下降了（drop 的过去式）"
+    ],
+    "environmental": [
+      "形容词",
+      "环境的"
+    ],
+    "excuse": [
+      "动词/名词",
+      "原谅；借口"
+    ],
+    "film": [
+      "名词",
+      "电影；胶片"
+    ],
+    "five": [
+      "数词",
+      "五"
+    ],
+    "flaw": [
+      "名词",
+      "缺陷；瑕疵"
+    ],
+    "flawed": [
+      "形容词",
+      "有缺陷的"
+    ],
+    "flaws": [
+      "名词",
+      "缺陷（复数）"
+    ],
+    "fluency": [
+      "名词",
+      "流利；流畅"
+    ],
+    "football": [
+      "名词",
+      "足球"
+    ],
+    "grandparent": [
+      "名词",
+      "祖父或祖母"
+    ],
+    "grandparents": [
+      "名词",
+      "祖父母"
+    ],
+    "grow": [
+      "动词",
+      "生长；增长"
+    ],
+    "growing": [
+      "形容词/动词",
+      "日益增长的；生长"
+    ],
+    "hike": [
+      "动词/名词",
+      "徒步；远足"
+    ],
+    "hiking": [
+      "名词",
+      "徒步旅行"
+    ],
+    "hometown": [
+      "名词",
+      "家乡"
+    ],
+    "homework": [
+      "名词",
+      "家庭作业"
+    ],
+    "hypothesis": [
+      "名词",
+      "假设；假说"
+    ],
+    "icy": [
+      "形容词",
+      "结冰的；冰冷的"
+    ],
+    "internet": [
+      "名词",
+      "互联网"
+    ],
+    "judgment": [
+      "名词",
+      "判断力；判断"
+    ],
+    "long-held": [
+      "形容词",
+      "长期持有的"
+    ],
+    "long-term": [
+      "形容词",
+      "长期的"
+    ],
+    "meter": [
+      "名词",
+      "计价器；仪表"
+    ],
+    "mine": [
+      "代词",
+      "我的（名词性物主代词）"
+    ],
+    "napkin": [
+      "名词",
+      "餐巾"
+    ],
+    "napkins": [
+      "名词",
+      "餐巾（复数）"
+    ],
+    "nine": [
+      "数词",
+      "九"
+    ],
+    "noon": [
+      "名词",
+      "正午；中午"
+    ],
+    "notwithstanding": [
+      "介词/连词",
+      "尽管；虽然"
+    ],
+    "nurse": [
+      "名词",
+      "护士"
+    ],
+    "off": [
+      "副词/介词",
+      "离开；关闭"
+    ],
+    "online": [
+      "副词/形容词",
+      "在线；网上的"
+    ],
+    "outweigh": [
+      "动词",
+      "重要性超过；大于"
+    ],
+    "parent": [
+      "名词",
+      "父亲或母亲"
+    ],
+    "parents": [
+      "名词",
+      "父母"
+    ],
+    "passport": [
+      "名词",
+      "护照"
+    ],
+    "password": [
+      "名词",
+      "密码"
+    ],
+    "past": [
+      "名词/形容词",
+      "过去；过去的"
+    ],
+    "peanut": [
+      "名词",
+      "花生"
+    ],
+    "peanuts": [
+      "名词",
+      "花生（复数）"
+    ],
+    "penicillin": [
+      "名词",
+      "青霉素"
+    ],
+    "per": [
+      "介词",
+      "每；每一"
+    ],
+    "pharmacy": [
+      "名词",
+      "药店"
+    ],
+    "pleasure": [
+      "名词",
+      "荣幸；愉快"
+    ],
+    "precisely": [
+      "副词",
+      "正好；恰恰"
+    ],
+    "prescription": [
+      "名词",
+      "处方"
+    ],
+    "profound": [
+      "形容词",
+      "深远的；深刻的"
+    ],
+    "provoke": [
+      "动词",
+      "引发；激起"
+    ],
+    "provoked": [
+      "动词",
+      "引发了（provoke 的过去式）"
+    ],
+    "questionable": [
+      "形容词",
+      "可疑的；值得质疑的"
+    ],
+    "receipt": [
+      "名词",
+      "收据"
+    ],
+    "refund": [
+      "名词/动词",
+      "退款；退还"
+    ],
+    "round-trip": [
+      "形容词/名词",
+      "往返的；往返票"
+    ],
+    "salty": [
+      "形容词",
+      "咸的"
+    ],
+    "season": [
+      "名词",
+      "季节"
+    ],
+    "set": [
+      "动词/名词",
+      "设置；确定"
+    ],
+    "shall": [
+      "情态动词",
+      "将；应该（用于提议）"
+    ],
+    "shirt": [
+      "名词",
+      "衬衫"
+    ],
+    "shortcut": [
+      "名词",
+      "捷径"
+    ],
+    "shortcuts": [
+      "名词",
+      "捷径（复数）"
+    ],
+    "side": [
+      "名词",
+      "一侧；方面"
+    ],
+    "sing": [
+      "动词",
+      "唱歌"
+    ],
+    "single": [
+      "形容词",
+      "单一的；单个的"
+    ],
+    "six": [
+      "数词",
+      "六"
+    ],
+    "skeptical": [
+      "形容词",
+      "怀疑的"
+    ],
+    "someone": [
+      "代词",
+      "某人"
+    ],
+    "spicy": [
+      "形容词",
+      "辣的"
+    ],
+    "spring": [
+      "名词",
+      "春天"
+    ],
+    "steak": [
+      "名词",
+      "牛排"
+    ],
+    "tall": [
+      "形容词",
+      "高的"
+    ],
+    "taller": [
+      "形容词",
+      "更高的（tall 的比较级）"
+    ],
+    "taxi": [
+      "名词",
+      "出租车"
+    ],
+    "teamwork": [
+      "名词",
+      "团队合作"
+    ],
+    "text": [
+      "名词/动词",
+      "短信；发短信"
+    ],
+    "thunderstorm": [
+      "名词",
+      "雷暴"
+    ],
+    "today's": [
+      "名词",
+      "今天的"
+    ],
+    "tonight": [
+      "名词/副词",
+      "今晚"
+    ],
+    "transit": [
+      "名词",
+      "交通；公共交通"
+    ],
+    "trip": [
+      "名词",
+      "旅行；行程"
+    ],
+    "twenty": [
+      "数词",
+      "二十"
+    ],
+    "two": [
+      "数词",
+      "二；两"
+    ],
+    "p.m": [
+      "名词",
+      "下午（post meridiem）"
+    ],
+    "data": [
+      "名词",
+      "数据（datum 的复数）"
+    ],
+    "monday": [
+      "名词",
+      "星期一"
+    ],
+    "umbrella": [
+      "名词",
+      "雨伞"
+    ],
+    "unclear": [
+      "形容词",
+      "不清楚的"
+    ],
+    "uncommon": [
+      "形容词",
+      "不常见的；罕见的"
+    ],
+    "undercooked": [
+      "形容词",
+      "没熟的；欠火候的"
+    ],
+    "underlying": [
+      "形容词",
+      "潜在的；底层的"
+    ],
+    "universally": [
+      "副词",
+      "普遍地"
+    ],
+    "vegetarian": [
+      "形容词/名词",
+      "素食的；素食者"
+    ],
+    "visit": [
+      "动词/名词",
+      "拜访；参观"
+    ],
+    "voicemail": [
+      "名词",
+      "语音信箱"
+    ],
+    "wake-up": [
+      "形容词/名词",
+      "叫醒的；叫醒服务"
+    ],
+    "warranty": [
+      "名词",
+      "保修"
+    ],
+    "we'd": [
+      "代词+情态动词",
+      "我们会（we would）"
+    ],
+    "wear": [
+      "动词",
+      "穿；戴"
+    ],
+    "you'd": [
+      "代词+情态动词",
+      "你会（you would）"
+    ],
+    "young": [
+      "形容词",
+      "年轻的"
+    ],
+    "didn't": [
+      "助动词否定",
+      "没有（did not）"
+    ],
+    "3": [
+      "数词",
+      "三"
+    ],
+    "1918": [
+      "数词",
+      "1918（年份）"
+    ],
+    "tuesday": [
+      "名词",
+      "星期二"
+    ],
+    "wednesday": [
+      "名词",
+      "星期三"
+    ],
+    "thursday": [
+      "名词",
+      "星期四"
+    ],
+    "friday": [
+      "名词",
+      "星期五"
+    ],
+    "saturday": [
+      "名词",
+      "星期六"
+    ],
+    "sunday": [
+      "名词",
+      "星期日"
+    ],
+    "shoes": [
+      "n.",
+      "鞋（shoe 的复数）"
+    ],
+    "low": [
+      "adj.",
+      "低的；矮的"
+    ],
+    "man": [
+      "n.",
+      "男人；人"
+    ],
+    "begin": [
+      "v.",
+      "开始"
+    ],
+    "welcome": [
+      "v.",
+      "欢迎"
+    ],
+    "evening": [
+      "n.",
+      "傍晚；晚上"
+    ],
+    "goodbye": [
+      "int.",
+      "再见"
+    ],
+    "even": [
+      "adv.",
+      "甚至；连……都"
+    ],
+    "travel": [
+      "v.",
+      "旅行"
+    ],
+    "dollar": [
+      "n.",
+      "美元"
+    ],
+    "pass": [
+      "v.",
+      "经过；通过"
+    ],
+    "passed": [
+      "v.",
+      "经过；通过（pass 的过去式）"
+    ],
+    "smoking": [
+      "名词",
+      "吸烟"
+    ],
+    "sugar": [
+      "名词",
+      "糖"
+    ],
+    "app": [
+      "名词",
+      "应用程序"
+    ],
+    "blew": [
+      "动词",
+      "吹（blow 的过去式）"
+    ],
+    "yuan": [
+      "名词",
+      "元（人民币）"
+    ],
+    "children": [
+      "名词",
+      "孩子们"
+    ],
+    "chinese": [
+      "形容词",
+      "中国的；中国人"
+    ],
+    "stopped": [
+      "动词",
+      "停止（stop 的过去式）"
+    ],
+    "fully": [
+      "副词",
+      "完全地"
+    ],
+    "thirty": [
+      "数词",
+      "三十"
+    ],
+    "smile": [
+      "名词/动词",
+      "微笑"
+    ],
+    "sold": [
+      "动词",
+      "卖（sell 的过去式）"
+    ],
+    "sundays": [
+      "名词",
+      "星期日（复数）"
+    ],
+    "swung": [
+      "动词",
+      "摆动（swing 的过去式）"
+    ],
+    "trapped": [
+      "动词",
+      "被困（trap 的过去式/过去分词）"
+    ],
+    "warmly": [
+      "副词",
+      "温暖地"
+    ],
+    "wet": [
+      "形容词",
+      "湿的"
+    ],
+    "wifi": [
+      "名词",
+      "无线网络"
+    ],
+    "windy": [
+      "形容词",
+      "有风的"
+    ],
+    "second": [
+      "数词",
+      "第二"
+    ],
+    "politely": [
+      "副词",
+      "礼貌地"
+    ],
+    "cartoons": [
+      "名词",
+      "动画片（复数）"
+    ],
+    "click": [
+      "动词/名词",
+      "点击"
+    ],
+    "conversation": [
+      "名词",
+      "会话；交谈"
+    ],
+    "dragged": [
+      "动词",
+      "拖（drag 的过去式）"
+    ],
+    "dug": [
+      "动词",
+      "挖（dig 的过去式）"
+    ],
+    "earlier": [
+      "副词",
+      "更早地"
+    ],
+    "fluently": [
+      "副词",
+      "流利地"
+    ],
+    "fragile": [
+      "形容词",
+      "易碎的"
+    ],
+    "he'll": [
+      "代词+情态动词",
+      "他将"
+    ],
+    "honestly": [
+      "副词",
+      "诚实地；说实话"
+    ],
+    "hopped": [
+      "动词",
+      "跳（hop 的过去式）"
+    ],
+    "hugged": [
+      "动词",
+      "拥抱（hug 的过去式）"
+    ],
+    "kilos": [
+      "名词",
+      "公斤（复数）"
+    ],
+    "knew": [
+      "动词",
+      "知道（know 的过去式）"
+    ],
+    "nodded": [
+      "动词",
+      "点头（nod 的过去式）"
+    ],
+    "panic": [
+      "名词/动词",
+      "恐慌"
+    ],
+    "paperwork": [
+      "名词",
+      "文书工作"
+    ],
+    "person's": [
+      "名词",
+      "人的（所有格）"
+    ],
+    "retake": [
+      "动词/名词",
+      "重拍；重修"
+    ],
+    "zero": [
+      "数词",
+      "零"
+    ],
+    "rang": [
+      "动词",
+      "响（ring 的过去式）"
+    ],
+    "sofa": [
+      "名词",
+      "沙发"
+    ],
+    "seven": [
+      "数词",
+      "七"
+    ],
+    "bedroom": [
+      "名词",
+      "卧室"
+    ],
+    "bedrooms": [
+      "名词",
+      "卧室（复数）"
+    ],
+    "white": [
+      "形容词",
+      "白色的"
+    ],
+    "trash": [
+      "名词",
+      "垃圾"
+    ],
+    "tv": [
+      "名词",
+      "电视"
+    ],
+    "noodles": [
+      "名词",
+      "面条（复数）"
+    ],
+    "sweet": [
+      "形容词",
+      "甜的"
+    ],
+    "ten-minute": [
+      "形容词",
+      "十分钟的"
+    ],
+    "teeth": [
+      "名词",
+      "牙齿（复数）"
+    ],
+    "anna": [
+      "名词",
+      "安娜（人名）"
+    ],
+    "whose": [
+      "代词",
+      "谁的"
+    ]
+  }
+}

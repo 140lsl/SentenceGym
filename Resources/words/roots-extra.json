@@ -1,0 +1,394 @@
+{
+  "Families": [
+    {
+      "Key": "anti-",
+      "Kind": "前缀",
+      "Meaning": "反对 · 对抗",
+      "Note": "anti 是「对着干」：抗生素对抗细菌，防冻液对抗结冰。",
+      "Words": [
+        { "Word": "antibiotic", "Meaning": "抗生素", "Formula": "anti（反对）+ bio（生命）+ tic → 对抗细菌", "Highlight": "anti" },
+        { "Word": "antifreeze", "Meaning": "防冻液", "Formula": "anti（对抗）+ freeze（结冰）", "Highlight": "anti" },
+        { "Word": "antisocial", "Meaning": "反社会的", "Formula": "anti（反对）+ social（社会的）", "Highlight": "anti" },
+        { "Word": "antibody", "Meaning": "抗体", "Formula": "anti（对抗）+ body（身体）→ 身体里的对抗物", "Highlight": "anti" },
+        { "Word": "antivirus", "Meaning": "杀毒软件", "Formula": "anti（对抗）+ virus（病毒）", "Highlight": "anti" }
+      ]
+    },
+    {
+      "Key": "co- / con-",
+      "Kind": "前缀",
+      "Meaning": "一起 · 共同",
+      "Note": "co / con / com 是同一个前缀的变体，跟着后面的字母换形，核心都是「凑到一起」。",
+      "Words": [
+        { "Word": "cooperate", "Meaning": "合作", "Formula": "co（一起）+ operate（工作）→ 一起干", "Highlight": "co" },
+        { "Word": "connect", "Meaning": "连接", "Formula": "con（一起）+ nect（绑）→ 绑到一起", "Highlight": "con" },
+        { "Word": "combine", "Meaning": "结合", "Formula": "com（一起）+ bine（捆）→ 捆到一起", "Highlight": "com" },
+        { "Word": "communicate", "Meaning": "交流；沟通", "Formula": "com（一起）+ muni（共同）+ cate → 让信息共有", "Highlight": "com" },
+        { "Word": "concentrate", "Meaning": "集中；专心", "Formula": "con（一起）+ centr（中心）+ ate → 聚到中心", "Highlight": "con" }
+      ]
+    },
+    {
+      "Key": "de-",
+      "Kind": "前缀",
+      "Meaning": "向下 · 去除",
+      "Note": "de 有两个常见方向：往下走（decrease / descend），或者把东西去掉（decode / defrost）。",
+      "Words": [
+        { "Word": "decrease", "Meaning": "减少", "Formula": "de（向下）+ crease（增长）→ 往下走", "Highlight": "de" },
+        { "Word": "descend", "Meaning": "下降", "Formula": "de（向下）+ scend（爬）→ 往下爬", "Highlight": "de" },
+        { "Word": "decode", "Meaning": "解码", "Formula": "de（去除）+ code（编码）→ 去掉编码", "Highlight": "de" },
+        { "Word": "defrost", "Meaning": "解冻", "Formula": "de（去除）+ frost（霜）", "Highlight": "de" },
+        { "Word": "devalue", "Meaning": "贬值", "Formula": "de（向下）+ value（价值）", "Highlight": "de" }
+      ]
+    },
+    {
+      "Key": "en- / em-",
+      "Kind": "前缀",
+      "Meaning": "使… · 进入",
+      "Note": "en / em 常把名词或形容词变成动词：使…，或者把东西放进去。",
+      "Words": [
+        { "Word": "enable", "Meaning": "使能够", "Formula": "en（使）+ able（能）", "Highlight": "en" },
+        { "Word": "enlarge", "Meaning": "扩大", "Formula": "en（使）+ large（大）", "Highlight": "en" },
+        { "Word": "enrich", "Meaning": "使丰富", "Formula": "en（使）+ rich（富有）", "Highlight": "en" },
+        { "Word": "encourage", "Meaning": "鼓励", "Formula": "en（使）+ courage（勇气）→ 给人勇气", "Highlight": "en" },
+        { "Word": "empower", "Meaning": "授权；使有力量", "Formula": "em（使）+ power（力量）", "Highlight": "em" }
+      ]
+    },
+    {
+      "Key": "mis-",
+      "Kind": "前缀",
+      "Meaning": "错误 · 不当",
+      "Note": "mis 专门表示「弄错了」：拿错、听错、拼错。看到它先想「错误」。",
+      "Words": [
+        { "Word": "mistake", "Meaning": "错误", "Formula": "mis（错）+ take（拿）→ 拿错", "Highlight": "mis" },
+        { "Word": "misunderstand", "Meaning": "误解", "Formula": "mis（错）+ understand（理解）", "Highlight": "mis" },
+        { "Word": "misuse", "Meaning": "误用；滥用", "Formula": "mis（不当）+ use（使用）", "Highlight": "mis" },
+        { "Word": "mislead", "Meaning": "误导", "Formula": "mis（错）+ lead（引导）", "Highlight": "mis" },
+        { "Word": "misspell", "Meaning": "拼错", "Formula": "mis（错）+ spell（拼写）", "Highlight": "mis" }
+      ]
+    },
+    {
+      "Key": "over-",
+      "Kind": "前缀",
+      "Meaning": "过度 · 在上",
+      "Note": "over 既可以是「太过了」（overwork），也可以是「在上面、越过」（overlook / overcome）。",
+      "Words": [
+        { "Word": "overwork", "Meaning": "过度工作", "Formula": "over（过度）+ work（工作）", "Highlight": "over" },
+        { "Word": "overeat", "Meaning": "吃太多", "Formula": "over（过度）+ eat（吃）", "Highlight": "over" },
+        { "Word": "overcome", "Meaning": "克服", "Formula": "over（越过）+ come（来）→ 越过去", "Highlight": "over" },
+        { "Word": "overlook", "Meaning": "俯瞰；忽略", "Formula": "over（在上面）+ look（看）", "Highlight": "over" },
+        { "Word": "overtake", "Meaning": "超过；追上", "Formula": "over（越过）+ take（拿）→ 越过前面", "Highlight": "over" }
+      ]
+    },
+    {
+      "Key": "under-",
+      "Kind": "前缀",
+      "Meaning": "下面 · 不足",
+      "Note": "under 是「在下面」，也可以引申成「不够」：underestimate 就是估低了。",
+      "Words": [
+        { "Word": "underground", "Meaning": "地下的；地铁", "Formula": "under（下面）+ ground（地面）", "Highlight": "under" },
+        { "Word": "underwater", "Meaning": "水下的", "Formula": "under（下面）+ water（水）", "Highlight": "under" },
+        { "Word": "underestimate", "Meaning": "低估", "Formula": "under（不足）+ estimate（估计）", "Highlight": "under" },
+        { "Word": "underpay", "Meaning": "少付工资", "Formula": "under（不足）+ pay（支付）", "Highlight": "under" },
+        { "Word": "underwear", "Meaning": "内衣", "Formula": "under（里面）+ wear（穿着）", "Highlight": "under" }
+      ]
+    },
+    {
+      "Key": "out-",
+      "Kind": "前缀",
+      "Meaning": "外 · 超过",
+      "Note": "out 不只是「外面」，还常表示「超过别人」：outperform / outnumber。",
+      "Words": [
+        { "Word": "outside", "Meaning": "外面", "Formula": "out（外）+ side（边）", "Highlight": "out" },
+        { "Word": "outcome", "Meaning": "结果", "Formula": "out（出来）+ come（来）→ 出来的东西", "Highlight": "out" },
+        { "Word": "outgoing", "Meaning": "外向的", "Formula": "out（外）+ going（走）→ 往外走", "Highlight": "out" },
+        { "Word": "outperform", "Meaning": "胜过；表现更好", "Formula": "out（超过）+ perform（表现）", "Highlight": "out" },
+        { "Word": "outnumber", "Meaning": "数量超过", "Formula": "out（超过）+ number（数量）", "Highlight": "out" }
+      ]
+    },
+    {
+      "Key": "super-",
+      "Kind": "前缀",
+      "Meaning": "上 · 超",
+      "Note": "super 在拉丁语里是「在上面」，所以有超市、超级明星，也有「监督」（从上面看）。",
+      "Words": [
+        { "Word": "supermarket", "Meaning": "超市", "Formula": "super（超级）+ market（市场）", "Highlight": "super" },
+        { "Word": "superstar", "Meaning": "超级明星", "Formula": "super（超级）+ star（明星）", "Highlight": "super" },
+        { "Word": "supervise", "Meaning": "监督", "Formula": "super（上面）+ vise（看）→ 从上面看", "Highlight": "super" },
+        { "Word": "supernatural", "Meaning": "超自然的", "Formula": "super（超）+ natural（自然的）", "Highlight": "super" },
+        { "Word": "superior", "Meaning": "上级；更好的", "Formula": "super（上）+ ior（比较级）→ 更上面的", "Highlight": "super" }
+      ]
+    },
+    {
+      "Key": "sub-",
+      "Kind": "前缀",
+      "Meaning": "下面 · 次级",
+      "Note": "sub 是「在下面」：地铁在地下，潜水艇在水下，submit 是把东西放到下面交上去。",
+      "Words": [
+        { "Word": "subway", "Meaning": "地铁", "Formula": "sub（下面）+ way（路）→ 地下的路", "Highlight": "sub" },
+        { "Word": "submarine", "Meaning": "潜水艇", "Formula": "sub（下面）+ marine（海）→ 海下面", "Highlight": "sub" },
+        { "Word": "submit", "Meaning": "提交；服从", "Formula": "sub（下面）+ mit（送）→ 送到下面", "Highlight": "sub" },
+        { "Word": "subtract", "Meaning": "减去", "Formula": "sub（下面）+ tract（拉）→ 从下面拉走", "Highlight": "sub" },
+        { "Word": "submerge", "Meaning": "淹没；下潜", "Formula": "sub（下面）+ merge（沉）", "Highlight": "sub" }
+      ]
+    },
+    {
+      "Key": "pro-",
+      "Kind": "前缀",
+      "Meaning": "向前 · 支持",
+      "Note": "pro 的核心是「向前」：进步、项目、促进，都是往前推。",
+      "Words": [
+        { "Word": "progress", "Meaning": "进步", "Formula": "pro（向前）+ gress（走）→ 往前走", "Highlight": "pro" },
+        { "Word": "project", "Meaning": "项目；投射", "Formula": "pro（向前）+ ject（扔）→ 往前扔出去", "Highlight": "pro" },
+        { "Word": "promote", "Meaning": "促进；晋升", "Formula": "pro（向前）+ mote（动）→ 往前推", "Highlight": "pro" },
+        { "Word": "protect", "Meaning": "保护", "Formula": "pro（向前）+ tect（盖）→ 在前面挡住", "Highlight": "pro" },
+        { "Word": "produce", "Meaning": "生产；产生", "Formula": "pro（向前）+ duce（引导）→ 引出来", "Highlight": "pro" }
+      ]
+    },
+    {
+      "Key": "semi-",
+      "Kind": "前缀",
+      "Meaning": "半",
+      "Note": "semi 就是「一半」：半圆、半决赛、分号（半个冒号）。",
+      "Words": [
+        { "Word": "semicircle", "Meaning": "半圆", "Formula": "semi（半）+ circle（圆）", "Highlight": "semi" },
+        { "Word": "semifinal", "Meaning": "半决赛", "Formula": "semi（半）+ final（决赛）", "Highlight": "semi" },
+        { "Word": "semicolon", "Meaning": "分号", "Formula": "semi（半）+ colon（冒号）", "Highlight": "semi" },
+        { "Word": "semiconductor", "Meaning": "半导体", "Formula": "semi（半）+ conductor（导体）", "Highlight": "semi" },
+        { "Word": "semi-automatic", "Meaning": "半自动的", "Formula": "semi（半）+ automatic（自动的）", "Highlight": "semi" }
+      ]
+    },
+    {
+      "Key": "multi-",
+      "Kind": "前缀",
+      "Meaning": "多",
+      "Note": "multi 是「多」：多媒体、多任务、多语言。和 mono（一）正好相反。",
+      "Words": [
+        { "Word": "multiple", "Meaning": "多个的", "Formula": "multi（多）+ ple（倍）→ 多倍", "Highlight": "multi" },
+        { "Word": "multimedia", "Meaning": "多媒体", "Formula": "multi（多）+ media（媒介）", "Highlight": "multi" },
+        { "Word": "multitask", "Meaning": "多任务处理", "Formula": "multi（多）+ task（任务）", "Highlight": "multi" },
+        { "Word": "multiply", "Meaning": "乘；增加", "Formula": "multi（多）+ ply（折叠）→ 变成多倍", "Highlight": "multi" },
+        { "Word": "multilingual", "Meaning": "多语言的", "Formula": "multi（多）+ lingual（语言的）", "Highlight": "multi" }
+      ]
+    },
+    {
+      "Key": "micro-",
+      "Kind": "前缀",
+      "Meaning": "微小",
+      "Note": "micro 是「小」：显微镜看小东西，麦克风把小声音放大。",
+      "Words": [
+        { "Word": "microscope", "Meaning": "显微镜", "Formula": "micro（小）+ scope（看）→ 看小东西", "Highlight": "micro" },
+        { "Word": "microphone", "Meaning": "麦克风", "Formula": "micro（小）+ phone（声音）→ 收小声音", "Highlight": "micro" },
+        { "Word": "microwave", "Meaning": "微波；微波炉", "Formula": "micro（微小）+ wave（波）", "Highlight": "micro" },
+        { "Word": "microchip", "Meaning": "微芯片", "Formula": "micro（微小）+ chip（芯片）", "Highlight": "micro" },
+        { "Word": "microbe", "Meaning": "微生物", "Formula": "micro（微小）+ be（生命）→ 小生命", "Highlight": "micro" }
+      ]
+    },
+    {
+      "Key": "phon",
+      "Kind": "词根",
+      "Meaning": "声音",
+      "Note": "phon / phone 都是「声音」。telephone 把声音送到远处，microphone 收小声音。",
+      "Words": [
+        { "Word": "telephone", "Meaning": "电话", "Formula": "tele（远）+ phone（声音）→ 远处传声", "Highlight": "phon" },
+        { "Word": "microphone", "Meaning": "麦克风", "Formula": "micro（小）+ phone（声音）→ 收小声音", "Highlight": "phon" },
+        { "Word": "symphony", "Meaning": "交响乐", "Formula": "sym（一起）+ phon（声音）+ y → 声音一起响", "Highlight": "phon" },
+        { "Word": "phonetics", "Meaning": "语音学", "Formula": "phon（声音）+ etics（学问）", "Highlight": "phon" },
+        { "Word": "saxophone", "Meaning": "萨克斯风", "Formula": "saxo（萨克斯）+ phone（声音）", "Highlight": "phon" }
+      ]
+    },
+    {
+      "Key": "scope",
+      "Kind": "词根",
+      "Meaning": "看 · 视野",
+      "Note": "scope 是「看」：望远镜看远，显微镜看小，潜望镜绕着看。",
+      "Words": [
+        { "Word": "telescope", "Meaning": "望远镜", "Formula": "tele（远）+ scope（看）→ 看远处", "Highlight": "scope" },
+        { "Word": "microscope", "Meaning": "显微镜", "Formula": "micro（小）+ scope（看）→ 看小东西", "Highlight": "scope" },
+        { "Word": "periscope", "Meaning": "潜望镜", "Formula": "peri（周围）+ scope（看）→ 绕着看", "Highlight": "scope" },
+        { "Word": "endoscope", "Meaning": "内窥镜", "Formula": "endo（内部）+ scope（看）→ 看里面", "Highlight": "scope" },
+        { "Word": "scope", "Meaning": "范围；视野", "Formula": "scope（看）→ 能看到的范围", "Highlight": "scope" }
+      ]
+    },
+    {
+      "Key": "therm",
+      "Kind": "词根",
+      "Meaning": "热",
+      "Note": "therm 是「热」。温度计测热，保温瓶保热，热层是大气里热的一层。",
+      "Words": [
+        { "Word": "thermometer", "Meaning": "温度计", "Formula": "thermo（热）+ meter（测量）", "Highlight": "therm" },
+        { "Word": "thermal", "Meaning": "热的；保暖的", "Formula": "therm（热）+ al（的）", "Highlight": "therm" },
+        { "Word": "thermos", "Meaning": "保温瓶", "Formula": "therm（热）+ os（容器）", "Highlight": "therm" },
+        { "Word": "thermosphere", "Meaning": "热层", "Formula": "thermo（热）+ sphere（球层）", "Highlight": "therm" },
+        { "Word": "thermonuclear", "Meaning": "热核的", "Formula": "thermo（热）+ nuclear（核的）", "Highlight": "therm" }
+      ]
+    },
+    {
+      "Key": "hydr",
+      "Kind": "词根",
+      "Meaning": "水",
+      "Note": "hydr / hydro 是「水」。脱水是去掉水，氢是「产生水」的元素。",
+      "Words": [
+        { "Word": "hydrate", "Meaning": "水合物；补水", "Formula": "hydr（水）+ ate（做）→ 和水结合", "Highlight": "hydr" },
+        { "Word": "hydrogen", "Meaning": "氢", "Formula": "hydro（水）+ gen（产生）→ 产生水的元素", "Highlight": "hydr" },
+        { "Word": "dehydration", "Meaning": "脱水", "Formula": "de（去除）+ hydr（水）+ ation", "Highlight": "hydr" },
+        { "Word": "hydroelectric", "Meaning": "水力发电的", "Formula": "hydro（水）+ electric（电的）", "Highlight": "hydr" },
+        { "Word": "hydrant", "Meaning": "消防栓", "Formula": "hydr（水）+ ant（物）→ 出水的东西", "Highlight": "hydr" }
+      ]
+    },
+    {
+      "Key": "terr",
+      "Kind": "词根",
+      "Meaning": "土地",
+      "Note": "terr 是「土地」。领土、地形、梯田都在这棵树上；extraterrestrial 是「土地之外」。",
+      "Words": [
+        { "Word": "territory", "Meaning": "领土", "Formula": "terr（土地）+ itory（地方）", "Highlight": "terr" },
+        { "Word": "terrain", "Meaning": "地形", "Formula": "terr（土地）+ ain → 土地的样子", "Highlight": "terr" },
+        { "Word": "terrace", "Meaning": "梯田；露台", "Formula": "terr（土地）+ ace → 土地上的台", "Highlight": "terr" },
+        { "Word": "extraterrestrial", "Meaning": "外星球的", "Formula": "extra（外）+ terr（土地）+ estrial", "Highlight": "terr" },
+        { "Word": "subterranean", "Meaning": "地下的", "Formula": "sub（下）+ terr（土地）+ anean", "Highlight": "terr" }
+      ]
+    },
+    {
+      "Key": "mar",
+      "Kind": "词根",
+      "Meaning": "海",
+      "Note": "mar 是「海」。marine 是海的，submarine 是海下面的，mariner 是吃海饭的人。",
+      "Words": [
+        { "Word": "marine", "Meaning": "海洋的", "Formula": "mar（海）+ ine（的）", "Highlight": "mar" },
+        { "Word": "submarine", "Meaning": "潜水艇", "Formula": "sub（下面）+ marine（海）", "Highlight": "mar" },
+        { "Word": "maritime", "Meaning": "海事的；沿海的", "Formula": "mar（海）+ itime（的）", "Highlight": "mar" },
+        { "Word": "mariner", "Meaning": "水手", "Formula": "mar（海）+ iner（人）→ 海上的人", "Highlight": "mar" },
+        { "Word": "aquamarine", "Meaning": "海蓝宝石", "Formula": "aqua（水）+ marine（海）→ 海水的颜色", "Highlight": "mar" }
+      ]
+    },
+    {
+      "Key": "chron",
+      "Kind": "词根",
+      "Meaning": "时间",
+      "Note": "chron 是「时间」。年表按时间排，同步是让时间一致，慢性病是拖很久。",
+      "Words": [
+        { "Word": "chronic", "Meaning": "慢性的；长期的", "Formula": "chron（时间）+ ic（的）→ 拖很久的", "Highlight": "chron" },
+        { "Word": "chronology", "Meaning": "年表；年代学", "Formula": "chron（时间）+ ology（学问）", "Highlight": "chron" },
+        { "Word": "synchronize", "Meaning": "同步", "Formula": "syn（一起）+ chron（时间）+ ize → 时间对齐", "Highlight": "chron" },
+        { "Word": "chronicle", "Meaning": "编年史", "Formula": "chron（时间）+ icle（记录）", "Highlight": "chron" },
+        { "Word": "anachronism", "Meaning": "时代错误", "Formula": "ana（错）+ chron（时间）+ ism → 放错时代", "Highlight": "chron" }
+      ]
+    },
+    {
+      "Key": "log",
+      "Kind": "词根",
+      "Meaning": "说 · 学问",
+      "Note": "log / logue 是「说、道理、学问」。对话是两个人说，生物学是研究生命的学问。",
+      "Words": [
+        { "Word": "dialogue", "Meaning": "对话", "Formula": "dia（相互）+ logue（说）", "Highlight": "log" },
+        { "Word": "monologue", "Meaning": "独白", "Formula": "mono（一）+ logue（说）→ 一个人说", "Highlight": "log" },
+        { "Word": "biology", "Meaning": "生物学", "Formula": "bio（生命）+ logy（学问）", "Highlight": "log" },
+        { "Word": "logic", "Meaning": "逻辑", "Formula": "log（道理）+ ic（学问）", "Highlight": "log" },
+        { "Word": "apology", "Meaning": "道歉", "Formula": "apo（离开）+ logy（说）→ 说开", "Highlight": "log" }
+      ]
+    },
+    {
+      "Key": "path",
+      "Kind": "词根",
+      "Meaning": "感情 · 疾病",
+      "Note": "path 有两条线：感情（sympathy / empathy）和疾病（pathology）。先看词境再判断。",
+      "Words": [
+        { "Word": "sympathy", "Meaning": "同情", "Formula": "sym（一起）+ path（感情）+ y", "Highlight": "path" },
+        { "Word": "empathy", "Meaning": "共情", "Formula": "em（进入）+ path（感情）+ y", "Highlight": "path" },
+        { "Word": "apathy", "Meaning": "冷漠", "Formula": "a（无）+ path（感情）+ y", "Highlight": "path" },
+        { "Word": "pathetic", "Meaning": "可怜的", "Formula": "path（感情）+ etic（的）→ 引人同情的", "Highlight": "path" },
+        { "Word": "pathology", "Meaning": "病理学", "Formula": "path（疾病）+ ology（学问）", "Highlight": "path" }
+      ]
+    },
+    {
+      "Key": "cred",
+      "Kind": "词根",
+      "Meaning": "相信",
+      "Note": "cred 是「相信」。信用是别人信你，incredible 是「不能相信的」。",
+      "Words": [
+        { "Word": "credit", "Meaning": "信用；学分", "Formula": "cred（相信）+ it → 被相信的东西", "Highlight": "cred" },
+        { "Word": "incredible", "Meaning": "难以置信的", "Formula": "in（不）+ cred（相信）+ ible（能）", "Highlight": "cred" },
+        { "Word": "credential", "Meaning": "证书；资历", "Formula": "cred（相信）+ ential（物）→ 让人相信的东西", "Highlight": "cred" },
+        { "Word": "credibility", "Meaning": "可信度", "Formula": "cred（相信）+ ibility（能力）", "Highlight": "cred" },
+        { "Word": "creed", "Meaning": "信条", "Formula": "cred（相信）→ 所信的东西", "Highlight": "cred" }
+      ]
+    },
+    {
+      "Key": "-tion / -sion",
+      "Kind": "后缀",
+      "Meaning": "名词化",
+      "Note": "tion / sion 把动词变成名词：act → action，decide → decision。看到它，先找前面的动词。",
+      "Words": [
+        { "Word": "action", "Meaning": "行动", "Formula": "act（做）+ ion（名词）", "Highlight": "tion" },
+        { "Word": "education", "Meaning": "教育", "Formula": "educ（引导）+ ation（名词）", "Highlight": "tion" },
+        { "Word": "information", "Meaning": "信息", "Formula": "inform（告知）+ ation（名词）", "Highlight": "tion" },
+        { "Word": "decision", "Meaning": "决定", "Formula": "de（离）+ cis（切）+ ion（名词）→ 切开", "Highlight": "sion" },
+        { "Word": "discussion", "Meaning": "讨论", "Formula": "dis（分开）+ cuss（摇）+ ion（名词）→ 把观点摊开", "Highlight": "sion" }
+      ]
+    },
+    {
+      "Key": "-ment",
+      "Kind": "后缀",
+      "Meaning": "名词 · 结果",
+      "Note": "ment 常把动词变成名词：move → movement，develop → development。",
+      "Words": [
+        { "Word": "movement", "Meaning": "运动；移动", "Formula": "move（动）+ ment（名词）", "Highlight": "ment" },
+        { "Word": "development", "Meaning": "发展", "Formula": "develop（发展）+ ment（名词）", "Highlight": "ment" },
+        { "Word": "agreement", "Meaning": "协议；同意", "Formula": "agree（同意）+ ment（名词）", "Highlight": "ment" },
+        { "Word": "government", "Meaning": "政府", "Formula": "govern（治理）+ ment（名词）", "Highlight": "ment" },
+        { "Word": "environment", "Meaning": "环境", "Formula": "environ（环绕）+ ment（名词）", "Highlight": "ment" }
+      ]
+    },
+    {
+      "Key": "-ness",
+      "Kind": "后缀",
+      "Meaning": "状态 · 性质",
+      "Note": "ness 把形容词变成名词：happy → happiness，kind → kindness。",
+      "Words": [
+        { "Word": "happiness", "Meaning": "幸福", "Formula": "happy（开心）+ ness（状态）", "Highlight": "ness" },
+        { "Word": "kindness", "Meaning": "善良", "Formula": "kind（善良）+ ness（性质）", "Highlight": "ness" },
+        { "Word": "darkness", "Meaning": "黑暗", "Formula": "dark（黑）+ ness（状态）", "Highlight": "ness" },
+        { "Word": "weakness", "Meaning": "弱点；虚弱", "Formula": "weak（弱）+ ness（性质）", "Highlight": "ness" },
+        { "Word": "awareness", "Meaning": "意识", "Formula": "aware（察觉）+ ness（状态）", "Highlight": "ness" }
+      ]
+    },
+    {
+      "Key": "-able / -ible",
+      "Kind": "后缀",
+      "Meaning": "能…的",
+      "Note": "able / ible 是「能被打…的」：readable 能读，visible 能看见。",
+      "Words": [
+        { "Word": "comfortable", "Meaning": "舒适的", "Formula": "comfort（安慰）+ able（能）→ 能被安慰的", "Highlight": "able" },
+        { "Word": "readable", "Meaning": "可读的", "Formula": "read（读）+ able（能）", "Highlight": "able" },
+        { "Word": "visible", "Meaning": "可见的", "Formula": "vis（看）+ ible（能）", "Highlight": "ible" },
+        { "Word": "possible", "Meaning": "可能的", "Formula": "poss（能）+ ible（能）", "Highlight": "ible" },
+        { "Word": "flexible", "Meaning": "灵活的", "Formula": "flex（弯）+ ible（能）→ 能弯的", "Highlight": "ible" }
+      ]
+    },
+    {
+      "Key": "-ous",
+      "Kind": "后缀",
+      "Meaning": "充满…的",
+      "Note": "ous 是「装满了某种性质」：dangerous 充满危险，famous 充满名声。",
+      "Words": [
+        { "Word": "famous", "Meaning": "著名的", "Formula": "fame（名声）+ ous（充满）", "Highlight": "ous" },
+        { "Word": "dangerous", "Meaning": "危险的", "Formula": "danger（危险）+ ous（充满）", "Highlight": "ous" },
+        { "Word": "nervous", "Meaning": "紧张的", "Formula": "nerve（神经）+ ous（充满）", "Highlight": "ous" },
+        { "Word": "obvious", "Meaning": "明显的", "Formula": "ob（在面前）+ vi（路）+ ous → 就在路上", "Highlight": "ous" },
+        { "Word": "curious", "Meaning": "好奇的", "Formula": "cur（关心）+ ious（充满）", "Highlight": "ous" }
+      ]
+    },
+    {
+      "Key": "-ly",
+      "Kind": "后缀",
+      "Meaning": "副词化",
+      "Note": "ly 把形容词变成副词，回答「怎么地」：quick → quickly，careful → carefully。",
+      "Words": [
+        { "Word": "quickly", "Meaning": "快速地", "Formula": "quick（快）+ ly（地）", "Highlight": "ly" },
+        { "Word": "carefully", "Meaning": "小心地", "Formula": "careful（小心）+ ly（地）", "Highlight": "ly" },
+        { "Word": "happily", "Meaning": "快乐地", "Formula": "happy（开心）+ ly（地）", "Highlight": "ly" },
+        { "Word": "easily", "Meaning": "容易地", "Formula": "easy（容易）+ ly（地）", "Highlight": "ly" },
+        { "Word": "finally", "Meaning": "最后；终于", "Formula": "final（最后）+ ly（地）", "Highlight": "ly" }
+      ]
+    }
+  ]
+}

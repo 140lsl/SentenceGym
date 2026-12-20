@@ -1,0 +1,742 @@
+{
+ "I": {
+  "pos": "代词",
+  "mean": "我"
+ },
+ "you": {
+  "pos": "代词",
+  "mean": "你；你们"
+ },
+ "he": {
+  "pos": "代词",
+  "mean": "他"
+ },
+ "she": {
+  "pos": "代词",
+  "mean": "她"
+ },
+ "it": {
+  "pos": "代词",
+  "mean": "它"
+ },
+ "we": {
+  "pos": "代词",
+  "mean": "我们"
+ },
+ "they": {
+  "pos": "代词",
+  "mean": "他们"
+ },
+ "me": {
+  "pos": "代词",
+  "mean": "我（宾格）"
+ },
+ "my": {
+  "pos": "代词",
+  "mean": "我的"
+ },
+ "your": {
+  "pos": "代词",
+  "mean": "你的"
+ },
+ "this": {
+  "pos": "代词",
+  "mean": "这个"
+ },
+ "that": {
+  "pos": "代词",
+  "mean": "那个"
+ },
+ "what": {
+  "pos": "疑问词",
+  "mean": "什么"
+ },
+ "when": {
+  "pos": "疑问词",
+  "mean": "什么时候"
+ },
+ "where": {
+  "pos": "疑问词",
+  "mean": "哪里"
+ },
+ "who": {
+  "pos": "疑问词",
+  "mean": "谁"
+ },
+ "why": {
+  "pos": "疑问词",
+  "mean": "为什么"
+ },
+ "how": {
+  "pos": "疑问词",
+  "mean": "怎样"
+ },
+ "which": {
+  "pos": "疑问词",
+  "mean": "哪一个"
+ },
+ "can": {
+  "pos": "情态动词",
+  "mean": "能；可以"
+ },
+ "could": {
+  "pos": "情态动词",
+  "mean": "能（can 过去式/委婉）"
+ },
+ "will": {
+  "pos": "名词/情态动词",
+  "mean": "意志；将要"
+ },
+ "would": {
+  "pos": "情态动词",
+  "mean": "将会（will 过去式/委婉）"
+ },
+ "should": {
+  "pos": "情态动词",
+  "mean": "应该"
+ },
+ "may": {
+  "pos": "情态动词",
+  "mean": "可以；可能"
+ },
+ "must": {
+  "pos": "情态动词",
+  "mean": "必须"
+ },
+ "do": {
+  "pos": "助动词",
+  "mean": "做（构成疑问/否定）"
+ },
+ "does": {
+  "pos": "助动词",
+  "mean": "做（第三人称单数）"
+ },
+ "did": {
+  "pos": "助动词",
+  "mean": "做（过去式）"
+ },
+ "have": {
+  "pos": "动词",
+  "mean": "有；已经"
+ },
+ "be": {
+  "pos": "动词",
+  "mean": "是；在"
+ },
+ "am": {
+  "pos": "系动词",
+  "mean": "是"
+ },
+ "is": {
+  "pos": "系动词",
+  "mean": "是"
+ },
+ "are": {
+  "pos": "系动词",
+  "mean": "是"
+ },
+ "was": {
+  "pos": "系动词",
+  "mean": "是（过去）"
+ },
+ "were": {
+  "pos": "系动词",
+  "mean": "是（过去）"
+ },
+ "get": {
+  "pos": "动词",
+  "mean": "得到；到达"
+ },
+ "make": {
+  "pos": "动词",
+  "mean": "做；使得"
+ },
+ "give": {
+  "pos": "动词",
+  "mean": "给"
+ },
+ "go": {
+  "pos": "动词",
+  "mean": "去"
+ },
+ "come": {
+  "pos": "动词",
+  "mean": "来"
+ },
+ "say": {
+  "pos": "动词",
+  "mean": "说"
+ },
+ "see": {
+  "pos": "动词",
+  "mean": "看见"
+ },
+ "know": {
+  "pos": "动词",
+  "mean": "知道"
+ },
+ "think": {
+  "pos": "动词",
+  "mean": "认为；想"
+ },
+ "want": {
+  "pos": "动词",
+  "mean": "想要"
+ },
+ "like": {
+  "pos": "动词",
+  "mean": "喜欢"
+ },
+ "need": {
+  "pos": "动词",
+  "mean": "需要"
+ },
+ "needs": {
+  "pos": "动词",
+  "mean": "需要"
+ },
+ "early": {
+  "pos": "副词/形容词",
+  "mean": "早"
+ },
+ "each": {
+  "pos": "限定词",
+  "mean": "每个"
+ },
+ "other": {
+  "pos": "代词",
+  "mean": "另一个"
+ },
+ "reading": {
+  "pos": "名词/动名词",
+  "mean": "阅读"
+ },
+ "books": {
+  "pos": "名词",
+  "mean": "书（复数）"
+ },
+ "book": {
+  "pos": "名词",
+  "mean": "书"
+ },
+ "money": {
+  "pos": "名词",
+  "mean": "钱"
+ },
+ "believe": {
+  "pos": "动词",
+  "mean": "相信"
+ },
+ "yourself": {
+  "pos": "代词",
+  "mean": "你自己"
+ },
+ "stop": {
+  "pos": "动词",
+  "mean": "停止"
+ },
+ "learning": {
+  "pos": "名词/动名词",
+  "mean": "学习"
+ },
+ "learn": {
+  "pos": "动词",
+  "mean": "学习"
+ },
+ "protect": {
+  "pos": "动词",
+  "mean": "保护"
+ },
+ "environment": {
+  "pos": "名词",
+  "mean": "环境"
+ },
+ "important": {
+  "pos": "形容词",
+  "mean": "重要的"
+ },
+ "well": {
+  "pos": "副词",
+  "mean": "好地"
+ },
+ "leads": {
+  "pos": "动词",
+  "mean": "导致；通向"
+ },
+ "success": {
+  "pos": "名词",
+  "mean": "成功"
+ },
+ "helps": {
+  "pos": "动词",
+  "mean": "帮助"
+ },
+ "relax": {
+  "pos": "动词",
+  "mean": "放松"
+ },
+ "forward": {
+  "pos": "副词",
+  "mean": "向前"
+ },
+ "reply": {
+  "pos": "名词",
+  "mean": "回复"
+ },
+ "patience": {
+  "pos": "名词",
+  "mean": "耐心"
+ },
+ "together": {
+  "pos": "副词",
+  "mean": "一起"
+ },
+ "team": {
+  "pos": "名词",
+  "mean": "团队"
+ },
+ "little": {
+  "pos": "形容词/副词",
+  "mean": "少的；一点"
+ },
+ "practice": {
+  "pos": "名词/动词",
+  "mean": "练习"
+ },
+ "matters": {
+  "pos": "动词",
+  "mean": "要紧；重要"
+ },
+ "attitude": {
+  "pos": "名词",
+  "mean": "态度"
+ },
+ "only": {
+  "pos": "副词",
+  "mean": "仅仅；只有"
+ },
+ "succeed": {
+  "pos": "动词",
+  "mean": "成功"
+ },
+ "before": {
+  "pos": "连词/介词",
+  "mean": "在……之前"
+ },
+ "act": {
+  "pos": "动词",
+  "mean": "行动"
+ },
+ "takes": {
+  "pos": "动词",
+  "mean": "花费；拿"
+ },
+ "years": {
+  "pos": "名词",
+  "mean": "年（复数）"
+ },
+ "master": {
+  "pos": "动词",
+  "mean": "掌握"
+ },
+ "skill": {
+  "pos": "名词",
+  "mean": "技能"
+ },
+ "dreams": {
+  "pos": "名词",
+  "mean": "梦想（复数）"
+ },
+ "look": {
+  "pos": "动词",
+  "mean": "看；看起来"
+ },
+ "work": {
+  "pos": "动词",
+  "mean": "工作；奏效"
+ },
+ "try": {
+  "pos": "动词",
+  "mean": "尝试"
+ },
+ "keep": {
+  "pos": "动词",
+  "mean": "保持"
+ },
+ "leave": {
+  "pos": "动词",
+  "mean": "离开；留下"
+ },
+ "left": {
+  "pos": "动词",
+  "mean": "离开（过去式）"
+ },
+ "stay": {
+  "pos": "动词",
+  "mean": "停留；待"
+ },
+ "fall": {
+  "pos": "动词",
+  "mean": "跌倒；落下"
+ },
+ "eat": {
+  "pos": "动词",
+  "mean": "吃"
+ },
+ "drink": {
+  "pos": "动词",
+  "mean": "喝"
+ },
+ "buy": {
+  "pos": "动词",
+  "mean": "买"
+ },
+ "pay": {
+  "pos": "动词",
+  "mean": "支付"
+ },
+ "let": {
+  "pos": "动词",
+  "mean": "让"
+ },
+ "help": {
+  "pos": "动词",
+  "mean": "帮助"
+ },
+ "read": {
+  "pos": "动词",
+  "mean": "读"
+ },
+ "speak": {
+  "pos": "动词",
+  "mean": "说（语言）"
+ },
+ "write": {
+  "pos": "动词",
+  "mean": "写"
+ },
+ "sleep": {
+  "pos": "动词",
+  "mean": "睡觉"
+ },
+ "agree": {
+  "pos": "动词",
+  "mean": "同意"
+ },
+ "recommend": {
+  "pos": "动词",
+  "mean": "推荐"
+ },
+ "accept": {
+  "pos": "动词",
+  "mean": "接受"
+ },
+ "include": {
+  "pos": "动词",
+  "mean": "包含"
+ },
+ "a": {
+  "pos": "冠词",
+  "mean": "一个"
+ },
+ "an": {
+  "pos": "冠词",
+  "mean": "一个（元音前）"
+ },
+ "the": {
+  "pos": "冠词",
+  "mean": "这个；那个（特指）"
+ },
+ "and": {
+  "pos": "连词",
+  "mean": "和"
+ },
+ "or": {
+  "pos": "连词",
+  "mean": "或者"
+ },
+ "but": {
+  "pos": "连词",
+  "mean": "但是"
+ },
+ "to": {
+  "pos": "介词/不定式",
+  "mean": "到；不定式标记"
+ },
+ "of": {
+  "pos": "介词",
+  "mean": "……的"
+ },
+ "in": {
+  "pos": "介词",
+  "mean": "在……里"
+ },
+ "on": {
+  "pos": "介词",
+  "mean": "在……上"
+ },
+ "at": {
+  "pos": "介词",
+  "mean": "在（某点）"
+ },
+ "for": {
+  "pos": "介词",
+  "mean": "为了；给"
+ },
+ "with": {
+  "pos": "介词",
+  "mean": "和；用"
+ },
+ "from": {
+  "pos": "介词",
+  "mean": "从"
+ },
+ "by": {
+  "pos": "介词",
+  "mean": "通过；被"
+ },
+ "about": {
+  "pos": "介词",
+  "mean": "关于"
+ },
+ "out": {
+  "pos": "副词",
+  "mean": "出去"
+ },
+ "up": {
+  "pos": "副词",
+  "mean": "向上"
+ },
+ "here": {
+  "pos": "副词",
+  "mean": "这里"
+ },
+ "there": {
+  "pos": "副词",
+  "mean": "那里"
+ },
+ "very": {
+  "pos": "副词",
+  "mean": "非常"
+ },
+ "just": {
+  "pos": "副词",
+  "mean": "只是；刚刚"
+ },
+ "again": {
+  "pos": "副词",
+  "mean": "再；又"
+ },
+ "please": {
+  "pos": "副词",
+  "mean": "请"
+ },
+ "not": {
+  "pos": "副词",
+  "mean": "不"
+ },
+ "good": {
+  "pos": "形容词",
+  "mean": "好的"
+ },
+ "great": {
+  "pos": "形容词",
+  "mean": "很棒的"
+ },
+ "best": {
+  "pos": "形容词",
+  "mean": "最好的"
+ },
+ "better": {
+  "pos": "形容词",
+  "mean": "更好的"
+ },
+ "fresh": {
+  "pos": "形容词",
+  "mean": "新鲜的"
+ },
+ "fine": {
+  "pos": "形容词",
+  "mean": "好的"
+ },
+ "big": {
+  "pos": "形容词",
+  "mean": "大的"
+ },
+ "small": {
+  "pos": "形容词",
+  "mean": "小的"
+ },
+ "happy": {
+  "pos": "形容词",
+  "mean": "开心的"
+ },
+ "sorry": {
+  "pos": "形容词",
+  "mean": "抱歉的"
+ },
+ "busy": {
+  "pos": "形容词",
+  "mean": "忙碌的"
+ },
+ "ready": {
+  "pos": "形容词",
+  "mean": "准备好的"
+ },
+ "sure": {
+  "pos": "形容词",
+  "mean": "确定的"
+ },
+ "free": {
+  "pos": "形容词",
+  "mean": "空闲的；免费的"
+ },
+ "easy": {
+  "pos": "形容词",
+  "mean": "容易的"
+ },
+ "hard": {
+  "pos": "形容词/副词",
+  "mean": "难的；努力地"
+ },
+ "hungry": {
+  "pos": "形容词",
+  "mean": "饥饿的"
+ },
+ "perfect": {
+  "pos": "形容词",
+  "mean": "完美的"
+ },
+ "day": {
+  "pos": "名词",
+  "mean": "天；日子"
+ },
+ "time": {
+  "pos": "名词",
+  "mean": "时间"
+ },
+ "morning": {
+  "pos": "名词",
+  "mean": "早晨"
+ },
+ "night": {
+  "pos": "名词",
+  "mean": "夜晚"
+ },
+ "week": {
+  "pos": "名词",
+  "mean": "周"
+ },
+ "year": {
+  "pos": "名词",
+  "mean": "年"
+ },
+ "minute": {
+  "pos": "名词",
+  "mean": "分钟"
+ },
+ "today": {
+  "pos": "名词",
+  "mean": "今天"
+ },
+ "people": {
+  "pos": "名词",
+  "mean": "人们"
+ },
+ "friend": {
+  "pos": "名词",
+  "mean": "朋友"
+ },
+ "family": {
+  "pos": "名词",
+  "mean": "家庭"
+ },
+ "teacher": {
+  "pos": "名词",
+  "mean": "老师"
+ },
+ "student": {
+  "pos": "名词",
+  "mean": "学生"
+ },
+ "water": {
+  "pos": "名词",
+  "mean": "水"
+ },
+ "glass": {
+  "pos": "名词",
+  "mean": "玻璃杯"
+ },
+ "coffee": {
+  "pos": "名词",
+  "mean": "咖啡"
+ },
+ "tea": {
+  "pos": "名词",
+  "mean": "茶"
+ },
+ "food": {
+  "pos": "名词",
+  "mean": "食物"
+ },
+ "breakfast": {
+  "pos": "名词",
+  "mean": "早餐"
+ },
+ "restaurant": {
+  "pos": "名词",
+  "mean": "餐厅"
+ },
+ "hotel": {
+  "pos": "名词",
+  "mean": "酒店"
+ },
+ "station": {
+  "pos": "名词",
+  "mean": "车站"
+ },
+ "ticket": {
+  "pos": "名词",
+  "mean": "票"
+ },
+ "bag": {
+  "pos": "名词",
+  "mean": "包"
+ },
+ "bill": {
+  "pos": "名词",
+  "mean": "账单"
+ },
+ "idea": {
+  "pos": "名词",
+  "mean": "主意"
+ },
+ "way": {
+  "pos": "名词",
+  "mean": "方法；路"
+ },
+ "journey": {
+  "pos": "名词",
+  "mean": "旅程"
+ },
+ "reward": {
+  "pos": "名词",
+  "mean": "回报"
+ },
+ "apple": {
+  "pos": "名词",
+  "mean": "苹果"
+ },
+ "apples": {
+  "pos": "名词",
+  "mean": "苹果（复数）"
+ },
+ "fun": {
+  "pos": "名词",
+  "mean": "乐趣"
+ },
+ "through": {
+  "pos": "介词",
+  "mean": "穿过；度过"
+ }
+}

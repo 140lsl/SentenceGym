@@ -1,0 +1,360 @@
+{
+  "Title": "发音专项",
+  "Subtitle": "先听清，再读顺；20 节把容易混的音、重音和连读拆开练。",
+  "Lessons": [
+    {
+      "Id": "pron-01-ship-sheep",
+      "Number": 1,
+      "Title": "短 /ɪ/ 与长 /iː/：ship 还是 sheep",
+      "Focus": "ship / sheep",
+      "Group": "元音",
+      "Tip": "短 /ɪ/ 舌位稍低、嘴角放松，声音短促；长 /iː/ 嘴角向两边拉开，声音拉长。",
+      "Pairs": [
+        { "A": "ship", "B": "sheep", "IpaA": "/ʃɪp/", "IpaB": "/ʃiːp/", "MeaningA": "船", "MeaningB": "羊" },
+        { "A": "sit", "B": "seat", "IpaA": "/sɪt/", "IpaB": "/siːt/", "MeaningA": "坐", "MeaningB": "座位" },
+        { "A": "fill", "B": "feel", "IpaA": "/fɪl/", "IpaB": "/fiːl/", "MeaningA": "装满", "MeaningB": "感觉" },
+        { "A": "live", "B": "leave", "IpaA": "/lɪv/", "IpaB": "/liːv/", "MeaningA": "居住", "MeaningB": "离开" }
+      ],
+      "Sentences": [
+        { "English": "I need a seat on the ship.", "Chinese": "我需要船上的一个座位。", "StressWords": ["seat", "ship"], "Tip": "seat 是长音，ship 是短音，别读成同一个。" },
+        { "English": "The sheep is asleep near the ship.", "Chinese": "那只羊在船边睡着了。", "StressWords": ["sheep", "asleep", "ship"], "Tip": "sheep 的长音要拉住，ship 要收得短。" }
+      ]
+    },
+    {
+      "Id": "pron-02-bad-bed",
+      "Number": 2,
+      "Title": "短 /æ/ 与 /e/：bad 还是 bed",
+      "Focus": "bad / bed",
+      "Group": "元音",
+      "Tip": "发 /æ/ 时嘴张得更大、下巴更低；发 /e/ 时嘴张小一些，像轻轻说“诶”。",
+      "Pairs": [
+        { "A": "bad", "B": "bed", "IpaA": "/bæd/", "IpaB": "/bed/", "MeaningA": "坏的", "MeaningB": "床" },
+        { "A": "man", "B": "men", "IpaA": "/mæn/", "IpaB": "/men/", "MeaningA": "男人", "MeaningB": "男人们" },
+        { "A": "sat", "B": "set", "IpaA": "/sæt/", "IpaB": "/set/", "MeaningA": "坐（过去式）", "MeaningB": "放置" },
+        { "A": "pan", "B": "pen", "IpaA": "/pæn/", "IpaB": "/pen/", "MeaningA": "平底锅", "MeaningB": "笔" }
+      ],
+      "Sentences": [
+        { "English": "The bad man sat on the bed.", "Chinese": "那个坏男人坐在床上。", "StressWords": ["bad", "sat", "bed"], "Tip": "bad 的嘴型比 bed 更大。" },
+        { "English": "Ten men set the pan on the shelf.", "Chinese": "十个男人把平底锅放在架子上。", "StressWords": ["Ten", "men", "set", "pan"], "Tip": "men 和 set 都是短 /e/，不要拖长。" }
+      ]
+    },
+    {
+      "Id": "pron-03-cat-cut",
+      "Number": 3,
+      "Title": "前低 /æ/ 与央中 /ʌ/：cat 还是 cut",
+      "Focus": "cat / cut",
+      "Group": "元音",
+      "Tip": "/æ/ 是前低音，嘴横向打开；/ʌ/ 是央中音，嘴巴放松、短促，像被轻轻推了一下。",
+      "Pairs": [
+        { "A": "cat", "B": "cut", "IpaA": "/kæt/", "IpaB": "/kʌt/", "MeaningA": "猫", "MeaningB": "切" },
+        { "A": "bat", "B": "but", "IpaA": "/bæt/", "IpaB": "/bʌt/", "MeaningA": "蝙蝠 / 球棒", "MeaningB": "但是" },
+        { "A": "ran", "B": "run", "IpaA": "/ræn/", "IpaB": "/rʌn/", "MeaningA": "跑（过去式）", "MeaningB": "跑" },
+        { "A": "mad", "B": "mud", "IpaA": "/mæd/", "IpaB": "/mʌd/", "MeaningA": "生气的", "MeaningB": "泥" }
+      ],
+      "Sentences": [
+        { "English": "The cat ran through the mud.", "Chinese": "那只猫跑过了泥地。", "StressWords": ["cat", "ran", "mud"], "Tip": "cat 和 ran 用 /æ/，mud 用 /ʌ/。" },
+        { "English": "But the bat was mad and ran away.", "Chinese": "但那只蝙蝠生气了，跑走了。", "StressWords": ["But", "bat", "mad", "ran"], "Tip": "but、bat、mad、ran 四个元音要分清。" }
+      ]
+    },
+    {
+      "Id": "pron-04-food-foot",
+      "Number": 4,
+      "Title": "长 /uː/ 与短 /ʊ/：food 还是 foot",
+      "Focus": "food / foot",
+      "Group": "元音",
+      "Tip": "长 /uː/ 嘴唇收圆、声音拉长；短 /ʊ/ 嘴唇略放松，声音短而靠后。",
+      "Pairs": [
+        { "A": "food", "B": "foot", "IpaA": "/fuːd/", "IpaB": "/fʊt/", "MeaningA": "食物", "MeaningB": "脚" },
+        { "A": "fool", "B": "full", "IpaA": "/fuːl/", "IpaB": "/fʊl/", "MeaningA": "傻瓜", "MeaningB": "满的" },
+        { "A": "pool", "B": "pull", "IpaA": "/puːl/", "IpaB": "/pʊl/", "MeaningA": "水池", "MeaningB": "拉" },
+        { "A": "boot", "B": "book", "IpaA": "/buːt/", "IpaB": "/bʊk/", "MeaningA": "靴子", "MeaningB": "书" }
+      ],
+      "Sentences": [
+        { "English": "The fool put his foot in the pool.", "Chinese": "那个傻瓜把脚放进了水池。", "StressWords": ["fool", "foot", "pool"], "Tip": "fool 和 pool 是长音，foot 是短音。" },
+        { "English": "Pull the boot and book off the shelf.", "Chinese": "把靴子和书从架子上拿下来。", "StressWords": ["Pull", "boot", "book", "shelf"], "Tip": "boot 拉长，book 收短。" }
+      ]
+    },
+    {
+      "Id": "pron-05-think-sink",
+      "Number": 5,
+      "Title": "咬舌 /θ/ 与平舌 /s/：think 还是 sink",
+      "Focus": "think / sink",
+      "Group": "辅音",
+      "Tip": "/θ/ 要把舌尖轻轻放在上下齿之间送气；/s/ 舌尖在齿后，不伸出来。",
+      "Pairs": [
+        { "A": "think", "B": "sink", "IpaA": "/θɪŋk/", "IpaB": "/sɪŋk/", "MeaningA": "想", "MeaningB": "水槽 / 下沉" },
+        { "A": "thin", "B": "sin", "IpaA": "/θɪn/", "IpaB": "/sɪn/", "MeaningA": "薄的", "MeaningB": "罪过" },
+        { "A": "thick", "B": "sick", "IpaA": "/θɪk/", "IpaB": "/sɪk/", "MeaningA": "厚的", "MeaningB": "生病的" },
+        { "A": "path", "B": "pass", "IpaA": "/pæθ/", "IpaB": "/pæs/", "MeaningA": "小路", "MeaningB": "通过" }
+      ],
+      "Sentences": [
+        { "English": "I think the sink is thin.", "Chinese": "我觉得这个水槽很薄。", "StressWords": ["think", "sink", "thin"], "Tip": "每个 th 都要看见舌尖，sink 的 s 不要咬舌。" },
+        { "English": "The sick path is thick with mud.", "Chinese": "那条生病的小路泥很厚。", "StressWords": ["sick", "path", "thick"], "Tip": "path 和 thick 是咬舌音，sick 是平舌音。" }
+      ]
+    },
+    {
+      "Id": "pron-06-then-zen",
+      "Number": 6,
+      "Title": "浊 /ð/ 与 /z/：then 还是 zen",
+      "Focus": "then / zen",
+      "Group": "辅音",
+      "Tip": "/ð/ 舌尖轻触上齿、声带振动；/z/ 舌尖靠近齿后，不碰牙齿。",
+      "Pairs": [
+        { "A": "then", "B": "zen", "IpaA": "/ðen/", "IpaB": "/zen/", "MeaningA": "然后", "MeaningB": "禅" },
+        { "A": "breathe", "B": "breeze", "IpaA": "/briːð/", "IpaB": "/briːz/", "MeaningA": "呼吸", "MeaningB": "微风" },
+        { "A": "clothe", "B": "close", "IpaA": "/kloʊð/", "IpaB": "/kloʊz/", "MeaningA": "给……穿衣", "MeaningB": "关闭" }
+      ],
+      "Sentences": [
+        { "English": "Then a cool breeze came through the window.", "Chinese": "然后一阵凉风从窗户吹进来。", "StressWords": ["Then", "breeze", "through"], "Tip": "then 的 th 要振动，breeze 的 z 不要咬舌。" },
+        { "English": "Close the door and breathe slowly.", "Chinese": "关上门，慢慢呼吸。", "StressWords": ["Close", "breathe", "slowly"], "Tip": "close 的 z 和 breathe 的 th 是两种不同的浊音。" }
+      ]
+    },
+    {
+      "Id": "pron-07-ship-chip",
+      "Number": 7,
+      "Title": "/ʃ/ 与 /tʃ/：ship 还是 chip",
+      "Focus": "ship / chip",
+      "Group": "辅音",
+      "Tip": "/ʃ/ 是持续的“嘘”声；/tʃ/ 前面要先有一个短促的 t 爆发，再滑到“嘘”。",
+      "Pairs": [
+        { "A": "ship", "B": "chip", "IpaA": "/ʃɪp/", "IpaB": "/tʃɪp/", "MeaningA": "船", "MeaningB": "薯片" },
+        { "A": "shop", "B": "chop", "IpaA": "/ʃɑp/", "IpaB": "/tʃɑp/", "MeaningA": "商店", "MeaningB": "砍" },
+        { "A": "shoe", "B": "chew", "IpaA": "/ʃuː/", "IpaB": "/tʃuː/", "MeaningA": "鞋", "MeaningB": "咀嚼" },
+        { "A": "wish", "B": "witch", "IpaA": "/wɪʃ/", "IpaB": "/wɪtʃ/", "MeaningA": "希望", "MeaningB": "女巫" }
+      ],
+      "Sentences": [
+        { "English": "The chip shop is next to the shoe store.", "Chinese": "薯片店在鞋店旁边。", "StressWords": ["chip", "shop", "shoe"], "Tip": "chip 和 shop 都带 t 的爆发，shoe 只有嘘声。" },
+        { "English": "I wish I could chew this chip.", "Chinese": "我希望我能嚼得动这片薯片。", "StressWords": ["wish", "chew", "chip"], "Tip": "wish 收尾是 /ʃ/，chew 和 chip 开头是 /tʃ/。" }
+      ]
+    },
+    {
+      "Id": "pron-08-vest-west",
+      "Number": 8,
+      "Title": "/v/ 与 /w/：vest 还是 west",
+      "Focus": "vest / west",
+      "Group": "辅音",
+      "Tip": "/v/ 上齿轻碰下唇、声带振动；/w/ 双唇收圆，像吹口哨前先把嘴撅起来。",
+      "Pairs": [
+        { "A": "vest", "B": "west", "IpaA": "/vest/", "IpaB": "/west/", "MeaningA": "背心", "MeaningB": "西方" },
+        { "A": "vine", "B": "wine", "IpaA": "/vaɪn/", "IpaB": "/waɪn/", "MeaningA": "藤蔓", "MeaningB": "葡萄酒" },
+        { "A": "vet", "B": "wet", "IpaA": "/vet/", "IpaB": "/wet/", "MeaningA": "兽医", "MeaningB": "湿的" },
+        { "A": "veil", "B": "wail", "IpaA": "/veɪl/", "IpaB": "/weɪl/", "MeaningA": "面纱", "MeaningB": "哀号" }
+      ],
+      "Sentences": [
+        { "English": "The vet in the west wore a vest.", "Chinese": "西边的兽医穿着一件背心。", "StressWords": ["vet", "west", "vest"], "Tip": "vet 和 vest 都咬唇，west 是圆唇的 w。" },
+        { "English": "The vine grew over the wet wall.", "Chinese": "藤蔓爬过了湿墙。", "StressWords": ["vine", "wet", "wall"], "Tip": "vine 咬唇，wet 和 wall 都是 w。" }
+      ]
+    },
+    {
+      "Id": "pron-09-rice-lice",
+      "Number": 9,
+      "Title": "/r/ 与 /l/：rice 还是 lice",
+      "Focus": "rice / lice",
+      "Group": "辅音",
+      "Tip": "/r/ 舌尖不碰齿，嘴唇略圆；/l/ 舌尖顶住上齿龈，声音从舌头两边出来。",
+      "Pairs": [
+        { "A": "rice", "B": "lice", "IpaA": "/raɪs/", "IpaB": "/laɪs/", "MeaningA": "米饭", "MeaningB": "虱子" },
+        { "A": "right", "B": "light", "IpaA": "/raɪt/", "IpaB": "/laɪt/", "MeaningA": "右边", "MeaningB": "光" },
+        { "A": "red", "B": "led", "IpaA": "/red/", "IpaB": "/led/", "MeaningA": "红色", "MeaningB": "带领（过去式）" },
+        { "A": "road", "B": "load", "IpaA": "/roʊd/", "IpaB": "/loʊd/", "MeaningA": "道路", "MeaningB": "装载" }
+      ],
+      "Sentences": [
+        { "English": "Turn right at the light and load the rice.", "Chinese": "在灯那里右转，然后装米。", "StressWords": ["right", "light", "load", "rice"], "Tip": "right 和 rice 是 r，light 和 load 是 l。" },
+        { "English": "The red light led us to the road.", "Chinese": "红灯把我们引到了那条路。", "StressWords": ["red", "light", "led", "road"], "Tip": "red 和 road 卷舌，light 和 led 舌尖顶住。" }
+      ]
+    },
+    {
+      "Id": "pron-10-pat-bat",
+      "Number": 10,
+      "Title": "/p/ 与 /b/：pat 还是 bat",
+      "Focus": "pat / bat",
+      "Group": "辅音",
+      "Tip": "两个音都是双唇闭合；/p/ 送气、声带不振动，/b/ 不送气、声带振动。",
+      "Pairs": [
+        { "A": "pat", "B": "bat", "IpaA": "/pæt/", "IpaB": "/bæt/", "MeaningA": "轻拍", "MeaningB": "蝙蝠 / 球棒" },
+        { "A": "pull", "B": "bull", "IpaA": "/pʊl/", "IpaB": "/bʊl/", "MeaningA": "拉", "MeaningB": "公牛" },
+        { "A": "cap", "B": "cab", "IpaA": "/kæp/", "IpaB": "/kæb/", "MeaningA": "帽子", "MeaningB": "出租车" },
+        { "A": "pear", "B": "bear", "IpaA": "/per/", "IpaB": "/ber/", "MeaningA": "梨", "MeaningB": "熊" }
+      ],
+      "Sentences": [
+        { "English": "Pat the bat, then pull the cap.", "Chinese": "拍拍球棒，然后拉一下帽子。", "StressWords": ["Pat", "bat", "pull", "cap"], "Tip": "pat 的 p 要送气，bat 的 b 声带要响。" },
+        { "English": "The bull pulled the cap off the bat.", "Chinese": "公牛把球棒上的帽子拉了下来。", "StressWords": ["bull", "pulled", "cap", "bat"], "Tip": "bull 的 b 和 pulled 的 p 别读反。" }
+      ]
+    },
+    {
+      "Id": "pron-11-ten-den",
+      "Number": 11,
+      "Title": "/t/ 与 /d/：ten 还是 den",
+      "Focus": "ten / den",
+      "Group": "辅音",
+      "Tip": "/t/ 舌尖顶住齿龈后送气，/d/ 同样位置但不送气、声带振动。",
+      "Pairs": [
+        { "A": "ten", "B": "den", "IpaA": "/ten/", "IpaB": "/den/", "MeaningA": "十", "MeaningB": "兽穴 / 书房" },
+        { "A": "tie", "B": "die", "IpaA": "/taɪ/", "IpaB": "/daɪ/", "MeaningA": "领带 / 系", "MeaningB": "死亡" },
+        { "A": "town", "B": "down", "IpaA": "/taʊn/", "IpaB": "/daʊn/", "MeaningA": "城镇", "MeaningB": "向下" },
+        { "A": "coat", "B": "code", "IpaA": "/koʊt/", "IpaB": "/koʊd/", "MeaningA": "外套", "MeaningB": "代码" }
+      ],
+      "Sentences": [
+        { "English": "Ten coins fell down on the coat.", "Chinese": "十枚硬币掉在了外套上。", "StressWords": ["Ten", "down", "coat"], "Tip": "ten 的 t 送气，down 的 d 不送气。" },
+        { "English": "The train went down to the town at ten.", "Chinese": "火车十点开往下面的小镇。", "StressWords": ["train", "down", "town", "ten"], "Tip": "train 和 town 的 t 要清楚，down 的 d 要浊。" }
+      ]
+    },
+    {
+      "Id": "pron-12-cap-gap",
+      "Number": 12,
+      "Title": "/k/ 与 /g/：cap 还是 gap",
+      "Focus": "cap / gap",
+      "Group": "辅音",
+      "Tip": "/k/ 舌根顶住软腭后送气，/g/ 同位置但不送气、声带振动。",
+      "Pairs": [
+        { "A": "cap", "B": "gap", "IpaA": "/kæp/", "IpaB": "/ɡæp/", "MeaningA": "帽子", "MeaningB": "缝隙" },
+        { "A": "coat", "B": "goat", "IpaA": "/koʊt/", "IpaB": "/ɡoʊt/", "MeaningA": "外套", "MeaningB": "山羊" },
+        { "A": "crab", "B": "grab", "IpaA": "/kræb/", "IpaB": "/ɡræb/", "MeaningA": "螃蟹", "MeaningB": "抓住" },
+        { "A": "back", "B": "bag", "IpaA": "/bæk/", "IpaB": "/bæɡ/", "MeaningA": "后面", "MeaningB": "包" }
+      ],
+      "Sentences": [
+        { "English": "The goat grabbed the cap near the gap.", "Chinese": "山羊在缝隙旁抓住了那顶帽子。", "StressWords": ["goat", "grabbed", "cap", "gap"], "Tip": "goat 和 grabbed 是 g，cap 和 gap 是 k/g 对比。" },
+        { "English": "Put the bag back on the coat.", "Chinese": "把包放回外套上。", "StressWords": ["bag", "back", "coat"], "Tip": "bag 和 back 只差最后一个音的清浊。" }
+      ]
+    },
+    {
+      "Id": "pron-13-sum-sun",
+      "Number": 13,
+      "Title": "/m/ 与 /n/：sum 还是 sun",
+      "Focus": "sum / sun",
+      "Group": "辅音",
+      "Tip": "/m/ 双唇闭合、鼻音；/n/ 舌尖顶住上齿龈、鼻音。收尾时嘴型完全不同。",
+      "Pairs": [
+        { "A": "sum", "B": "sun", "IpaA": "/sʌm/", "IpaB": "/sʌn/", "MeaningA": "总数", "MeaningB": "太阳" },
+        { "A": "some", "B": "son", "IpaA": "/sʌm/", "IpaB": "/sʌn/", "MeaningA": "一些", "MeaningB": "儿子" },
+        { "A": "map", "B": "nap", "IpaA": "/mæp/", "IpaB": "/næp/", "MeaningA": "地图", "MeaningB": "小睡" },
+        { "A": "met", "B": "net", "IpaA": "/met/", "IpaB": "/net/", "MeaningA": "遇见（过去式）", "MeaningB": "网" }
+      ],
+      "Sentences": [
+        { "English": "Some sun came through the net.", "Chinese": "一些阳光透过网照了进来。", "StressWords": ["Some", "sun", "net"], "Tip": "some 和 sun 只差收尾 m/n，net 开头是 n。" },
+        { "English": "The son took a nap on the map.", "Chinese": "儿子在地图上打了个盹。", "StressWords": ["son", "nap", "map"], "Tip": "son 收 n，map 开头 m，交替练。" }
+      ]
+    },
+    {
+      "Id": "pron-14-sip-zip",
+      "Number": 14,
+      "Title": "/s/ 与 /z/：sip 还是 zip",
+      "Focus": "sip / zip",
+      "Group": "辅音",
+      "Tip": "/s/ 是清音、声带不振动；/z/ 是同位置浊音，手指放在喉咙上能感到振动。",
+      "Pairs": [
+        { "A": "sip", "B": "zip", "IpaA": "/sɪp/", "IpaB": "/zɪp/", "MeaningA": "小口喝", "MeaningB": "拉链" },
+        { "A": "sue", "B": "zoo", "IpaA": "/suː/", "IpaB": "/zuː/", "MeaningA": "起诉", "MeaningB": "动物园" },
+        { "A": "seal", "B": "zeal", "IpaA": "/siːl/", "IpaB": "/ziːl/", "MeaningA": "海豹 / 密封", "MeaningB": "热情" },
+        { "A": "bus", "B": "buzz", "IpaA": "/bʌs/", "IpaB": "/bʌz/", "MeaningA": "公交车", "MeaningB": "嗡嗡声" }
+      ],
+      "Sentences": [
+        { "English": "Zip the bag and sip the tea.", "Chinese": "拉上包，喝一小口茶。", "StressWords": ["Zip", "bag", "sip", "tea"], "Tip": "zip 的 z 振动，sip 的 s 不振动。" },
+        { "English": "The seal at the zoo has real zeal.", "Chinese": "动物园里的海豹很有精神。", "StressWords": ["seal", "zoo", "zeal"], "Tip": "seal 是 s，zoo 和 zeal 是 z。" }
+      ]
+    },
+    {
+      "Id": "pron-15-th-clear-voiced",
+      "Number": 15,
+      "Title": "清 /θ/ 与浊 /ð/：th 的两副嗓子",
+      "Focus": "teeth / teethe",
+      "Group": "辅音",
+      "Tip": "两种 th 都把舌尖放在齿间；/θ/ 不振动、只送气，/ð/ 声带振动、气更柔。",
+      "Pairs": [
+        { "A": "teeth", "B": "teethe", "IpaA": "/tiːθ/", "IpaB": "/tiːð/", "MeaningA": "牙齿", "MeaningB": "长牙" },
+        { "A": "breath", "B": "breathe", "IpaA": "/breθ/", "IpaB": "/briːð/", "MeaningA": "呼吸（名词）", "MeaningB": "呼吸（动词）" },
+        { "A": "sheath", "B": "sheathe", "IpaA": "/ʃiːθ/", "IpaB": "/ʃiːð/", "MeaningA": "鞘", "MeaningB": "入鞘" },
+        { "A": "loath", "B": "loathe", "IpaA": "/loʊθ/", "IpaB": "/loʊð/", "MeaningA": "不愿意的", "MeaningB": "厌恶" }
+      ],
+      "Sentences": [
+        { "English": "Breathe through your teeth and relax.", "Chinese": "用牙齿间呼吸，放松。", "StressWords": ["Breathe", "teeth", "relax"], "Tip": "breathe 是浊 th，teeth 是清 th。" },
+        { "English": "Sheath the knife and take a breath.", "Chinese": "把刀入鞘，吸一口气。", "StressWords": ["Sheath", "knife", "breath"], "Tip": "sheath 和 breath 结尾都是清 th。" }
+      ]
+    },
+    {
+      "Id": "pron-16-word-stress",
+      "Number": 16,
+      "Title": "单词重音：名词在前，动词在后",
+      "Focus": "REcord / reCORD",
+      "Group": "重音",
+      "Tip": "同一个词，名词重音常在前，动词重音常在后；重音读错，词性也可能听错。",
+      "DoQuiz": false,
+      "Pairs": [
+        { "A": "REcord", "B": "reCORD", "IpaA": "/ˈrekɚd/", "IpaB": "/rɪˈkɔːrd/", "MeaningA": "名词：记录", "MeaningB": "动词：记录", "Note": "名词重音在前，动词重音在后。" },
+        { "A": "PREsent", "B": "preSENT", "IpaA": "/ˈprezənt/", "IpaB": "/prɪˈzent/", "MeaningA": "名词：礼物 / 现在", "MeaningB": "动词：呈现", "Note": "礼物重前，呈现重后。" },
+        { "A": "OBject", "B": "obJECT", "IpaA": "/ˈɑbdʒekt/", "IpaB": "/əbˈdʒekt/", "MeaningA": "名词：物体", "MeaningB": "动词：反对", "Note": "物体重前，反对重后。" },
+        { "A": "DEsert", "B": "deSERT", "IpaA": "/ˈdezɚt/", "IpaB": "/dɪˈzɝːt/", "MeaningA": "名词：沙漠", "MeaningB": "动词：抛弃", "Note": "沙漠重前，抛弃重后。" }
+      ],
+      "Sentences": [
+        { "English": "Read the REcord, then reCORD your voice.", "Chinese": "先看记录，再录下你的声音。", "StressWords": ["REcord", "reCORD"], "Tip": "前半句重音在前，后半句重音在后。" },
+        { "English": "The OBject is to obJECT to the plan.", "Chinese": "这个物体的用途，是对这个计划提出反对。", "StressWords": ["OBject", "obJECT", "plan"], "Tip": "用夸张的重音先把手感练出来。" }
+      ]
+    },
+    {
+      "Id": "pron-17-compound-stress",
+      "Number": 17,
+      "Title": "复合词重音：BLACKboard 还是 black BOARD",
+      "Focus": "BLACKboard / black BOARD",
+      "Group": "重音",
+      "Tip": "固定复合词通常重音在前；两个词临时组合时，重音常落在后一个词，意思也不同。",
+      "DoQuiz": false,
+      "Pairs": [
+        { "A": "BLACKboard", "B": "black BOARD", "IpaA": "/ˈblækbɔːrd/", "IpaB": "/blæk ˈbɔːrd/", "MeaningA": "黑板", "MeaningB": "黑色的板", "Note": "固定词重前，临时组合重后。" },
+        { "A": "GREENhouse", "B": "green HOUSE", "IpaA": "/ˈɡriːnhaʊs/", "IpaB": "/ɡriːn ˈhaʊs/", "MeaningA": "温室", "MeaningB": "绿色的房子", "Note": "温室是一个词，绿房子是两个词。" },
+        { "A": "WHITEhouse", "B": "white HOUSE", "IpaA": "/ˈwaɪthaʊs/", "IpaB": "/waɪt ˈhaʊs/", "MeaningA": "白宫", "MeaningB": "白色的房子", "Note": "专名重前。" }
+      ],
+      "Sentences": [
+        { "English": "Put the notes on the BLACKboard, not the black BOARD.", "Chinese": "把笔记放在黑板上，不是那块黑板上。", "StressWords": ["BLACKboard", "black", "BOARD"], "Tip": "第一处重音在前，第二处重音在后。" },
+        { "English": "The GREENhouse is not a green HOUSE.", "Chinese": "温室不是一座绿色的房子。", "StressWords": ["GREENhouse", "green", "HOUSE"], "Tip": "先重后轻是温室，先轻后重是绿房子。" }
+      ]
+    },
+    {
+      "Id": "pron-18-sentence-focus",
+      "Number": 18,
+      "Title": "句子重音：一句话四种意思",
+      "Focus": "I didn't say that.",
+      "Group": "节奏",
+      "Tip": "同一句话，重音落在哪个词，听者的理解就不同。先说清楚“我想强调什么”，再决定重音。",
+      "DoQuiz": false,
+      "Pairs": [],
+      "Sentences": [
+        { "English": "I didn't say that.", "Chinese": "不是我说的。（强调 I）", "StressWords": ["I"], "Tip": "重读 I：强调“不是我”，可能是别人说的。" },
+        { "English": "I didn't say that.", "Chinese": "我没有说那句话。（强调 didn't）", "StressWords": ["didn't"], "Tip": "重读 didn't：强调“我确实没说”。" },
+        { "English": "I didn't say that.", "Chinese": "我不是“说”的，可能是暗示的。（强调 say）", "StressWords": ["say"], "Tip": "重读 say：强调说话这个动作。" },
+        { "English": "I didn't say that.", "Chinese": "我没说“那一句”。（强调 that）", "StressWords": ["that"], "Tip": "重读 that：强调说的是另一句。" }
+      ]
+    },
+    {
+      "Id": "pron-19-linking",
+      "Number": 19,
+      "Title": "连读：让句子从“逐词”变成“一串”",
+      "Focus": "not at all",
+      "Group": "连读",
+      "Tip": "前一个词以辅音结尾、后一个词以元音开头时，常常连起来读；不要每个词都断开。",
+      "DoQuiz": false,
+      "Pairs": [],
+      "Sentences": [
+        { "English": "Not at all.", "Chinese": "一点也不 / 没关系。", "StressWords": ["Not", "at", "all"], "Tip": "连起来像“no-ta-tall”，t 和 a 连读。" },
+        { "English": "Pick it up.", "Chinese": "把它捡起来。", "StressWords": ["Pick", "it", "up"], "Tip": "连起来像“pi-ki-tup”，k 和 i、t 和 u 连读。" },
+        { "English": "I want to go.", "Chinese": "我想去。", "StressWords": ["want", "to", "go"], "Tip": "口语里 want to 常读成 wanna。" },
+        { "English": "I've got to go.", "Chinese": "我得走了。", "StressWords": ["got", "to", "go"], "Tip": "got to 常读成 gotta，两个 t 合成一个。" }
+      ]
+    },
+    {
+      "Id": "pron-20-intonation",
+      "Number": 20,
+      "Title": "语调：升调在问，降调在说",
+      "Focus": "Are you coming? / You're coming.",
+      "Group": "语调",
+      "Tip": "一般疑问句尾音上扬，陈述句尾音落下；同一组词，语调不同，语气也不同。",
+      "DoQuiz": false,
+      "Pairs": [],
+      "Sentences": [
+        { "English": "Are you coming?", "Chinese": "你要来吗？", "StressWords": ["coming"], "Tip": "一般疑问句：句尾上扬，像把话抛给对方。" },
+        { "English": "You're coming.", "Chinese": "你会来的。", "StressWords": ["coming"], "Tip": "陈述句：句尾落下，语气确定。" },
+        { "English": "Is it ready?", "Chinese": "准备好了吗？", "StressWords": ["ready"], "Tip": "问句升调，最后那个词往上走。" },
+        { "English": "It's ready.", "Chinese": "准备好了。", "StressWords": ["ready"], "Tip": "陈述句降调，最后那个词往下落。" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,971 @@
+{
+  "note": "四级高频易混词扩展：只收四级词表里的常见词，按组内最靠前的四级序号排序。",
+  "groups": [
+    {
+      "id": "adapt-adopt",
+      "title": "适应还是采用：adapt / adopt",
+      "tip": "adapt 是“使自己适应/改编”，adopt 是“采用、收养”。",
+      "items": [
+        {
+          "w": "adapt",
+          "z": "适应；改编",
+          "pat": "adapt to sth / adapt sth for sb",
+          "e": "It takes time to adapt to a new job.",
+          "ez": "适应一份新工作需要时间。"
+        },
+        {
+          "w": "adopt",
+          "z": "采用；收养",
+          "pat": "adopt a method / adopt a child",
+          "e": "The school adopted a new teaching method.",
+          "ez": "学校采用了一种新教法。"
+        }
+      ],
+      "quiz": {
+        "stem": "The company decided to ___ the new policy.",
+        "zh": "公司决定采用这项新政策。",
+        "answer": "adopt",
+        "options": ["adapt", "adopt"]
+      }
+    },
+    {
+      "id": "access-assess-excess",
+      "title": "进入、评估、过量：access / assess / excess",
+      "tip": "access 是“进入/使用权”，assess 是“评估”，excess 是“过量”。",
+      "items": [
+        {
+          "w": "access",
+          "z": "进入；使用权",
+          "pat": "access to sth / access the internet",
+          "e": "Students need access to the library.",
+          "ez": "学生需要使用图书馆。"
+        },
+        {
+          "w": "assess",
+          "z": "评估；估价",
+          "pat": "assess the damage / assess sb's work",
+          "e": "Experts are assessing the damage.",
+          "ez": "专家正在评估损失。"
+        },
+        {
+          "w": "excess",
+          "z": "过量；过多的",
+          "pat": "in excess / in excess of",
+          "e": "Avoid eating in excess.",
+          "ez": "避免暴饮暴食。"
+        }
+      ],
+      "quiz": {
+        "stem": "It is difficult to ___ the damage without more information.",
+        "zh": "没有更多信息，很难评估损失。",
+        "answer": "assess",
+        "options": ["access", "assess", "excess"]
+      }
+    },
+    {
+      "id": "accident-incident",
+      "title": "事故还是事件：accident / incident",
+      "tip": "accident 多指意外事故；incident 指发生的事件，可大可小。",
+      "items": [
+        {
+          "w": "accident",
+          "z": "意外事故",
+          "pat": "by accident / a traffic accident",
+          "e": "The accident happened at noon.",
+          "ez": "事故发生在中午。"
+        },
+        {
+          "w": "incident",
+          "z": "事件；插曲",
+          "pat": "a minor incident / the incident",
+          "e": "The incident was quickly forgotten.",
+          "ez": "这件事很快被遗忘了。"
+        }
+      ],
+      "quiz": {
+        "stem": "I met her by ___ in the street.",
+        "zh": "我在街上偶然遇见了她。",
+        "answer": "accident",
+        "options": ["accident", "incident"]
+      }
+    },
+    {
+      "id": "acquire-require",
+      "title": "获得还是需要：acquire / require",
+      "tip": "acquire 是“获得、习得”；require 是“需要、要求”。",
+      "items": [
+        {
+          "w": "acquire",
+          "z": "获得；习得",
+          "pat": "acquire a skill / acquire knowledge",
+          "e": "Children acquire language quickly.",
+          "ez": "孩子习得语言很快。"
+        },
+        {
+          "w": "require",
+          "z": "需要；要求",
+          "pat": "require attention / require sb to do",
+          "e": "This job requires patience.",
+          "ez": "这份工作需要耐心。"
+        }
+      ],
+      "quiz": {
+        "stem": "These plants ___ plenty of water.",
+        "zh": "这些植物需要大量水分。",
+        "answer": "require",
+        "options": ["acquire", "require"]
+      }
+    },
+    {
+      "id": "alone-lonely",
+      "title": "独自还是孤独：alone / lonely",
+      "tip": "alone 是客观的“独自一人”；lonely 是主观的“感到孤独”。",
+      "items": [
+        {
+          "w": "alone",
+          "z": "独自；单独",
+          "pat": "live alone / leave sb alone",
+          "e": "She lives alone but is not lonely.",
+          "ez": "她独居，但并不孤独。"
+        },
+        {
+          "w": "lonely",
+          "z": "孤独的；寂寞的",
+          "pat": "feel lonely / a lonely place",
+          "e": "He felt lonely in the big city.",
+          "ez": "他在大城市里感到孤独。"
+        }
+      ],
+      "quiz": {
+        "stem": "He lives ___, but he never feels lonely.",
+        "zh": "他独自生活，但从不觉得孤独。",
+        "answer": "alone",
+        "options": ["alone", "lonely"]
+      }
+    },
+    {
+      "id": "among-between",
+      "title": "三者以上还是两者之间：among / between",
+      "tip": "among 用于三者或群体之中；between 用于两者之间。",
+      "items": [
+        {
+          "w": "among",
+          "z": "在……之中；在群体里",
+          "pat": "among the crowd / among friends",
+          "e": "She was lost among the crowd.",
+          "ez": "她在人群中走散了。"
+        },
+        {
+          "w": "between",
+          "z": "在两者之间",
+          "pat": "between A and B / between you and me",
+          "e": "The bank is between the shop and the school.",
+          "ez": "银行在商店和学校之间。"
+        }
+      ],
+      "quiz": {
+        "stem": "The village lies ___ the mountains.",
+        "zh": "村庄坐落在群山之中。",
+        "answer": "among",
+        "options": ["among", "between"]
+      }
+    },
+    {
+      "id": "amount-number",
+      "title": "不可数还是可数：amount / number",
+      "tip": "amount 修饰不可数名词；number 修饰可数名词复数。",
+      "items": [
+        {
+          "w": "amount",
+          "z": "数量；金额（不可数）",
+          "pat": "a large amount of water",
+          "e": "A large amount of money was spent.",
+          "ez": "花了一大笔钱。"
+        },
+        {
+          "w": "number",
+          "z": "数量；号码（可数）",
+          "pat": "a number of books",
+          "e": "A number of students were absent.",
+          "ez": "许多学生缺席了。"
+        }
+      ],
+      "quiz": {
+        "stem": "A large ___ of water was wasted.",
+        "zh": "大量水被浪费了。",
+        "answer": "amount",
+        "options": ["amount", "number"]
+      }
+    },
+    {
+      "id": "beside-besides",
+      "title": "在旁边还是此外：beside / besides",
+      "tip": "beside 是空间上的“在……旁边”；besides 是“除……之外还有”。",
+      "items": [
+        {
+          "w": "beside",
+          "z": "在……旁边",
+          "pat": "beside the river / sit beside sb",
+          "e": "She sat beside the window.",
+          "ez": "她坐在窗边。"
+        },
+        {
+          "w": "besides",
+          "z": "除……之外还有；此外",
+          "pat": "besides sth / besides, ...",
+          "e": "Besides English, she speaks French.",
+          "ez": "除了英语，她还会说法语。"
+        }
+      ],
+      "quiz": {
+        "stem": "___ English, she also speaks French.",
+        "zh": "除了英语，她还会说法语。",
+        "answer": "besides",
+        "options": ["beside", "besides"]
+      }
+    },
+    {
+      "id": "breath-breathe",
+      "title": "名词呼吸还是动词呼吸：breath / breathe",
+      "tip": "breath 是名词，breathe 是动词；take a deep breath 是固定搭配。",
+      "items": [
+        {
+          "w": "breath",
+          "z": "呼吸；一口气（名词）",
+          "pat": "take a deep breath / out of breath",
+          "e": "Take a deep breath and relax.",
+          "ez": "深呼吸，放松一下。"
+        },
+        {
+          "w": "breathe",
+          "z": "呼吸（动词）",
+          "pat": "breathe deeply / breathe in",
+          "e": "It is hard to breathe at high altitude.",
+          "ez": "在高海拔地区呼吸困难。"
+        }
+      ],
+      "quiz": {
+        "stem": "Take a deep ___ and count to ten.",
+        "zh": "深呼吸，数到十。",
+        "answer": "breath",
+        "options": ["breath", "breathe"]
+      }
+    },
+    {
+      "id": "cloth-clothes-clothing",
+      "title": "布、衣服、衣物：cloth / clothes / clothing",
+      "tip": "cloth 是一块布；clothes 是具体的衣服（复数）；clothing 是衣物总称（不可数）。",
+      "items": [
+        {
+          "w": "cloth",
+          "z": "布；一块布",
+          "pat": "a piece of cloth / a wet cloth",
+          "e": "She cleaned the table with a wet cloth.",
+          "ez": "她用湿布擦桌子。"
+        },
+        {
+          "w": "clothes",
+          "z": "衣服（复数）",
+          "pat": "put on clothes / new clothes",
+          "e": "His clothes were covered in mud.",
+          "ez": "他的衣服沾满了泥。"
+        },
+        {
+          "w": "clothing",
+          "z": "衣物总称（不可数）",
+          "pat": "protective clothing / warm clothing",
+          "e": "Workers must wear protective clothing.",
+          "ez": "工人必须穿防护服。"
+        }
+      ],
+      "quiz": {
+        "stem": "She bought some new ___ for the trip.",
+        "zh": "她为这次旅行买了几件新衣服。",
+        "answer": "clothes",
+        "options": ["cloth", "clothes", "clothing"]
+      }
+    },
+    {
+      "id": "compare-contrast",
+      "title": "比较相同还是对比差异：compare / contrast",
+      "tip": "compare 看相同与不同；contrast 强调两者之间的差异。",
+      "items": [
+        {
+          "w": "compare",
+          "z": "比较；对照",
+          "pat": "compare A with B / compared to",
+          "e": "Compare the two answers carefully.",
+          "ez": "仔细比较这两个答案。"
+        },
+        {
+          "w": "contrast",
+          "z": "对比；形成反差",
+          "pat": "contrast A with B / in contrast to",
+          "e": "The white walls contrast with the dark floor.",
+          "ez": "白墙与深色地板形成对比。"
+        }
+      ],
+      "quiz": {
+        "stem": "___ the two pictures and find the differences.",
+        "zh": "比较这两幅图，找出不同之处。",
+        "answer": "compare",
+        "options": ["compare", "contrast"]
+      }
+    },
+    {
+      "id": "source-resource",
+      "title": "来源还是资源：source / resource",
+      "tip": "source 是“来源、出处”；resource 是“资源、财力”，常用复数 resources。",
+      "items": [
+        {
+          "w": "source",
+          "z": "来源；出处",
+          "pat": "a source of information / the source of",
+          "e": "The internet is a useful source of information.",
+          "ez": "互联网是一个有用的信息来源。"
+        },
+        {
+          "w": "resource",
+          "z": "资源；财力",
+          "pat": "natural resources / use resources",
+          "e": "The country is rich in natural resources.",
+          "ez": "这个国家自然资源丰富。"
+        }
+      ],
+      "quiz": {
+        "stem": "We need to find a reliable ___ of information.",
+        "zh": "我们需要找到一个可靠的信息来源。",
+        "answer": "source",
+        "options": ["source", "resource"]
+      }
+    },
+    {
+      "id": "conscience-conscious",
+      "title": "良心还是有意识：conscience / conscious",
+      "tip": "conscience 是“良心”；conscious 是“有意识的、清醒的”。",
+      "items": [
+        {
+          "w": "conscience",
+          "z": "良心；良知",
+          "pat": "a clear conscience / on one's conscience",
+          "e": "He has a clear conscience.",
+          "ez": "他问心无愧。"
+        },
+        {
+          "w": "conscious",
+          "z": "有意识的；清醒的",
+          "pat": "be conscious of sth / conscious effort",
+          "e": "She was conscious of the danger.",
+          "ez": "她意识到了危险。"
+        }
+      ],
+      "quiz": {
+        "stem": "He was ___ of someone watching him.",
+        "zh": "他意识到有人在看着他。",
+        "answer": "conscious",
+        "options": ["conscience", "conscious"]
+      }
+    },
+    {
+      "id": "considerable-considerate",
+      "title": "相当大的还是体贴的：considerable / considerate",
+      "tip": "considerable 是“相当大的、可观的”；considerate 是“体贴的、为别人着想的”。",
+      "items": [
+        {
+          "w": "considerable",
+          "z": "相当大的；可观的",
+          "pat": "a considerable amount / considerable influence",
+          "e": "The project took a considerable amount of time.",
+          "ez": "这个项目花了相当多的时间。"
+        },
+        {
+          "w": "considerate",
+          "z": "体贴的；考虑周到的",
+          "pat": "be considerate of sb / it is considerate of sb",
+          "e": "It was considerate of you to call.",
+          "ez": "你打电话来真体贴。"
+        }
+      ],
+      "quiz": {
+        "stem": "It was ___ of her to help the old man.",
+        "zh": "她帮助那位老人，真体贴。",
+        "answer": "considerate",
+        "options": ["considerable", "considerate"]
+      }
+    },
+    {
+      "id": "continual-continuous",
+      "title": "反复发生还是连续不断：continual / continuous",
+      "tip": "continual 指反复发生、断断续续；continuous 指没有间断、一直持续。",
+      "items": [
+        {
+          "w": "continual",
+          "z": "反复的；断断续续的",
+          "pat": "continual interruptions / continual noise",
+          "e": "The continual noise made it hard to work.",
+          "ez": "不断的噪音让人难以工作。"
+        },
+        {
+          "w": "continuous",
+          "z": "连续的；不间断的",
+          "pat": "continuous rain / a continuous line",
+          "e": "The continuous rain lasted three days.",
+          "ez": "连续降雨持续了三天。"
+        }
+      ],
+      "quiz": {
+        "stem": "The machine needs a ___ supply of water.",
+        "zh": "这台机器需要持续不断的水。",
+        "answer": "continuous",
+        "options": ["continual", "continuous"]
+      }
+    },
+    {
+      "id": "device-devise",
+      "title": "装置还是设计：device / devise",
+      "tip": "device 是名词“装置”；devise 是动词“设计、想出”。",
+      "items": [
+        {
+          "w": "device",
+          "z": "装置；设备",
+          "pat": "a safety device / a mobile device",
+          "e": "The device measures temperature.",
+          "ez": "这个装置测量温度。"
+        },
+        {
+          "w": "devise",
+          "z": "设计；想出",
+          "pat": "devise a plan / devise a method",
+          "e": "They need to devise a better plan.",
+          "ez": "他们需要想出一个更好的计划。"
+        }
+      ],
+      "quiz": {
+        "stem": "They need to ___ a better plan.",
+        "zh": "他们需要想出一个更好的计划。",
+        "answer": "devise",
+        "options": ["device", "devise"]
+      }
+    },
+    {
+      "id": "economic-economical",
+      "title": "经济的还是节约的：economic / economical",
+      "tip": "economic 指“经济（学）上的”；economical 指“省钱、节约的”。",
+      "items": [
+        {
+          "w": "economic",
+          "z": "经济的；经济学的",
+          "pat": "economic growth / economic policy",
+          "e": "The country reported strong economic growth.",
+          "ez": "该国报告了强劲的经济增长。"
+        },
+        {
+          "w": "economical",
+          "z": "节约的；划算的",
+          "pat": "an economical car / economical to use",
+          "e": "This small car is very economical.",
+          "ez": "这辆小车很省油。"
+        }
+      ],
+      "quiz": {
+        "stem": "We need a more ___ way to heat the house.",
+        "zh": "我们需要一种更省钱的房屋取暖方式。",
+        "answer": "economical",
+        "options": ["economic", "economical"]
+      }
+    },
+    {
+      "id": "effective-efficient",
+      "title": "有效果还是高效率：effective / efficient",
+      "tip": "effective 强调“能达到目的”；efficient 强调“省时省力、效率高”。",
+      "items": [
+        {
+          "w": "effective",
+          "z": "有效的；奏效的",
+          "pat": "an effective method / highly effective",
+          "e": "The medicine is highly effective.",
+          "ez": "这种药非常有效。"
+        },
+        {
+          "w": "efficient",
+          "z": "高效的；效率高的",
+          "pat": "an efficient worker / energy-efficient",
+          "e": "She is an efficient organizer.",
+          "ez": "她是个高效的组织者。"
+        }
+      ],
+      "quiz": {
+        "stem": "The new system is simple and ___, and it saves hours of work.",
+        "zh": "新系统简单高效，能节省好几个小时。",
+        "answer": "efficient",
+        "options": ["effective", "efficient"]
+      }
+    },
+    {
+      "id": "especially-specially",
+      "title": "尤其还是专门：especially / specially",
+      "tip": "especially 是“尤其、特别”；specially 是“专门地、特意地”。",
+      "items": [
+        {
+          "w": "especially",
+          "z": "尤其；特别",
+          "pat": "especially in winter / especially good",
+          "e": "I love fruit, especially oranges.",
+          "ez": "我爱水果，尤其是橘子。"
+        },
+        {
+          "w": "specially",
+          "z": "专门地；特意地",
+          "pat": "specially designed / specially for sb",
+          "e": "The room was specially designed for children.",
+          "ez": "这个房间是专为孩子设计的。"
+        }
+      ],
+      "quiz": {
+        "stem": "I made this cake ___ for your birthday.",
+        "zh": "我特意为你的生日做了这个蛋糕。",
+        "answer": "specially",
+        "options": ["especially", "specially"]
+      }
+    },
+    {
+      "id": "farther-further",
+      "title": "距离更远还是进一步：farther / further",
+      "tip": "farther 多指物理距离；further 多指程度上的“进一步、更多”。",
+      "items": [
+        {
+          "w": "farther",
+          "z": "更远；较远",
+          "pat": "walk farther / farther away",
+          "e": "We walked farther than we planned.",
+          "ez": "我们走得比计划更远。"
+        },
+        {
+          "w": "further",
+          "z": "进一步；更多",
+          "pat": "further information / further study",
+          "e": "Please contact us for further information.",
+          "ez": "欲知详情，请联系我们。"
+        }
+      ],
+      "quiz": {
+        "stem": "For ___ information, visit our website.",
+        "zh": "欲知更多信息，请访问我们的网站。",
+        "answer": "further",
+        "options": ["farther", "further"]
+      }
+    },
+    {
+      "id": "respectful-respective",
+      "title": "恭敬的还是各自的：respectful / respective",
+      "tip": "respectful 是“尊敬他人的、恭敬的”；respective 是“各自的、分别的”。",
+      "items": [
+        {
+          "w": "respectful",
+          "z": "恭敬的；尊重他人的",
+          "pat": "be respectful to sb / a respectful tone",
+          "e": "Students should be respectful to their teachers.",
+          "ez": "学生应该尊敬老师。"
+        },
+        {
+          "w": "respective",
+          "z": "各自的；分别的",
+          "pat": "their respective rooms / respective duties",
+          "e": "They went back to their respective rooms.",
+          "ez": "他们回到各自的房间。"
+        }
+      ],
+      "quiz": {
+        "stem": "They went back to their ___ rooms.",
+        "zh": "他们回到各自的房间。",
+        "answer": "respective",
+        "options": ["respectful", "respective"]
+      }
+    },
+    {
+      "id": "imply-infer",
+      "title": "暗示还是推断：imply / infer",
+      "tip": "说话人 imply（暗示），听者 infer（推断）。",
+      "items": [
+        {
+          "w": "imply",
+          "z": "暗示；意味着",
+          "pat": "imply that / imply sth",
+          "e": "His silence seemed to imply agreement.",
+          "ez": "他的沉默似乎暗示同意。"
+        },
+        {
+          "w": "infer",
+          "z": "推断；推论",
+          "pat": "infer sth from sth",
+          "e": "We can infer from the data that sales are rising.",
+          "ez": "从数据可以推断销售在上升。"
+        }
+      ],
+      "quiz": {
+        "stem": "From these facts we can ___ that he was there.",
+        "zh": "从这些事实可以推断他当时在场。",
+        "answer": "infer",
+        "options": ["imply", "infer"]
+      }
+    },
+    {
+      "id": "practice-practise",
+      "title": "名词练习还是动词练习：practice / practise",
+      "tip": "英式英语里 practice 是名词，practise 是动词；美式英语动词也常拼 practice。",
+      "items": [
+        {
+          "w": "practice",
+          "z": "练习；做法（名词）",
+          "pat": "daily practice / put sth into practice",
+          "e": "Practice makes perfect.",
+          "ez": "熟能生巧。"
+        },
+        {
+          "w": "practise",
+          "z": "练习（动词，英式拼写）",
+          "pat": "practise doing sth / practise the piano",
+          "e": "She will practise the piano every day.",
+          "ez": "她每天都会练习钢琴。"
+        }
+      ],
+      "quiz": {
+        "stem": "She will ___ the piano every day.",
+        "zh": "她每天都会练习钢琴。",
+        "answer": "practise",
+        "options": ["practice", "practise"]
+      }
+    },
+    {
+      "id": "lay-lie",
+      "title": "放置还是躺：lay / lie",
+      "tip": "lay 是及物动词“放置”（过去式 laid）；lie 是不及物动词“躺”（过去式 lay）。",
+      "items": [
+        {
+          "w": "lay",
+          "z": "放置；铺放",
+          "pat": "lay sth on sth / lay the table",
+          "e": "Lay the book on the desk.",
+          "ez": "把书放在桌上。"
+        },
+        {
+          "w": "lie",
+          "z": "躺；平放",
+          "pat": "lie down / lie on the bed",
+          "e": "He lay on the grass and slept.",
+          "ez": "他躺在草地上睡着了。"
+        }
+      ],
+      "quiz": {
+        "stem": "Please ___ the keys on the table.",
+        "zh": "请把钥匙放在桌上。",
+        "answer": "lay",
+        "options": ["lay", "lie"]
+      }
+    },
+    {
+      "id": "lose-loose",
+      "title": "丢失还是松的：lose / loose",
+      "tip": "lose 是动词“丢失、输掉”；loose 是形容词“松的、宽松的”。",
+      "items": [
+        {
+          "w": "lose",
+          "z": "丢失；失去；输掉",
+          "pat": "lose weight / lose a game",
+          "e": "Don't lose your ticket.",
+          "ez": "别把票丢了。"
+        },
+        {
+          "w": "loose",
+          "z": "松的；宽松的",
+          "pat": "loose clothes / come loose",
+          "e": "These shoes are too loose for running.",
+          "ez": "这双鞋跑步太松了。"
+        }
+      ],
+      "quiz": {
+        "stem": "These shoes are too ___ for running.",
+        "zh": "这双鞋跑步太松了。",
+        "answer": "loose",
+        "options": ["lose", "loose"]
+      }
+    },
+    {
+      "id": "principal-principle",
+      "title": "校长还是原则：principal / principle",
+      "tip": "principal 是“校长、主要的”；principle 是“原则、原理”。",
+      "items": [
+        {
+          "w": "principal",
+          "z": "校长；主要的",
+          "pat": "the school principal / the principal reason",
+          "e": "The principal spoke to the students.",
+          "ez": "校长对学生讲话。"
+        },
+        {
+          "w": "principle",
+          "z": "原则；原理",
+          "pat": "in principle / on principle",
+          "e": "This is a matter of principle.",
+          "ez": "这是原则问题。"
+        }
+      ],
+      "quiz": {
+        "stem": "This is a matter of ___.",
+        "zh": "这是原则问题。",
+        "answer": "principle",
+        "options": ["principal", "principle"]
+      }
+    },
+    {
+      "id": "quiet-quite",
+      "title": "安静还是相当：quiet / quite",
+      "tip": "quiet 是形容词“安静的”；quite 是副词“相当、完全”。",
+      "items": [
+        {
+          "w": "quiet",
+          "z": "安静的；轻声的",
+          "pat": "keep quiet / a quiet street",
+          "e": "Please keep quiet in the library.",
+          "ez": "在图书馆请保持安静。"
+        },
+        {
+          "w": "quite",
+          "z": "相当；完全",
+          "pat": "quite difficult / quite a few",
+          "e": "The test was quite difficult.",
+          "ez": "这次测试相当难。"
+        }
+      ],
+      "quiz": {
+        "stem": "The library is very ___ in the morning.",
+        "zh": "图书馆早晨很安静。",
+        "answer": "quiet",
+        "options": ["quiet", "quite"]
+      }
+    },
+    {
+      "id": "sensible-sensitive",
+      "title": "明智还是敏感：sensible / sensitive",
+      "tip": "sensible 是“明智的、合理的”；sensitive 是“敏感的、易受影响的”。",
+      "items": [
+        {
+          "w": "sensible",
+          "z": "明智的；合理的",
+          "pat": "a sensible choice / sensible advice",
+          "e": "It was a sensible choice.",
+          "ez": "这是个明智的选择。"
+        },
+        {
+          "w": "sensitive",
+          "z": "敏感的；易受伤害的",
+          "pat": "be sensitive to sth / sensitive skin",
+          "e": "She is very sensitive to criticism.",
+          "ez": "她对批评非常敏感。"
+        }
+      ],
+      "quiz": {
+        "stem": "She is very ___ to criticism.",
+        "zh": "她对批评非常敏感。",
+        "answer": "sensitive",
+        "options": ["sensible", "sensitive"]
+      }
+    },
+    {
+      "id": "moral-mortal",
+      "title": "道德的还是致命的：moral / mortal",
+      "tip": "moral 是“道德的、道德上的”；mortal 是“会死的、致命的”。",
+      "items": [
+        {
+          "w": "moral",
+          "z": "道德的；道德方面的",
+          "pat": "moral values / a moral duty",
+          "e": "Honesty is a moral value.",
+          "ez": "诚实是一种道德价值。"
+        },
+        {
+          "w": "mortal",
+          "z": "会死的；致命的",
+          "pat": "mortal danger / a mortal wound",
+          "e": "He was in mortal danger.",
+          "ez": "他处于致命危险中。"
+        }
+      ],
+      "quiz": {
+        "stem": "Honesty is a ___ value.",
+        "zh": "诚实是一种道德价值。",
+        "answer": "moral",
+        "options": ["moral", "mortal"]
+      }
+    },
+    {
+      "id": "wander-wonder",
+      "title": "漫步还是想知道：wander / wonder",
+      "tip": "wander 是“漫游、走神”；wonder 是“想知道、纳闷”。",
+      "items": [
+        {
+          "w": "wander",
+          "z": "漫步；走神",
+          "pat": "wander around / wander off",
+          "e": "We wandered around the old town.",
+          "ez": "我们在老城里闲逛。"
+        },
+        {
+          "w": "wonder",
+          "z": "想知道；纳闷",
+          "pat": "wonder why / wonder whether",
+          "e": "I wonder why she left.",
+          "ez": "我想知道她为什么离开。"
+        }
+      ],
+      "quiz": {
+        "stem": "I ___ whether he will come.",
+        "zh": "我想知道他会不会来。",
+        "answer": "wonder",
+        "options": ["wander", "wonder"]
+      }
+    },
+    {
+      "id": "worth-worthy-worthwhile",
+      "title": "值得的三种说法：worth / worthy / worthwhile",
+      "tip": "worth 接名词或动名词；worthy 常接 of；worthwhile 常作定语或表语。",
+      "items": [
+        {
+          "w": "worth",
+          "z": "值得……的",
+          "pat": "be worth doing / be worth sth",
+          "e": "The film is worth watching.",
+          "ez": "这部电影值得一看。"
+        },
+        {
+          "w": "worthy",
+          "z": "值得的；配得上的",
+          "pat": "be worthy of sth / a worthy cause",
+          "e": "His efforts are worthy of praise.",
+          "ez": "他的努力值得赞扬。"
+        },
+        {
+          "w": "worthwhile",
+          "z": "值得花时间的",
+          "pat": "a worthwhile job / it is worthwhile to do",
+          "e": "Teaching is a worthwhile job.",
+          "ez": "教书是一份值得做的工作。"
+        }
+      ],
+      "quiz": {
+        "stem": "The museum is well ___ a visit.",
+        "zh": "这座博物馆很值得参观。",
+        "answer": "worth",
+        "options": ["worth", "worthy", "worthwhile"]
+      }
+    },
+    {
+      "id": "later-latter",
+      "title": "后来还是后者：later / latter",
+      "tip": "later 是时间上的“后来、更晚”；latter 是“后者”，常和 former 配对。",
+      "items": [
+        {
+          "w": "later",
+          "z": "后来；更晚",
+          "pat": "see you later / later that day",
+          "e": "She arrived later than usual.",
+          "ez": "她比平时到得晚。"
+        },
+        {
+          "w": "latter",
+          "z": "后者",
+          "pat": "the former ... the latter ...",
+          "e": "Of tea and coffee, I prefer the latter.",
+          "ez": "茶和咖啡中，我更喜欢后者。"
+        }
+      ],
+      "quiz": {
+        "stem": "Of the two plans, I prefer the ___.",
+        "zh": "两个方案中，我更喜欢后者。",
+        "answer": "latter",
+        "options": ["later", "latter"]
+      }
+    },
+    {
+      "id": "preserve-reserve",
+      "title": "保存还是预订：preserve / reserve",
+      "tip": "preserve 是“保存、保护”；reserve 是“预订、保留”。",
+      "items": [
+        {
+          "w": "preserve",
+          "z": "保存；保护",
+          "pat": "preserve food / preserve the environment",
+          "e": "Salt helps preserve food.",
+          "ez": "盐有助于保存食物。"
+        },
+        {
+          "w": "reserve",
+          "z": "预订；保留",
+          "pat": "reserve a table / reserve the right",
+          "e": "I reserved a table for two.",
+          "ez": "我订了一张两人桌。"
+        }
+      ],
+      "quiz": {
+        "stem": "We need to ___ a table for two.",
+        "zh": "我们需要订一张两人桌。",
+        "answer": "reserve",
+        "options": ["preserve", "reserve"]
+      }
+    },
+    {
+      "id": "accept-except",
+      "title": "接受还是除开：accept / except",
+      "tip": "accept 是“接受”；except 是“除……之外”。",
+      "items": [
+        {
+          "w": "accept",
+          "z": "接受；同意",
+          "pat": "accept an offer / accept an invitation",
+          "e": "She accepted the job offer.",
+          "ez": "她接受了这份工作。"
+        },
+        {
+          "w": "except",
+          "z": "除……之外",
+          "pat": "except for / everyone except sb",
+          "e": "Everyone came except Tom.",
+          "ez": "除了汤姆，大家都来了。"
+        }
+      ],
+      "quiz": {
+        "stem": "Everyone was invited ___ Tom.",
+        "zh": "除了汤姆，每个人都受到了邀请。",
+        "answer": "except",
+        "options": ["accept", "except"]
+      }
+    },
+    {
+      "id": "rise-arise",
+      "title": "上升还是出现：rise / arise",
+      "tip": "rise 指“上升、升起”；arise 指问题、情况“出现、发生”，通常不用于人。",
+      "items": [
+        {
+          "w": "rise",
+          "z": "上升；升起",
+          "pat": "the sun rises / prices rise",
+          "e": "The sun rises in the east.",
+          "ez": "太阳从东方升起。"
+        },
+        {
+          "w": "arise",
+          "z": "出现；发生（问题、情况）",
+          "pat": "problems arise / arise from",
+          "e": "Problems may arise during the project.",
+          "ez": "项目过程中可能出现问题。"
+        }
+      ],
+      "quiz": {
+        "stem": "New problems may ___ during the project.",
+        "zh": "项目过程中可能出现新问题。",
+        "answer": "arise",
+        "options": ["rise", "arise"]
+      }
+    }
+  ]
+}

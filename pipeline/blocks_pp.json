@@ -1,0 +1,207 @@
+[
+ {
+  "en": "by day",
+  "role": "manner",
+  "count": 2
+ },
+ {
+  "en": "by credit card",
+  "role": "manner",
+  "count": 2
+ },
+ {
+  "en": "with us",
+  "role": "manner",
+  "count": 2
+ },
+ {
+  "en": "in the bank",
+  "role": "place",
+  "count": 4
+ },
+ {
+  "en": "in cash",
+  "role": "place",
+  "count": 4
+ },
+ {
+  "en": "at the bank",
+  "role": "place",
+  "count": 3
+ },
+ {
+  "en": "at the hotel",
+  "role": "place",
+  "count": 3
+ },
+ {
+  "en": "at the station",
+  "role": "place",
+  "count": 3
+ },
+ {
+  "en": "in the sky",
+  "role": "place",
+  "count": 3
+ },
+ {
+  "en": "on the menu",
+  "role": "place",
+  "count": 2
+ },
+ {
+  "en": "in a while",
+  "role": "place",
+  "count": 2
+ },
+ {
+  "en": "in this hotel",
+  "role": "place",
+  "count": 2
+ },
+ {
+  "en": "on the phone",
+  "role": "place",
+  "count": 2
+ },
+ {
+  "en": "on the next train",
+  "role": "place",
+  "count": 2
+ },
+ {
+  "en": "to go",
+  "role": "obj",
+  "count": 7
+ },
+ {
+  "en": "to the station",
+  "role": "obj",
+  "count": 7
+ },
+ {
+  "en": "for lunch",
+  "role": "obj",
+  "count": 5
+ },
+ {
+  "en": "to the bank",
+  "role": "obj",
+  "count": 4
+ },
+ {
+  "en": "to work",
+  "role": "obj",
+  "count": 4
+ },
+ {
+  "en": "to rain",
+  "role": "obj",
+  "count": 3
+ },
+ {
+  "en": "from here",
+  "role": "obj",
+  "count": 3
+ },
+ {
+  "en": "for dinner",
+  "role": "obj",
+  "count": 3
+ },
+ {
+  "en": "to be a doctor",
+  "role": "obj",
+  "count": 3
+ },
+ {
+  "en": "to the airport",
+  "role": "obj",
+  "count": 3
+ },
+ {
+  "en": "to the train station",
+  "role": "obj",
+  "count": 3
+ },
+ {
+  "en": "from the bank",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to pay",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to peanuts",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to meet you",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to see you again",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to say goodbye",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "for the doctor",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to see a doctor",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to the hotel",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to call you back",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "for you",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to buy a car",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "about the weather",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to me",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "before the deadline",
+  "role": "obj",
+  "count": 2
+ },
+ {
+  "en": "to the meeting",
+  "role": "obj",
+  "count": 2
+ }
+]

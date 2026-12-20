@@ -1,0 +1,3355 @@
+[
+ {
+  "deck": "scene-bank",
+  "eng": "The money I have in the bank earns very low interest.",
+  "src": "tatoeba",
+  "cmn_id": "13861338",
+  "eng_id": "11871724"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "There is no money left in my bank account.",
+  "src": "tatoeba",
+  "cmn_id": "5780600",
+  "eng_id": "13547791"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "He exchanges money at the bank.",
+  "src": "tatoeba",
+  "cmn_id": "2200451",
+  "eng_id": "2206705"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Did you bring cash or your credit card with you?",
+  "src": "tatoeba",
+  "cmn_id": "400259",
+  "eng_id": "894940"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Some people do not like to deposit their money in banks.",
+  "src": "tatoeba",
+  "cmn_id": "487652",
+  "eng_id": "18439"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Excuse me, can I withdraw some money?",
+  "src": "tatoeba",
+  "cmn_id": "13519199",
+  "eng_id": "13238027"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "He deposited the prize money in the bank.",
+  "src": "tatoeba",
+  "cmn_id": "3680886",
+  "eng_id": "299664"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I usually use a credit card instead of cash.",
+  "src": "tatoeba",
+  "cmn_id": "8935386",
+  "eng_id": "5904763"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Does the bank even cash a check for a dollar?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "He got a loan from the bank.",
+  "src": "tatoeba",
+  "cmn_id": "804608",
+  "eng_id": "295545"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "She put the money in the bank.",
+  "src": "tatoeba",
+  "cmn_id": "5617166",
+  "eng_id": "311184"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "You can get a loan from a bank.",
+  "src": "tatoeba",
+  "cmn_id": "1992652",
+  "eng_id": "16201"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "He has plenty of money in the bank.",
+  "src": "tatoeba",
+  "cmn_id": "1416288",
+  "eng_id": "295550"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "She drew out the money from the bank.",
+  "src": "tatoeba",
+  "cmn_id": "3630135",
+  "eng_id": "313330"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Can I pay by credit card?",
+  "src": "tatoeba",
+  "cmn_id": "765559",
+  "eng_id": "2238"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "He pays with a credit card.",
+  "src": "tatoeba",
+  "cmn_id": "1780726",
+  "eng_id": "434982"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I have lost my credit card.",
+  "src": "tatoeba",
+  "cmn_id": "10314340",
+  "eng_id": "8816002"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "What deposit to open the account?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I have lost both principal and interest.",
+  "src": "tatoeba",
+  "cmn_id": "338949",
+  "eng_id": "239420"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I think you should open an account here.",
+  "src": "tatoeba",
+  "cmn_id": "5551197",
+  "eng_id": "1866993"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I have enough cash there to pay you the balance.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "He lost all his money in the bank.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "There are two bank cards in the wallet.",
+  "src": "tatoeba",
+  "cmn_id": "3377881",
+  "eng_id": "3377882"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "We will make the payment by bank transfer.",
+  "src": "tatoeba",
+  "cmn_id": "10021153",
+  "eng_id": "18411"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I would like to get my deposit back on these.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "We will pay our share of principal plus interest.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I think you're interesting and I could make money.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "The calculation of the interest is not explained clearly.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I want to pay in cash.",
+  "src": "tatoeba",
+  "cmn_id": "730413",
+  "eng_id": "6272577"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I have to go to the bank.",
+  "src": "tatoeba",
+  "cmn_id": "7772603",
+  "eng_id": "256981"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Is the bank far from here?",
+  "src": "tatoeba",
+  "cmn_id": "450184",
+  "eng_id": "48625"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Please add it to my account.",
+  "src": "tatoeba",
+  "cmn_id": "332438",
+  "eng_id": "10253653"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I do not need a loan anymore.",
+  "src": "tatoeba",
+  "cmn_id": "721050",
+  "eng_id": "30339"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "He wants to pay off his loan.",
+  "src": "tatoeba",
+  "cmn_id": "5670769",
+  "eng_id": "2702127"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Are you paying by card or cash?",
+  "src": "tatoeba",
+  "cmn_id": "420492",
+  "eng_id": "10250984"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I don't like working at the bank.",
+  "src": "tatoeba",
+  "cmn_id": "333600",
+  "eng_id": "386727"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Is there a bank near the station?",
+  "src": "tatoeba",
+  "cmn_id": "602929",
+  "eng_id": "26057"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Is there a discount if you pay in cash?",
+  "src": "tatoeba",
+  "cmn_id": "2256337",
+  "eng_id": "2269584"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "The money will be in your account today.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I ran across an old friend near the bank.",
+  "src": "tatoeba",
+  "cmn_id": "678949",
+  "eng_id": "18436"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Do you have any idea when the bank closes?",
+  "src": "tatoeba",
+  "cmn_id": "1766410",
+  "eng_id": "18459"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "You should bring your passport to the bank.",
+  "src": "tatoeba",
+  "cmn_id": "5907512",
+  "eng_id": "950246"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "It is three kilometers from here to the bank.",
+  "src": "tatoeba",
+  "cmn_id": "2113788",
+  "eng_id": "10663775"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "He is an interpreter in an international bank.",
+  "src": "tatoeba",
+  "cmn_id": "859108",
+  "eng_id": "724392"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Please follow this road and turn right at the bank.",
+  "src": "tatoeba",
+  "cmn_id": "429404",
+  "eng_id": "13547782"
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "Do I look like a bank?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "I asked you for a loan.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "This is not a food bank.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "How much cash was in it?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-bank",
+  "eng": "You take her to the bank.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-food",
+  "eng": "The food at this restaurant is very cheap and really delicious.",
+  "src": "tatoeba",
+  "cmn_id": "13549420",
+  "eng_id": "13587109"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "We went to a restaurant for dinner.",
+  "src": "tatoeba",
+  "cmn_id": "616103",
+  "eng_id": "13587112"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "We had lunch at a little coffee shop.",
+  "src": "tatoeba",
+  "cmn_id": "6145387",
+  "eng_id": "715731"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "The fish in this restaurant is delicious.",
+  "src": "tatoeba",
+  "cmn_id": "5868157",
+  "eng_id": "7794254"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "He cannot be hungry; he has just had lunch.",
+  "src": "tatoeba",
+  "cmn_id": "417022",
+  "eng_id": "18159"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I am hungry because I did not eat breakfast.",
+  "src": "tatoeba",
+  "cmn_id": "410667",
+  "eng_id": "410664"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "There was a great variety of dishes on the menu.",
+  "src": "tatoeba",
+  "cmn_id": "395649",
+  "eng_id": "31789"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "When you're hungry, anything tastes good.",
+  "src": "tatoeba",
+  "cmn_id": "907527",
+  "eng_id": "402333"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "Can I eat my lunch here?",
+  "src": "tatoeba",
+  "cmn_id": "6120774",
+  "eng_id": "953150"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "Do you want coffee or tea?",
+  "src": "tatoeba",
+  "cmn_id": "13514629",
+  "eng_id": "6787811"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "What did you eat for lunch?",
+  "src": "tatoeba",
+  "cmn_id": "7772627",
+  "eng_id": "1830500"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I like tea more than coffee.",
+  "src": "tatoeba",
+  "cmn_id": "834579",
+  "eng_id": "4308739"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "Would you like tea or coffee?",
+  "src": "tatoeba",
+  "cmn_id": "335008",
+  "eng_id": "64213"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I don't want to eat lunch now.",
+  "src": "tatoeba",
+  "cmn_id": "472881",
+  "eng_id": "257469"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "What shall we eat for breakfast?",
+  "src": "tatoeba",
+  "cmn_id": "7015508",
+  "eng_id": "7156216"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "At what time did you eat dinner?",
+  "src": "tatoeba",
+  "cmn_id": "3376539",
+  "eng_id": "10738747"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "Where are you going to eat lunch?",
+  "src": "tatoeba",
+  "cmn_id": "895131",
+  "eng_id": "277598"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "All right, so what's on the menu?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I don't like either tea or coffee.",
+  "src": "tatoeba",
+  "cmn_id": "890461",
+  "eng_id": "257399"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "What I want isn't tea, but coffee.",
+  "src": "tatoeba",
+  "cmn_id": "1783780",
+  "eng_id": "1615236"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I want to eat something delicious.",
+  "src": "tatoeba",
+  "cmn_id": "5097672",
+  "eng_id": "4569160"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "You didn't eat much lunch, did you?",
+  "src": "tatoeba",
+  "cmn_id": "4177488",
+  "eng_id": "1847750"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I can choose between tea and coffee.",
+  "src": "tatoeba",
+  "cmn_id": "335009",
+  "eng_id": "997918"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "You can eat lunch here in this room.",
+  "src": "tatoeba",
+  "cmn_id": "364001",
+  "eng_id": "57358"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "We hardly have time to eat breakfast.",
+  "src": "tatoeba",
+  "cmn_id": "8496255",
+  "eng_id": "277801"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "When have you asked him to eat dinner?",
+  "src": "tatoeba",
+  "cmn_id": "3702618",
+  "eng_id": "7775083"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "Would you like to eat a roll for lunch?",
+  "src": "tatoeba",
+  "cmn_id": "353587",
+  "eng_id": "7765390"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I can cook you something if you're hungry.",
+  "src": "tatoeba",
+  "cmn_id": "5630441",
+  "eng_id": "3287384"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "He brought me coffee, when I had asked for tea.",
+  "src": "tatoeba",
+  "cmn_id": "335004",
+  "eng_id": "240987"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "Could I have a cup of coffee?",
+  "src": "tatoeba",
+  "cmn_id": "1899453",
+  "eng_id": "62219"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "We generally drink tea after a meal.",
+  "src": "tatoeba",
+  "cmn_id": "805014",
+  "eng_id": "248433"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "Could you recommend a nice restaurant near here?",
+  "src": "tatoeba",
+  "cmn_id": "344258",
+  "eng_id": "59626"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I ate lunch in a hurry.",
+  "src": "tatoeba",
+  "cmn_id": "849292",
+  "eng_id": "433485"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I had lunch with him today.",
+  "src": "tatoeba",
+  "cmn_id": "5694478",
+  "eng_id": "3903691"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "He eats lunch at a cafeteria.",
+  "src": "tatoeba",
+  "cmn_id": "864379",
+  "eng_id": "289576"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "Have you eaten your lunch yet?",
+  "src": "tatoeba",
+  "cmn_id": "838601",
+  "eng_id": "31192"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "How about going out for lunch?",
+  "src": "tatoeba",
+  "cmn_id": "848226",
+  "eng_id": "277570"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "He often eats fish for dinner.",
+  "src": "tatoeba",
+  "cmn_id": "848864",
+  "eng_id": "293319"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "What are we having for dinner?",
+  "src": "tatoeba",
+  "cmn_id": "1323692",
+  "eng_id": "1539913"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "Do you want to get some lunch?",
+  "src": "tatoeba",
+  "cmn_id": "5581737",
+  "eng_id": "2013873"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "What are you eating for lunch?",
+  "src": "tatoeba",
+  "cmn_id": "1504025",
+  "eng_id": "6602084"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "She was in no humor for lunch.",
+  "src": "tatoeba",
+  "cmn_id": "860960",
+  "eng_id": "315816"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I ate breakfast on my balcony.",
+  "src": "tatoeba",
+  "cmn_id": "9037054",
+  "eng_id": "5277814"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "Two teas and a coffee, please.",
+  "src": "tatoeba",
+  "cmn_id": "335007",
+  "eng_id": "240960"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "He came and had dinner with us.",
+  "src": "tatoeba",
+  "cmn_id": "729447",
+  "eng_id": "293177"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "It will soon be breakfast time.",
+  "src": "tatoeba",
+  "cmn_id": "10329806",
+  "eng_id": "52142"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "I don't like eating spicy food.",
+  "src": "tatoeba",
+  "cmn_id": "813315",
+  "eng_id": "13876846"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "My friends invited me to dinner.",
+  "src": "tatoeba",
+  "cmn_id": "850116",
+  "eng_id": "324383"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "After dinner, I did my homework.",
+  "src": "tatoeba",
+  "cmn_id": "6159158",
+  "eng_id": "262094"
+ },
+ {
+  "deck": "scene-food",
+  "eng": "We ate fresh fruit after dinner.",
+  "src": "tatoeba",
+  "cmn_id": "9958351",
+  "eng_id": "249453"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "I hope to see you again.",
+  "src": "tatoeba",
+  "cmn_id": "339259",
+  "eng_id": "32677"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "You are welcome to join us.",
+  "src": "tatoeba",
+  "cmn_id": "1789983",
+  "eng_id": "7832948"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Please take care of your body.",
+  "src": "tatoeba",
+  "cmn_id": "2704934",
+  "eng_id": "7800736"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Thank you for dancing with me.",
+  "src": "tatoeba",
+  "cmn_id": "5254680",
+  "eng_id": "1716407"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "We had a welcome party for her.",
+  "src": "tatoeba",
+  "cmn_id": "796048",
+  "eng_id": "309124"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Thank you for coming to meet me.",
+  "src": "tatoeba",
+  "cmn_id": "894991",
+  "eng_id": "266805"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "I trust that I can see you again.",
+  "src": "tatoeba",
+  "cmn_id": "6216630",
+  "eng_id": "32687"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Hi, it's so nice to see you again.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Thank you for the wonderful dinner.",
+  "src": "tatoeba",
+  "cmn_id": "872477",
+  "eng_id": "65186"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Thank you for the pleasant evening.",
+  "src": "tatoeba",
+  "cmn_id": "873205",
+  "eng_id": "21292"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Thank you for telling me the truth.",
+  "src": "tatoeba",
+  "cmn_id": "6081685",
+  "eng_id": "2977961"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "How are you getting along these days?",
+  "src": "tatoeba",
+  "cmn_id": "358996",
+  "eng_id": "18699"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Thank you for sending me a nice card.",
+  "src": "tatoeba",
+  "cmn_id": "380585",
+  "eng_id": "273944"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Thank you for agreeing to meet with us.",
+  "src": "tatoeba",
+  "cmn_id": "5951841",
+  "eng_id": "5951801"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Thank you for always taking care of me.",
+  "src": "tatoeba",
+  "cmn_id": "2431764",
+  "eng_id": "10259100"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "On behalf of the company, I welcome you.",
+  "src": "tatoeba",
+  "cmn_id": "1321390",
+  "eng_id": "27447"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "It was nice to meet you.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "I received a warm welcome.",
+  "src": "tatoeba",
+  "cmn_id": "465873",
+  "eng_id": "258776"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Will I ever see you again?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "There you are, how are you?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "My good friend, how are you?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "What a surprise, how are you?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "All right, see you back there.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "All right, take care of yourself.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "I welcome him and give him the floor.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "I never thought I would see you again.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "Is that the way to welcome an old friend?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "He would welcome any additional information to improve it.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "We welcome in new students and send off graduating seniors.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "That is a welcome change that reflects current world developments.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "This is a welcome trend.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "He left the house without saying goodbye.",
+  "src": "tatoeba",
+  "cmn_id": "881527",
+  "eng_id": "387438"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "I kept wanting to see you every once in a while.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "I want to say goodbye.",
+  "src": "tatoeba",
+  "cmn_id": "1438774",
+  "eng_id": "1126366"
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "I guess this is goodbye.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "You mean this is goodbye?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "You forgot to say goodbye.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "That is all very welcome.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-greeting",
+  "eng": "This is a welcome arrangement, which should continue in the future.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-health",
+  "eng": "Are you allergic to any medicine?",
+  "src": "tatoeba",
+  "cmn_id": "844455",
+  "eng_id": "324225"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The physician prescribed his patient some medicine.",
+  "src": "tatoeba",
+  "cmn_id": "8650501",
+  "eng_id": "27931"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I have a bit of a headache today.",
+  "src": "tatoeba",
+  "cmn_id": "6321873",
+  "eng_id": "9408766"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "This medicine cured me of my cold.",
+  "src": "tatoeba",
+  "cmn_id": "351827",
+  "eng_id": "56622"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "If you get sick, go to the doctor.",
+  "src": "tatoeba",
+  "cmn_id": "3890966",
+  "eng_id": "3890969"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "This medicine will decrease your pain.",
+  "src": "tatoeba",
+  "cmn_id": "8709410",
+  "eng_id": "56562"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The doctor has prescribed you medicine.",
+  "src": "tatoeba",
+  "cmn_id": "10349193",
+  "eng_id": "10349229"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "If her temperature goes up, send for the doctor.",
+  "src": "tatoeba",
+  "cmn_id": "769676",
+  "eng_id": "30636"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The nurse took his temperature with a thermometer.",
+  "src": "tatoeba",
+  "cmn_id": "616332",
+  "eng_id": "20971"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The doctor insisted that the patient get plenty of rest.",
+  "src": "tatoeba",
+  "cmn_id": "6822728",
+  "eng_id": "28008"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The doctor tried every possible means to save his patient.",
+  "src": "tatoeba",
+  "cmn_id": "6822753",
+  "eng_id": "28017"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I have a slight fever today.",
+  "src": "tatoeba",
+  "cmn_id": "848733",
+  "eng_id": "242900"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "He is allergic to house dust.",
+  "src": "tatoeba",
+  "cmn_id": "846199",
+  "eng_id": "35502"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "My nephew is allergic to eggs.",
+  "src": "tatoeba",
+  "cmn_id": "859442",
+  "eng_id": "250229"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "Do I have to take this medicine?",
+  "src": "tatoeba",
+  "cmn_id": "870188",
+  "eng_id": "56586"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "This squirrel is allergic to nuts.",
+  "src": "tatoeba",
+  "cmn_id": "7774423",
+  "eng_id": "3222367"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "Many people are allergic to peanuts.",
+  "src": "tatoeba",
+  "cmn_id": "10308350",
+  "eng_id": "3821561"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "She had an appointment with the doctor.",
+  "src": "tatoeba",
+  "cmn_id": "796045",
+  "eng_id": "312534"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The tablets took away my pain.",
+  "src": "tatoeba",
+  "cmn_id": "8860184",
+  "eng_id": "268562"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The nurses are in the hospital.",
+  "src": "tatoeba",
+  "cmn_id": "2779125",
+  "eng_id": "2779124"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I need some more medicine, nurse.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The pharmacy is near the hospital.",
+  "src": "tatoeba",
+  "cmn_id": "1225668",
+  "eng_id": "462858"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "He made me so angry that I got a headache.",
+  "src": "tatoeba",
+  "cmn_id": "777608",
+  "eng_id": "777609"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "How come you know more about medicine than a doctor?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-health",
+  "eng": "This medicine will increase the survival rate of the patients.",
+  "src": "tatoeba",
+  "cmn_id": "814009",
+  "eng_id": "1324912"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "You need to see a doctor.",
+  "src": "tatoeba",
+  "cmn_id": "3699941",
+  "eng_id": "28059"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I want to go to see a doctor.",
+  "src": "tatoeba",
+  "cmn_id": "6055184",
+  "eng_id": "7808561"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "Do you have any cough medicine?",
+  "src": "tatoeba",
+  "cmn_id": "845459",
+  "eng_id": "21838"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I think you should see a doctor.",
+  "src": "tatoeba",
+  "cmn_id": "881208",
+  "eng_id": "28054"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The doctor is seeing that patient.",
+  "src": "tatoeba",
+  "cmn_id": "8654602",
+  "eng_id": "881323"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I was hoping the headache would go away.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I had a slight headache, so I went to bed early.",
+  "src": "tatoeba",
+  "cmn_id": "1227107",
+  "eng_id": "1483798"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "We have only one hospital and a handful of doctors.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I worked in a hospital, looking after patients for years.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I want to be a nurse.",
+  "src": "tatoeba",
+  "cmn_id": "1944823",
+  "eng_id": "256727"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I wish to be a doctor.",
+  "src": "tatoeba",
+  "cmn_id": "335722",
+  "eng_id": "256020"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "She gave a cry of pain.",
+  "src": "tatoeba",
+  "cmn_id": "2411912",
+  "eng_id": "315879"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I seem to have a fever.",
+  "src": "tatoeba",
+  "cmn_id": "427591",
+  "eng_id": "38381"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "He will be a good doctor.",
+  "src": "tatoeba",
+  "cmn_id": "406344",
+  "eng_id": "1481748"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I think you have a fever.",
+  "src": "tatoeba",
+  "cmn_id": "3378005",
+  "eng_id": "2361737"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "My aim is to be a doctor.",
+  "src": "tatoeba",
+  "cmn_id": "383277",
+  "eng_id": "251994"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "I have to go to hospital.",
+  "src": "tatoeba",
+  "cmn_id": "5350407",
+  "eng_id": "1744809"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "Shall I go for the doctor?",
+  "src": "tatoeba",
+  "cmn_id": "337259",
+  "eng_id": "27902"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "He grew up to be a doctor.",
+  "src": "tatoeba",
+  "cmn_id": "802071",
+  "eng_id": "300331"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The doctor gave it to her.",
+  "src": "tatoeba",
+  "cmn_id": "805544",
+  "eng_id": "27921"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "Did he look like a doctor?",
+  "src": "tatoeba",
+  "cmn_id": "891574",
+  "eng_id": "46022"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "The young man is a doctor.",
+  "src": "tatoeba",
+  "cmn_id": "4282850",
+  "eng_id": "463040"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "Will you send for a doctor?",
+  "src": "tatoeba",
+  "cmn_id": "769674",
+  "eng_id": "27906"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "Is there a doctor on board?",
+  "src": "tatoeba",
+  "cmn_id": "790268",
+  "eng_id": "463451"
+ },
+ {
+  "deck": "scene-health",
+  "eng": "That young lady is a nurse.",
+  "src": "tatoeba",
+  "cmn_id": "1314047",
+  "eng_id": "1258603"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Where is the key to this room?",
+  "src": "tatoeba",
+  "cmn_id": "5611565",
+  "eng_id": "2471347"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "I have obtained the key to that room.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "I have a reservation for tonight.",
+  "src": "tatoeba",
+  "cmn_id": "848320",
+  "eng_id": "243328"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Does the room have air conditioning?",
+  "src": "tatoeba",
+  "cmn_id": "1328999",
+  "eng_id": "44190"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "He is reading a book in his room.",
+  "src": "tatoeba",
+  "cmn_id": "520100",
+  "eng_id": "264780"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Is there a book store in the hotel?",
+  "src": "tatoeba",
+  "cmn_id": "13104587",
+  "eng_id": "33382"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "You shouldn't read a book in a room this dim.",
+  "src": "tatoeba",
+  "cmn_id": "604121",
+  "eng_id": "525831"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "No one is in the room.",
+  "src": "tatoeba",
+  "cmn_id": "871187",
+  "eng_id": "2091154"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "I took her to my room.",
+  "src": "tatoeba",
+  "cmn_id": "13110301",
+  "eng_id": "13155743"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "He went out of the room.",
+  "src": "tatoeba",
+  "cmn_id": "757604",
+  "eng_id": "303386"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Where do I get my luggage?",
+  "src": "tatoeba",
+  "cmn_id": "6559063",
+  "eng_id": "13949834"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "We want to go to the hotel.",
+  "src": "tatoeba",
+  "cmn_id": "6284502",
+  "eng_id": "7829843"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "I always stay at this hotel.",
+  "src": "tatoeba",
+  "cmn_id": "12686333",
+  "eng_id": "12414537"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Is there a hotel around here?",
+  "src": "tatoeba",
+  "cmn_id": "1335409",
+  "eng_id": "60540"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "He checked in at a good hotel.",
+  "src": "tatoeba",
+  "cmn_id": "881290",
+  "eng_id": "288942"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "When can I collect my luggage?",
+  "src": "tatoeba",
+  "cmn_id": "6119325",
+  "eng_id": "12259790"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "What did you do with my luggage?",
+  "src": "tatoeba",
+  "cmn_id": "895638",
+  "eng_id": "401802"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "For now, I will wait at the hotel.",
+  "src": "tatoeba",
+  "cmn_id": "334690",
+  "eng_id": "1444019"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Is the hotel close to the airport?",
+  "src": "tatoeba",
+  "cmn_id": "760810",
+  "eng_id": "33358"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Which is the best hotel in the town?",
+  "src": "tatoeba",
+  "cmn_id": "347719",
+  "eng_id": "45077"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "The service is excellent in this hotel.",
+  "src": "tatoeba",
+  "cmn_id": "9953258",
+  "eng_id": "3260128"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "This hotel doesn't have a swimming pool.",
+  "src": "tatoeba",
+  "cmn_id": "5997682",
+  "eng_id": "7772288"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "The swimming pool is on the roof of the hotel.",
+  "src": "tatoeba",
+  "cmn_id": "5997681",
+  "eng_id": "12080271"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Is she alone at the hotel?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Did you speak to the hotel?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "She works at the same hotel.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "This is a full service hotel.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Are you staying at the hotel?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "This is an old hotel, isn't it?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Is this the address for this hotel?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Have you been in this hotel before?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "There are men all throughout the hotel.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "The weather was great, the hotel was beautiful.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "I didn't know the new hotel was going up there.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Let me help you with your luggage.",
+  "src": "tatoeba",
+  "cmn_id": "344719",
+  "eng_id": "772352"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "He left his luggage at the station.",
+  "src": "tatoeba",
+  "cmn_id": "889364",
+  "eng_id": "294090"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "What should I do with this luggage?",
+  "src": "tatoeba",
+  "cmn_id": "2032201",
+  "eng_id": "13822246"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "Would you carry my luggage upstairs?",
+  "src": "tatoeba",
+  "cmn_id": "872382",
+  "eng_id": "23672"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "The luggage is piled up in the truck.",
+  "src": "tatoeba",
+  "cmn_id": "13523734",
+  "eng_id": "4959417"
+ },
+ {
+  "deck": "scene-hotel",
+  "eng": "He will keep your luggage there.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Do you have her phone number?",
+  "src": "tatoeba",
+  "cmn_id": "10524978",
+  "eng_id": "2333264"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Please call me at this number.",
+  "src": "tatoeba",
+  "cmn_id": "372389",
+  "eng_id": "57473"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I wrote down her phone number.",
+  "src": "tatoeba",
+  "cmn_id": "849963",
+  "eng_id": "261298"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "What is your home phone number?",
+  "src": "tatoeba",
+  "cmn_id": "5239390",
+  "eng_id": "5241595"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I need to charge my cell phone.",
+  "src": "tatoeba",
+  "cmn_id": "5254711",
+  "eng_id": "1894026"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Does she know your phone number?",
+  "src": "tatoeba",
+  "cmn_id": "840757",
+  "eng_id": "310273"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Please tell me your phone number.",
+  "src": "tatoeba",
+  "cmn_id": "864434",
+  "eng_id": "249664"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Can you give me your phone number?",
+  "src": "tatoeba",
+  "cmn_id": "5689566",
+  "eng_id": "2226899"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I have written down his phone number.",
+  "src": "tatoeba",
+  "cmn_id": "924336",
+  "eng_id": "934004"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I want to ask him for his phone number.",
+  "src": "tatoeba",
+  "cmn_id": "1616503",
+  "eng_id": "1616508"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "He asked me if I know her phone number.",
+  "src": "tatoeba",
+  "cmn_id": "4267367",
+  "eng_id": "4770594"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Do you know the phone number of your relatives?",
+  "src": "tatoeba",
+  "cmn_id": "10699363",
+  "eng_id": "10696198"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Can you text me the number?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Did you receive my text message?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Sorry, you have the wrong number.",
+  "src": "tatoeba",
+  "cmn_id": "420620",
+  "eng_id": "881163"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Would you like to leave a message?",
+  "src": "tatoeba",
+  "cmn_id": "903372",
+  "eng_id": "25056"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "My mobile hasn't got a signal.",
+  "src": "tatoeba",
+  "cmn_id": "11371523",
+  "eng_id": "11373078"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "This is my name and phone number.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Can I please make a call on your phone?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "You still got that number in your phone?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Could you tell me your name and your number?",
+  "src": "tatoeba",
+  "cmn_id": "4313851",
+  "eng_id": "4313825"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I had a phone call from him.",
+  "src": "tatoeba",
+  "cmn_id": "880316",
+  "eng_id": "283344"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Can you give me a call back?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Did you call me on the phone?",
+  "src": "tatoeba",
+  "cmn_id": "12885996",
+  "eng_id": "12885997"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Please leave a message after the tone.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I need to make a phone call to my friend.",
+  "src": "tatoeba",
+  "cmn_id": "11837125",
+  "eng_id": "11837127"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Can I make an outside call on this phone?",
+  "src": "tatoeba",
+  "cmn_id": "12686016",
+  "eng_id": "57701"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I got to call you back.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "No, keep him on the phone.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Why do not you answer the phone.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "It was too late to call you back.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "If you're home, pick up the phone.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I guess her cell phone doesn't work in here.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "He didn't answer the phone, so I sent him an email.",
+  "src": "tatoeba",
+  "cmn_id": "461672",
+  "eng_id": "452048"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I got a call from her.",
+  "src": "tatoeba",
+  "cmn_id": "5556160",
+  "eng_id": "3916710"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "There is a call for you.",
+  "src": "tatoeba",
+  "cmn_id": "871167",
+  "eng_id": "2846021"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I was going to call you.",
+  "src": "tatoeba",
+  "cmn_id": "13598242",
+  "eng_id": "8541549"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Do you have a cell phone?",
+  "src": "tatoeba",
+  "cmn_id": "5254704",
+  "eng_id": "2800541"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I want to call my family.",
+  "src": "tatoeba",
+  "cmn_id": "9963202",
+  "eng_id": "9966319"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "My phone was out of order.",
+  "src": "tatoeba",
+  "cmn_id": "713020",
+  "eng_id": "713021"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "You don't need to call me.",
+  "src": "tatoeba",
+  "cmn_id": "3629987",
+  "eng_id": "611769"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I am looking for my phone.",
+  "src": "tatoeba",
+  "cmn_id": "10461343",
+  "eng_id": "1661099"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I will call you in a while.",
+  "src": "tatoeba",
+  "cmn_id": "835686",
+  "eng_id": "2345253"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I hope you will call again.",
+  "src": "tatoeba",
+  "cmn_id": "884692",
+  "eng_id": "32559"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "My phone is out of battery.",
+  "src": "tatoeba",
+  "cmn_id": "984472",
+  "eng_id": "995335"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "I forgot to call him today.",
+  "src": "tatoeba",
+  "cmn_id": "1494002",
+  "eng_id": "243055"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "When you get there, call me.",
+  "src": "tatoeba",
+  "cmn_id": "10335090",
+  "eng_id": "10332279"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Have you got a mobile phone?",
+  "src": "tatoeba",
+  "cmn_id": "745159",
+  "eng_id": "765911"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Did you call him up yesterday?",
+  "src": "tatoeba",
+  "cmn_id": "393367",
+  "eng_id": "244648"
+ },
+ {
+  "deck": "scene-phones",
+  "eng": "Did you call me up last night?",
+  "src": "tatoeba",
+  "cmn_id": "5403308",
+  "eng_id": "16110"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I find those shoes too expensive.",
+  "src": "tatoeba",
+  "cmn_id": "9955928",
+  "eng_id": "2786025"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "How much did you pay for the dress?",
+  "src": "tatoeba",
+  "cmn_id": "403764",
+  "eng_id": "50158"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "How much do they pay you?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "How much does he pay you?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "How much will it all cost?",
+  "src": "tatoeba",
+  "cmn_id": "6903855",
+  "eng_id": "5834713"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "What size shoes do you wear?",
+  "src": "tatoeba",
+  "cmn_id": "872496",
+  "eng_id": "18112"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "How much does this pen cost?",
+  "src": "tatoeba",
+  "cmn_id": "790378",
+  "eng_id": "7819953"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Do you have these shoes in my size?",
+  "src": "tatoeba",
+  "cmn_id": "872424",
+  "eng_id": "59594"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Is there a discount if you pay in cash?",
+  "src": "tatoeba",
+  "cmn_id": "2256337",
+  "eng_id": "2269584"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "We have your size, but not in that color.",
+  "src": "tatoeba",
+  "cmn_id": "332857",
+  "eng_id": "4753829"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Where did you buy the shoes?",
+  "src": "tatoeba",
+  "cmn_id": "786056",
+  "eng_id": "50545"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I always buy expensive items on credit.",
+  "src": "tatoeba",
+  "cmn_id": "339281",
+  "eng_id": "241242"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I can't afford to buy such an expensive car.",
+  "src": "tatoeba",
+  "cmn_id": "1401752",
+  "eng_id": "41378"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I got a video cassette recorder cheap at that shop.",
+  "src": "tatoeba",
+  "cmn_id": "5576765",
+  "eng_id": "252954"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I want to pay in cash.",
+  "src": "tatoeba",
+  "cmn_id": "730413",
+  "eng_id": "6272577"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "We got a good price for that.",
+  "src": "tatoeba",
+  "cmn_id": "804617",
+  "eng_id": "42450"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I am going to buy clothes today.",
+  "src": "tatoeba",
+  "cmn_id": "1512392",
+  "eng_id": "7794436"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "The grocery store where you shop.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "This is the cheapest shop in town.",
+  "src": "tatoeba",
+  "cmn_id": "907323",
+  "eng_id": "706920"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I wanted to buy the expensive one.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "If I buy more, can I get them cheaper?",
+  "src": "tatoeba",
+  "cmn_id": "420736",
+  "eng_id": "7812242"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "My daughter is buying milk in the shop.",
+  "src": "tatoeba",
+  "cmn_id": "13549576",
+  "eng_id": "5018931"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I have to buy some new clothes next week.",
+  "src": "tatoeba",
+  "cmn_id": "11020266",
+  "eng_id": "11020256"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "You don't have to buy the expensive stuff.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I was able to buy fresh fish in the market.",
+  "src": "tatoeba",
+  "cmn_id": "8865160",
+  "eng_id": "6122317"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Where did you get the money to buy that dress?",
+  "src": "tatoeba",
+  "cmn_id": "823034",
+  "eng_id": "821418"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Buying such an expensive car is out of the question.",
+  "src": "tatoeba",
+  "cmn_id": "342704",
+  "eng_id": "41379"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Did you buy a return ticket?",
+  "src": "tatoeba",
+  "cmn_id": "6482556",
+  "eng_id": "891658"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "What did she buy at the shop?",
+  "src": "tatoeba",
+  "cmn_id": "1448572",
+  "eng_id": "311372"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I wouldn't buy anything in this store.",
+  "src": "tatoeba",
+  "cmn_id": "6799614",
+  "eng_id": "6074307"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "We should buy you some clothes.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "We have to buy new clothes every month.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Did you buy that dress to wear for me tonight?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I wanted to buy a dog.",
+  "src": "tatoeba",
+  "cmn_id": "9415394",
+  "eng_id": "8071444"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Did you buy a new car?",
+  "src": "tatoeba",
+  "cmn_id": "11044297",
+  "eng_id": "1886162"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Let me go to the shop.",
+  "src": "tatoeba",
+  "cmn_id": "423152",
+  "eng_id": "12231651"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I decided to buy a car.",
+  "src": "tatoeba",
+  "cmn_id": "926809",
+  "eng_id": "258406"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "My plan is to buy a car.",
+  "src": "tatoeba",
+  "cmn_id": "781081",
+  "eng_id": "250752"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I plan to buy him a pen.",
+  "src": "tatoeba",
+  "cmn_id": "881230",
+  "eng_id": "499581"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I want to buy the dress.",
+  "src": "tatoeba",
+  "cmn_id": "1516168",
+  "eng_id": "254164"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "We buy eggs by the dozen.",
+  "src": "tatoeba",
+  "cmn_id": "8591292",
+  "eng_id": "41247"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Where can I buy a ticket?",
+  "src": "tatoeba",
+  "cmn_id": "3365831",
+  "eng_id": "24537"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I want to go to the store.",
+  "src": "tatoeba",
+  "cmn_id": "2967170",
+  "eng_id": "2967167"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I will buy a new umbrella.",
+  "src": "tatoeba",
+  "cmn_id": "3859478",
+  "eng_id": "3962582"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "He must pay a price worth.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I have to buy one tomorrow.",
+  "src": "tatoeba",
+  "cmn_id": "564560",
+  "eng_id": "71812"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Where do I pay for the gas?",
+  "src": "tatoeba",
+  "cmn_id": "784535",
+  "eng_id": "38169"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "The price of gas is rising.",
+  "src": "tatoeba",
+  "cmn_id": "834535",
+  "eng_id": "620115"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "I want to buy a new camera.",
+  "src": "tatoeba",
+  "cmn_id": "1178838",
+  "eng_id": "258785"
+ },
+ {
+  "deck": "scene-shopping",
+  "eng": "Let me buy you another one.",
+  "src": "tatoeba",
+  "cmn_id": "1395057",
+  "eng_id": "320289"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "How long does it take to walk to the station?",
+  "src": "tatoeba",
+  "cmn_id": "334074",
+  "eng_id": "25979"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "On his arrival at the station, he called a taxi.",
+  "src": "tatoeba",
+  "cmn_id": "366881",
+  "eng_id": "26065"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "My house is only five minutes' walk from the station.",
+  "src": "tatoeba",
+  "cmn_id": "716857",
+  "eng_id": "250540"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I went to the train station to buy a ticket.",
+  "src": "tatoeba",
+  "cmn_id": "11837111",
+  "eng_id": "11837112"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "He hurried to the station so he wouldn't miss the train.",
+  "src": "tatoeba",
+  "cmn_id": "8739469",
+  "eng_id": "304808"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "There are no taxis, so I must walk.",
+  "src": "tatoeba",
+  "cmn_id": "1888675",
+  "eng_id": "3618405"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Why are there no taxis at the station today?",
+  "src": "tatoeba",
+  "cmn_id": "462053",
+  "eng_id": "36385"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "The train was crowded, so I resorted to walking.",
+  "src": "tatoeba",
+  "cmn_id": "12278241",
+  "eng_id": "12278226"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "We hurried to the airport only to miss the plane.",
+  "src": "tatoeba",
+  "cmn_id": "422978",
+  "eng_id": "248599"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Could you drive to the station?",
+  "src": "tatoeba",
+  "cmn_id": "5964269",
+  "eng_id": "7795923"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "We hurried to the train station.",
+  "src": "tatoeba",
+  "cmn_id": "395891",
+  "eng_id": "395890"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "The train headed for the station.",
+  "src": "tatoeba",
+  "cmn_id": "1408054",
+  "eng_id": "279208"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Excuse me, where is the train station?",
+  "src": "tatoeba",
+  "cmn_id": "6559038",
+  "eng_id": "7789270"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "The train station is not far from here.",
+  "src": "tatoeba",
+  "cmn_id": "136604",
+  "eng_id": "7156418"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "The train left before they got to the station.",
+  "src": "tatoeba",
+  "cmn_id": "2005574",
+  "eng_id": "326257"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I prefer to take the train rather than the bus.",
+  "src": "tatoeba",
+  "cmn_id": "1423335",
+  "eng_id": "7800731"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "The train had already left when we got to station.",
+  "src": "tatoeba",
+  "cmn_id": "501357",
+  "eng_id": "247218"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "He may be on the next train.",
+  "src": "tatoeba",
+  "cmn_id": "793896",
+  "eng_id": "298435"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "He may have missed the train.",
+  "src": "tatoeba",
+  "cmn_id": "390544",
+  "eng_id": "301802"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I missed my bus this morning.",
+  "src": "tatoeba",
+  "cmn_id": "2338711",
+  "eng_id": "242664"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I don't want to miss my train.",
+  "src": "tatoeba",
+  "cmn_id": "1783798",
+  "eng_id": "1553477"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "My father can take me to the airport.",
+  "src": "tatoeba",
+  "cmn_id": "1409398",
+  "eng_id": "7782272"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "My father will possibly come on the next train.",
+  "src": "tatoeba",
+  "cmn_id": "2254418",
+  "eng_id": "61428"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "How far is it to the station?",
+  "src": "tatoeba",
+  "cmn_id": "883319",
+  "eng_id": "25994"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I walked as far as the station.",
+  "src": "tatoeba",
+  "cmn_id": "883131",
+  "eng_id": "256277"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "The bus stop isn't far from us.",
+  "src": "tatoeba",
+  "cmn_id": "7781859",
+  "eng_id": "8249336"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Are you going by air or by train?",
+  "src": "tatoeba",
+  "cmn_id": "332924",
+  "eng_id": "318003"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Sorry, where is the nearest bus stop?",
+  "src": "tatoeba",
+  "cmn_id": "6559049",
+  "eng_id": "7782291"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Are there reserved seats on the train?",
+  "src": "tatoeba",
+  "cmn_id": "865581",
+  "eng_id": "324754"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Could you tell me how to get to the station?",
+  "src": "tatoeba",
+  "cmn_id": "358066",
+  "eng_id": "26025"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Please let me pick up your sister at the station.",
+  "src": "tatoeba",
+  "cmn_id": "418524",
+  "eng_id": "64468"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I went there by bus and train.",
+  "src": "tatoeba",
+  "cmn_id": "881846",
+  "eng_id": "50886"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "He took a taxi to the station.",
+  "src": "tatoeba",
+  "cmn_id": "10635234",
+  "eng_id": "294097"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "This train stops at every station.",
+  "src": "tatoeba",
+  "cmn_id": "866620",
+  "eng_id": "56480"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Could I have a subway map, please?",
+  "src": "tatoeba",
+  "cmn_id": "872421",
+  "eng_id": "503017"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Where is the nearest subway station?",
+  "src": "tatoeba",
+  "cmn_id": "836272",
+  "eng_id": "62110"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "You bought the ticket for the train?",
+  "src": "tatoeba",
+  "cmn_id": "1516486",
+  "eng_id": "70281"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "This bus will take you to the airport.",
+  "src": "tatoeba",
+  "cmn_id": "8463560",
+  "eng_id": "60690"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Can I pick my ticket up at the airport?",
+  "src": "tatoeba",
+  "cmn_id": "604478",
+  "eng_id": "241034"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Does the train stop at the next station?",
+  "src": "tatoeba",
+  "cmn_id": "10518735",
+  "eng_id": "10221415"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Can I get a refund for this train ticket?",
+  "src": "tatoeba",
+  "cmn_id": "5924726",
+  "eng_id": "5924925"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Please show your flight ticket and passport.",
+  "src": "tatoeba",
+  "cmn_id": "6559062",
+  "eng_id": "6559105"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "We arrived at the airport three hours before our flight.",
+  "src": "tatoeba",
+  "cmn_id": "840867",
+  "eng_id": "680145"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "There is no space available on the flight.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I passed the city hall on my way to the station.",
+  "src": "tatoeba",
+  "cmn_id": "889410",
+  "eng_id": "26022"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I got out of the taxi.",
+  "src": "tatoeba",
+  "cmn_id": "9179884",
+  "eng_id": "254926"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "Where can I take a taxi?",
+  "src": "tatoeba",
+  "cmn_id": "6158447",
+  "eng_id": "6276506"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I got on the wrong train.",
+  "src": "tatoeba",
+  "cmn_id": "846435",
+  "eng_id": "479978"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I met him at the station.",
+  "src": "tatoeba",
+  "cmn_id": "848779",
+  "eng_id": "260346"
+ },
+ {
+  "deck": "scene-transport",
+  "eng": "I was waiting for a taxi.",
+  "src": "tatoeba",
+  "cmn_id": "363981",
+  "eng_id": "254932"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "I don't mind if the weather is hot.",
+  "src": "tatoeba",
+  "cmn_id": "1438364",
+  "eng_id": "1076328"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Hot and humid weather makes us lazy.",
+  "src": "tatoeba",
+  "cmn_id": "798245",
+  "eng_id": "268552"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The cold weather lasted for three weeks.",
+  "src": "tatoeba",
+  "cmn_id": "2771113",
+  "eng_id": "2601669"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Tomorrow will be a sunny day, and very hot.",
+  "src": "tatoeba",
+  "cmn_id": "6056639",
+  "eng_id": "7779332"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The weather is too cold to swim in the sea.",
+  "src": "tatoeba",
+  "cmn_id": "6075134",
+  "eng_id": "7794459"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Hot and humid weather puts me in a bad mood.",
+  "src": "tatoeba",
+  "cmn_id": "9990070",
+  "eng_id": "12114558"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The weather was not only cold, it was also damp.",
+  "src": "tatoeba",
+  "cmn_id": "333431",
+  "eng_id": "637881"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The weather forecast predicts a sunny week ahead.",
+  "src": "tatoeba",
+  "cmn_id": "13190527",
+  "eng_id": "13190437"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The weather report says it will rain tomorrow afternoon.",
+  "src": "tatoeba",
+  "cmn_id": "1516102",
+  "eng_id": "278895"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The game will be played rain or shine.",
+  "src": "tatoeba",
+  "cmn_id": "7780131",
+  "eng_id": "241192"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Winter is the coldest season in a year.",
+  "src": "tatoeba",
+  "cmn_id": "1597380",
+  "eng_id": "1597381"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The weather is getting colder day by day.",
+  "src": "tatoeba",
+  "cmn_id": "420060",
+  "eng_id": "7825941"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "It was raining this morning, but now it's sunny.",
+  "src": "tatoeba",
+  "cmn_id": "13556561",
+  "eng_id": "11891183"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The temperature has stayed hot this week.",
+  "src": "tatoeba",
+  "cmn_id": "1606084",
+  "eng_id": "1606086"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The sunny weather made camping even more fun.",
+  "src": "tatoeba",
+  "cmn_id": "333911",
+  "eng_id": "12137209"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "It is going to rain soon.",
+  "src": "tatoeba",
+  "cmn_id": "335128",
+  "eng_id": "32468"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "When did it begin to rain?",
+  "src": "tatoeba",
+  "cmn_id": "390447",
+  "eng_id": "26712"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "At last, it began to rain.",
+  "src": "tatoeba",
+  "cmn_id": "431501",
+  "eng_id": "39900"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "It looks like it's going to snow.",
+  "src": "tatoeba",
+  "cmn_id": "761259",
+  "eng_id": "624097"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "In severe weather, it's best to stay indoors.",
+  "src": "tatoeba",
+  "cmn_id": "692055",
+  "eng_id": "682009"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "This morning the weather is cloudy.",
+  "src": "tatoeba",
+  "cmn_id": "385109",
+  "eng_id": "938310"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "I also hope for sunny weather at the weekend.",
+  "src": "tatoeba",
+  "cmn_id": "13556555",
+  "eng_id": "394873"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "It may snow in the afternoon.",
+  "src": "tatoeba",
+  "cmn_id": "917801",
+  "eng_id": "277569"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "There is no cloud in the sky.",
+  "src": "tatoeba",
+  "cmn_id": "335530",
+  "eng_id": "1170679"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "It all depends on the weather.",
+  "src": "tatoeba",
+  "cmn_id": "861053",
+  "eng_id": "42735"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "It looks like snow, doesn't it?",
+  "src": "tatoeba",
+  "cmn_id": "861396",
+  "eng_id": "272563"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Today, the weather is very nice.",
+  "src": "tatoeba",
+  "cmn_id": "333127",
+  "eng_id": "942478"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "He was late because of the snow.",
+  "src": "tatoeba",
+  "cmn_id": "877598",
+  "eng_id": "300606"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "There are no waves without wind.",
+  "src": "tatoeba",
+  "cmn_id": "969829",
+  "eng_id": "995878"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "We often talk about the weather.",
+  "src": "tatoeba",
+  "cmn_id": "4972684",
+  "eng_id": "2402172"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "What season do you like the best?",
+  "src": "tatoeba",
+  "cmn_id": "375258",
+  "eng_id": "37531"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "There was not a cloud in the sky.",
+  "src": "tatoeba",
+  "cmn_id": "426400",
+  "eng_id": "18324"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Winter is the season I like best.",
+  "src": "tatoeba",
+  "cmn_id": "414622",
+  "eng_id": "1185770"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Will the weather be good tomorrow?",
+  "src": "tatoeba",
+  "cmn_id": "385107",
+  "eng_id": "386687"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The wind is really strong outside.",
+  "src": "tatoeba",
+  "cmn_id": "1216057",
+  "eng_id": "1230597"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "There was no wind at all yesterday.",
+  "src": "tatoeba",
+  "cmn_id": "12420144",
+  "eng_id": "244523"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Who seeds wind, shall harvest storm.",
+  "src": "tatoeba",
+  "cmn_id": "728742",
+  "eng_id": "728739"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The storm sent the temperature down.",
+  "src": "tatoeba",
+  "cmn_id": "1605964",
+  "eng_id": "1605966"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "It will not snow tomorrow afternoon.",
+  "src": "tatoeba",
+  "cmn_id": "6092454",
+  "eng_id": "6110490"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The bad weather affected his health.",
+  "src": "tatoeba",
+  "cmn_id": "8933583",
+  "eng_id": "680097"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "I wonder if it will be sunny outside.",
+  "src": "tatoeba",
+  "cmn_id": "336113",
+  "eng_id": "336070"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "That cloud is in the shape of a fish.",
+  "src": "tatoeba",
+  "cmn_id": "472272",
+  "eng_id": "68580"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "That cloud looks like a rabbit to me.",
+  "src": "tatoeba",
+  "cmn_id": "812324",
+  "eng_id": "644595"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Yesterday, the weather was very nice.",
+  "src": "tatoeba",
+  "cmn_id": "1793871",
+  "eng_id": "1793868"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "The plane was late due to bad weather.",
+  "src": "tatoeba",
+  "cmn_id": "381119",
+  "eng_id": "1332075"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "I don't want to talk about the weather.",
+  "src": "tatoeba",
+  "cmn_id": "886540",
+  "eng_id": "680045"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Spring is the season for planting trees.",
+  "src": "tatoeba",
+  "cmn_id": "13889017",
+  "eng_id": "1348299"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "On sunny days, the beach is very crowded.",
+  "src": "tatoeba",
+  "cmn_id": "3608133",
+  "eng_id": "3608134"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "This is perfect weather for drying clothes.",
+  "src": "tatoeba",
+  "cmn_id": "13546216",
+  "eng_id": "10945976"
+ },
+ {
+  "deck": "scene-weather",
+  "eng": "Not a single cloud could be seen in the sky.",
+  "src": "tatoeba",
+  "cmn_id": "361953",
+  "eng_id": "18322"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "My boss made me work overtime.",
+  "src": "tatoeba",
+  "cmn_id": "858947",
+  "eng_id": "268313"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "The boss has a good opinion of your work.",
+  "src": "tatoeba",
+  "cmn_id": "346460",
+  "eng_id": "33433"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "My colleague arranged the work files for me.",
+  "src": "tatoeba",
+  "cmn_id": "13906221",
+  "eng_id": "13906224"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I work for an oil company.",
+  "src": "tatoeba",
+  "cmn_id": "860959",
+  "eng_id": "259013"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "Who is the boss of this company?",
+  "src": "tatoeba",
+  "cmn_id": "811010",
+  "eng_id": "60002"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "He attended the meeting as the company representative.",
+  "src": "tatoeba",
+  "cmn_id": "346085",
+  "eng_id": "431672"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I am the boss in my office.",
+  "src": "tatoeba",
+  "cmn_id": "3890896",
+  "eng_id": "3890898"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "My boss assigned the hard job to me.",
+  "src": "tatoeba",
+  "cmn_id": "334615",
+  "eng_id": "268319"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "You must get the job done before the deadline.",
+  "src": "tatoeba",
+  "cmn_id": "510668",
+  "eng_id": "20519"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "The employees work at the office.",
+  "src": "tatoeba",
+  "cmn_id": "3695349",
+  "eng_id": "3695350"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I work from nine to six.",
+  "src": "tatoeba",
+  "cmn_id": "13150721",
+  "eng_id": "12015915"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I will be at the meeting.",
+  "src": "tatoeba",
+  "cmn_id": "462105",
+  "eng_id": "2845997"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I will go to the meeting.",
+  "src": "tatoeba",
+  "cmn_id": "3770520",
+  "eng_id": "490262"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I work in a travel agency.",
+  "src": "tatoeba",
+  "cmn_id": "180706",
+  "eng_id": "4753790"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "This may be our last meeting.",
+  "src": "tatoeba",
+  "cmn_id": "8904356",
+  "eng_id": "8932613"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "You have to go to the meeting.",
+  "src": "tatoeba",
+  "cmn_id": "3011102",
+  "eng_id": "2954560"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I haven't decided which job to apply for.",
+  "src": "tatoeba",
+  "cmn_id": "2318415",
+  "eng_id": "37519"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "Can they finish this before the deadline?",
+  "src": "tatoeba",
+  "cmn_id": "3565103",
+  "eng_id": "3565104"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "The man works in his office.",
+  "src": "tatoeba",
+  "cmn_id": "7767579",
+  "eng_id": "2431662"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "What company does he work in?",
+  "src": "tatoeba",
+  "cmn_id": "336041",
+  "eng_id": "8246494"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "She used to work for our company.",
+  "src": "tatoeba",
+  "cmn_id": "900683",
+  "eng_id": "310664"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "That is the office where he works.",
+  "src": "tatoeba",
+  "cmn_id": "907219",
+  "eng_id": "71806"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I can't work for this company anymore.",
+  "src": "tatoeba",
+  "cmn_id": "7774761",
+  "eng_id": "7798476"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "The company manager decided on the work plan.",
+  "src": "tatoeba",
+  "cmn_id": "1977510",
+  "eng_id": "7828657"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I work in a flower shop.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-work",
+  "eng": "He was forced to work overtime.",
+  "src": "tatoeba",
+  "cmn_id": "848213",
+  "eng_id": "304009"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I have to work overtime tonight.",
+  "src": "tatoeba",
+  "cmn_id": "13732018",
+  "eng_id": "3736481"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I like the company while I work.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I want you to meet my colleague.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I had to work overtime yesterday.",
+  "src": "tatoeba",
+  "cmn_id": "848217",
+  "eng_id": "257775"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "How does it feel to lose a colleague like that?",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-work",
+  "eng": "We work at an export company.",
+  "src": "opus100",
+  "cmn_id": null,
+  "eng_id": null
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I would rather work for any company than waste another year.",
+  "src": "tatoeba",
+  "cmn_id": "418548",
+  "eng_id": "73049"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I have a job for you.",
+  "src": "tatoeba",
+  "cmn_id": "848838",
+  "eng_id": "237724"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I need to go to work.",
+  "src": "tatoeba",
+  "cmn_id": "1415898",
+  "eng_id": "1140166"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I am tired of my work.",
+  "src": "tatoeba",
+  "cmn_id": "332780",
+  "eng_id": "258284"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I am looking for a job.",
+  "src": "tatoeba",
+  "cmn_id": "406364",
+  "eng_id": "6097958"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "He was sick of his job.",
+  "src": "tatoeba",
+  "cmn_id": "389405",
+  "eng_id": "298728"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "He was equal to the job.",
+  "src": "tatoeba",
+  "cmn_id": "778895",
+  "eng_id": "290847"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I like my job very much.",
+  "src": "tatoeba",
+  "cmn_id": "407231",
+  "eng_id": "2007"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "When did you go to work?",
+  "src": "tatoeba",
+  "cmn_id": "5863315",
+  "eng_id": "2402194"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I hope you like the job.",
+  "src": "tatoeba",
+  "cmn_id": "5953331",
+  "eng_id": "2360980"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "What do you do for work?",
+  "src": "tatoeba",
+  "cmn_id": "2076335",
+  "eng_id": "5577230"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I am content with my job.",
+  "src": "tatoeba",
+  "cmn_id": "917910",
+  "eng_id": "258286"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "She is at work right now.",
+  "src": "tatoeba",
+  "cmn_id": "2032126",
+  "eng_id": "313650"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "My job is to wash dishes.",
+  "src": "tatoeba",
+  "cmn_id": "5234815",
+  "eng_id": "250934"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "Do you want to work here?",
+  "src": "tatoeba",
+  "cmn_id": "8905161",
+  "eng_id": "6014230"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I got tired with the work.",
+  "src": "tatoeba",
+  "cmn_id": "786048",
+  "eng_id": "254361"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I was barely able to work.",
+  "src": "tatoeba",
+  "cmn_id": "803843",
+  "eng_id": "33276"
+ },
+ {
+  "deck": "scene-work",
+  "eng": "I want you to work harder.",
+  "src": "tatoeba",
+  "cmn_id": "848262",
+  "eng_id": "17493"
+ }
+]

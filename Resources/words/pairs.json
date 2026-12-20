@@ -1,0 +1,1258 @@
+{
+  "note": "口语里最容易混的成对词。每组只讲差异，不堆语法术语。",
+  "groups": [
+    {
+      "id": "say-tell-speak-talk",
+      "title": "说：say / tell / speak / talk",
+      "tip": "say 说内容，tell 告诉人，speak 说语言，talk 是双向聊。",
+      "items": [
+        {
+          "w": "say",
+          "z": "说（后面跟说出来的内容）",
+          "pat": "say sth / say to sb",
+          "e": "She said nothing.",
+          "ez": "她什么也没说。"
+        },
+        {
+          "w": "tell",
+          "z": "告诉（后面先跟人）",
+          "pat": "tell sb sth / tell sb to do",
+          "e": "Tell me the truth.",
+          "ez": "告诉我实话。"
+        },
+        {
+          "w": "speak",
+          "z": "说（语言、正式场合）",
+          "pat": "speak English / speak to sb",
+          "e": "Do you speak English?",
+          "ez": "你会说英语吗？"
+        },
+        {
+          "w": "talk",
+          "z": "交谈（强调双方互说）",
+          "pat": "talk to/with sb / talk about sth",
+          "e": "Can we talk?",
+          "ez": "能聊聊吗？"
+        }
+      ],
+      "quiz": {
+        "stem": "Don't ___ him the answer.",
+        "zh": "别把答案告诉他。",
+        "answer": "tell",
+        "options": [
+          "say",
+          "tell",
+          "speak",
+          "talk"
+        ]
+      }
+    },
+    {
+      "id": "look-see-watch",
+      "title": "看：look / see / watch",
+      "tip": "look 主动把眼睛转过去，see 无意看见，watch 盯着动态的东西看。",
+      "items": [
+        {
+          "w": "look",
+          "z": "看（主动，要加 at）",
+          "pat": "look at sth",
+          "e": "Look at this photo.",
+          "ez": "看这张照片。"
+        },
+        {
+          "w": "see",
+          "z": "看见（结果，不需要努力）",
+          "pat": "see sb/sth",
+          "e": "I saw him yesterday.",
+          "ez": "我昨天看见他了。"
+        },
+        {
+          "w": "watch",
+          "z": "观看（电视、比赛这类动的东西）",
+          "pat": "watch TV / a game",
+          "e": "I watch movies at night.",
+          "ez": "我晚上看电影。"
+        }
+      ],
+      "quiz": {
+        "stem": "I ___ TV for an hour every night.",
+        "zh": "我每晚看一小时电视。",
+        "answer": "watch",
+        "options": [
+          "look",
+          "see",
+          "watch",
+          "read"
+        ]
+      }
+    },
+    {
+      "id": "listen-hear",
+      "title": "听：listen / hear",
+      "tip": "listen 是主动去听，必须加 to；hear 是声音自己进了耳朵。",
+      "items": [
+        {
+          "w": "listen",
+          "z": "听（主动，要加 to）",
+          "pat": "listen to sth",
+          "e": "Listen to me.",
+          "ez": "听我说。"
+        },
+        {
+          "w": "hear",
+          "z": "听见（无意听到，不加 to）",
+          "pat": "hear sth / hear from sb",
+          "e": "I can't hear you.",
+          "ez": "我听不清你说话。"
+        }
+      ],
+      "quiz": {
+        "stem": "I ___ a strange noise outside.",
+        "zh": "我听见外面有奇怪的声音。",
+        "answer": "heard",
+        "options": [
+          "listened",
+          "heard",
+          "listened to",
+          "hear"
+        ]
+      }
+    },
+    {
+      "id": "borrow-lend",
+      "title": "借：borrow / lend",
+      "tip": "borrow 是往里借（我用别人的），lend 是往外借（别人用我的）。",
+      "items": [
+        {
+          "w": "borrow",
+          "z": "借入（从别人那儿借来）",
+          "pat": "borrow sth from sb",
+          "e": "Can I borrow your pen?",
+          "ez": "能借你的笔用一下吗？"
+        },
+        {
+          "w": "lend",
+          "z": "借出（把东西借给别人）",
+          "pat": "lend sb sth / lend sth to sb",
+          "e": "Can you lend me ten dollars?",
+          "ez": "能借我十美元吗？"
+        }
+      ],
+      "quiz": {
+        "stem": "Could you ___ me your car for the weekend?",
+        "zh": "周末能把车借我用一下吗？",
+        "answer": "lend",
+        "options": [
+          "borrow",
+          "lend",
+          "rent",
+          "keep"
+        ]
+      }
+    },
+    {
+      "id": "bring-take",
+      "title": "带：bring / take",
+      "tip": "bring 是往说话人这边带过来，take 是从这边带到别处去。",
+      "items": [
+        {
+          "w": "bring",
+          "z": "带来（朝说话人方向）",
+          "pat": "bring sth to sb",
+          "e": "Bring your friend tomorrow.",
+          "ez": "明天带你朋友来。"
+        },
+        {
+          "w": "take",
+          "z": "带走（从说话人这儿拿走）",
+          "pat": "take sth with sb",
+          "e": "Take an umbrella with you.",
+          "ez": "带把伞。"
+        }
+      ],
+      "quiz": {
+        "stem": "Remember to ___ your passport with you.",
+        "zh": "记得随身带上护照。",
+        "answer": "take",
+        "options": [
+          "bring",
+          "take",
+          "carry",
+          "get"
+        ]
+      }
+    },
+    {
+      "id": "come-go",
+      "title": "来去：come / go",
+      "tip": "come 朝听者或说话人靠近，go 从这儿离开去别处。",
+      "items": [
+        {
+          "w": "come",
+          "z": "来（朝对方或自己靠近）",
+          "pat": "come to / come with me",
+          "e": "Come with me.",
+          "ez": "跟我来。"
+        },
+        {
+          "w": "go",
+          "z": "去（离开当前位置）",
+          "pat": "go to / go home",
+          "e": "I'm going home.",
+          "ez": "我回家。"
+        }
+      ],
+      "quiz": {
+        "stem": "Are you ___ to the party tonight?",
+        "zh": "你今晚来参加聚会吗？",
+        "answer": "coming",
+        "options": [
+          "coming",
+          "going",
+          "leaving",
+          "arriving"
+        ]
+      }
+    },
+    {
+      "id": "do-make",
+      "title": "做：do / make",
+      "tip": "do 配任务和动作（做事、做 homework），make 配造出来的结果（做饭、做决定）。",
+      "items": [
+        {
+          "w": "do",
+          "z": "做（任务、工作、家务）",
+          "pat": "do homework / do the dishes",
+          "e": "I'll do the dishes.",
+          "ez": "我来洗碗。"
+        },
+        {
+          "w": "make",
+          "z": "做（造出具体东西或结果）",
+          "pat": "make a cake / make a decision",
+          "e": "She made a cake.",
+          "ez": "她做了个蛋糕。"
+        }
+      ],
+      "quiz": {
+        "stem": "I need to ___ a decision by Friday.",
+        "zh": "我周五前得做个决定。",
+        "answer": "make",
+        "options": [
+          "do",
+          "make",
+          "take",
+          "get"
+        ]
+      }
+    },
+    {
+      "id": "some-any",
+      "title": "一些：some / any",
+      "tip": "some 用于肯定句和想得到“是”的请求，any 用于疑问和否定。",
+      "items": [
+        {
+          "w": "some",
+          "z": "一些（肯定句；也用于期待对方答应的请求）",
+          "pat": "some water / some questions",
+          "e": "Would you like some tea?",
+          "ez": "要来点茶吗？"
+        },
+        {
+          "w": "any",
+          "z": "任何；一些（疑问句、否定句）",
+          "pat": "any questions / not any",
+          "e": "Do you have any questions?",
+          "ez": "你有什么问题吗？"
+        }
+      ],
+      "quiz": {
+        "stem": "Would you like ___ coffee?",
+        "zh": "要来点咖啡吗？",
+        "answer": "some",
+        "options": [
+          "some",
+          "any",
+          "a",
+          "many"
+        ]
+      }
+    },
+    {
+      "id": "few-little",
+      "title": "少：few / a few / little / a little",
+      "tip": "few 和 a few 配可数，little 和 a little 配不可数；有 a 就是“有一点”，没 a 就是“几乎没有”。",
+      "items": [
+        {
+          "w": "few",
+          "z": "几乎没有（可数，偏否定）",
+          "pat": "few friends",
+          "e": "Few people came.",
+          "ez": "几乎没人来。"
+        },
+        {
+          "w": "a few",
+          "z": "有几个（可数，偏肯定）",
+          "pat": "a few minutes",
+          "e": "I need a few minutes.",
+          "ez": "我需要几分钟。"
+        },
+        {
+          "w": "little",
+          "z": "几乎没有（不可数，偏否定）",
+          "pat": "little time",
+          "e": "There's little time left.",
+          "ez": "没剩多少时间了。"
+        },
+        {
+          "w": "a little",
+          "z": "有一点（不可数，偏肯定）",
+          "pat": "a little water",
+          "e": "A little water, please.",
+          "ez": "请给我一点水。"
+        }
+      ],
+      "quiz": {
+        "stem": "I have ___ money left, so I can't buy it.",
+        "zh": "我几乎没钱了，买不起。",
+        "answer": "little",
+        "options": [
+          "few",
+          "a few",
+          "little",
+          "a little"
+        ]
+      }
+    },
+    {
+      "id": "also-too-either",
+      "title": "也：also / too / either",
+      "tip": "also 偏书面放句中，too 放句末用于肯定，either 放句末用于否定。",
+      "items": [
+        {
+          "w": "also",
+          "z": "也（较正式，放动词前）",
+          "pat": "I also like it.",
+          "e": "She also works here.",
+          "ez": "她也在这儿工作。"
+        },
+        {
+          "w": "too",
+          "z": "也（口语，放句末，肯定句）",
+          "pat": "... , too.",
+          "e": "Me too.",
+          "ez": "我也是。"
+        },
+        {
+          "w": "either",
+          "z": "也（放句末，否定句）",
+          "pat": "not ... either",
+          "e": "I don't like it either.",
+          "ez": "我也不喜欢。"
+        }
+      ],
+      "quiz": {
+        "stem": "I don't have a car, and my brother doesn't ___.",
+        "zh": "我没车，我哥也没有。",
+        "answer": "either",
+        "options": [
+          "also",
+          "too",
+          "either",
+          "neither"
+        ]
+      }
+    },
+    {
+      "id": "hope-wish",
+      "title": "希望：hope / wish",
+      "tip": "hope 用于可能实现的事，wish 用于明知不可能或后悔的事。",
+      "items": [
+        {
+          "w": "hope",
+          "z": "希望（有可能实现）",
+          "pat": "hope to do / hope that",
+          "e": "I hope you can come.",
+          "ez": "希望你能来。"
+        },
+        {
+          "w": "wish",
+          "z": "但愿（多是虚拟、实现不了）",
+          "pat": "wish I were / wish I had",
+          "e": "I wish I could fly.",
+          "ez": "真希望我会飞。"
+        }
+      ],
+      "quiz": {
+        "stem": "I ___ I had studied harder.",
+        "zh": "真希望我当时学得更努力。",
+        "answer": "wish",
+        "options": [
+          "hope",
+          "wish",
+          "want",
+          "expect"
+        ]
+      }
+    },
+    {
+      "id": "remember-remind",
+      "title": "记：remember / remind",
+      "tip": "remember 是自己记得，remind 是让别人想起来。",
+      "items": [
+        {
+          "w": "remember",
+          "z": "记得（自己想起来）",
+          "pat": "remember to do（记得去做）",
+          "e": "Remember to lock the door.",
+          "ez": "记得锁门。"
+        },
+        {
+          "w": "remind",
+          "z": "提醒（让别人想起来）",
+          "pat": "remind sb to do / of sth",
+          "e": "Remind me to call her.",
+          "ez": "提醒我给她打电话。"
+        }
+      ],
+      "quiz": {
+        "stem": "Please ___ me to take my medicine.",
+        "zh": "请提醒我吃药。",
+        "answer": "remind",
+        "options": [
+          "remember",
+          "remind",
+          "recall",
+          "mention"
+        ]
+      }
+    },
+    {
+      "id": "learn-study",
+      "title": "学：learn / study",
+      "tip": "study 是过程（在学），learn 是结果（学会了）。",
+      "items": [
+        {
+          "w": "study",
+          "z": "学习（强调过程、用功）",
+          "pat": "study English / study for a test",
+          "e": "I study at night.",
+          "ez": "我晚上学习。"
+        },
+        {
+          "w": "learn",
+          "z": "学会（强调结果、掌握）",
+          "pat": "learn to do / learn sth",
+          "e": "I learned to swim at six.",
+          "ez": "我六岁学会了游泳。"
+        }
+      ],
+      "quiz": {
+        "stem": "I've been ___ English for three years.",
+        "zh": "我已经学了三年英语。",
+        "answer": "studying",
+        "options": [
+          "studying",
+          "learning",
+          "teaching",
+          "practicing"
+        ]
+      }
+    },
+    {
+      "id": "job-work",
+      "title": "工作：job / work",
+      "tip": "job 是可数的职位，work 是不可数的事或劳动。",
+      "items": [
+        {
+          "w": "job",
+          "z": "工作、职位（可数）",
+          "pat": "a job / find a job",
+          "e": "I found a new job.",
+          "ez": "我找到新工作了。"
+        },
+        {
+          "w": "work",
+          "z": "工作（不可数，也可指活儿）",
+          "pat": "go to work / a lot of work",
+          "e": "I have a lot of work today.",
+          "ez": "我今天有很多活儿。"
+        }
+      ],
+      "quiz": {
+        "stem": "She changed her ___ last month.",
+        "zh": "她上个月换了工作。",
+        "answer": "job",
+        "options": [
+          "job",
+          "work",
+          "career",
+          "task"
+        ]
+      }
+    },
+    {
+      "id": "home-house",
+      "title": "家：home / house",
+      "tip": "house 是那栋建筑，home 是有温度的“家”，所以 go home 不加 to。",
+      "items": [
+        {
+          "w": "house",
+          "z": "房子（建筑物）",
+          "pat": "a big house / at my house",
+          "e": "Nice house.",
+          "ez": "房子不错。"
+        },
+        {
+          "w": "home",
+          "z": "家（有感情色彩，副词用法不加 to）",
+          "pat": "go home / at home",
+          "e": "I'm going home.",
+          "ez": "我回家。"
+        }
+      ],
+      "quiz": {
+        "stem": "I'm going ___ now, see you tomorrow.",
+        "zh": "我回家了，明天见。",
+        "answer": "home",
+        "options": [
+          "home",
+          "to home",
+          "house",
+          "to house"
+        ]
+      }
+    },
+    {
+      "id": "travel-trip-journey",
+      "title": "旅行：travel / trip / journey",
+      "tip": "travel 是不可数的泛称，trip 是一次具体的行程，journey 强调路上那段。",
+      "items": [
+        {
+          "w": "travel",
+          "z": "旅行（不可数、泛指）",
+          "pat": "travel a lot / air travel",
+          "e": "I love to travel.",
+          "ez": "我喜欢旅行。"
+        },
+        {
+          "w": "trip",
+          "z": "一次行程（可数，有去有回）",
+          "pat": "a business trip / take a trip",
+          "e": "How was your trip?",
+          "ez": "你这次旅行怎么样？"
+        },
+        {
+          "w": "journey",
+          "z": "旅程（强调路途中，偏正式）",
+          "pat": "a long journey",
+          "e": "It's a long journey.",
+          "ez": "路挺远的。"
+        }
+      ],
+      "quiz": {
+        "stem": "How was your business ___ to Shanghai?",
+        "zh": "你去上海出差怎么样？",
+        "answer": "trip",
+        "options": [
+          "travel",
+          "trip",
+          "journey",
+          "tour"
+        ]
+      }
+    },
+    {
+      "id": "spend-cost-take-pay",
+      "title": "花费：spend / cost / take / pay",
+      "tip": "人 spend 钱和时间，物 cost 钱，事 take 时间，人 pay 给某人钱。",
+      "items": [
+        {
+          "w": "spend",
+          "z": "人花钱/时间，后面接 on 或 doing",
+          "pat": "sb spend money on sth",
+          "e": "I spent fifty dollars on it.",
+          "ez": "这个我花了五十美元。"
+        },
+        {
+          "w": "cost",
+          "z": "物花钱（主语是东西）",
+          "pat": "sth costs money",
+          "e": "It costs ten dollars.",
+          "ez": "这个十美元。"
+        },
+        {
+          "w": "take",
+          "z": "事花时间（主语是事）",
+          "pat": "It takes time to do",
+          "e": "It takes an hour.",
+          "ez": "要一个小时。"
+        },
+        {
+          "w": "pay",
+          "z": "人付钱给某人",
+          "pat": "pay sb / pay for sth",
+          "e": "I'll pay for the coffee.",
+          "ez": "咖啡我来付。"
+        }
+      ],
+      "quiz": {
+        "stem": "It ___ me two hours to get here.",
+        "zh": "我花了两个小时才到这儿。",
+        "answer": "took",
+        "options": [
+          "spent",
+          "cost",
+          "took",
+          "paid"
+        ]
+      }
+    },
+    {
+      "id": "wear-puton-dress",
+      "title": "穿：wear / put on / dress",
+      "tip": "wear 是穿着的状态，put on 是穿上去的动作，dress 是给人穿衣服。",
+      "items": [
+        {
+          "w": "wear",
+          "z": "穿着（状态）",
+          "pat": "wear a coat",
+          "e": "She wears glasses.",
+          "ez": "她戴眼镜。"
+        },
+        {
+          "w": "put on",
+          "z": "穿上（动作）",
+          "pat": "put on your coat",
+          "e": "Put on your coat.",
+          "ez": "把外套穿上。"
+        },
+        {
+          "w": "dress",
+          "z": "给……穿衣（宾语是人）",
+          "pat": "dress the baby / get dressed",
+          "e": "Get dressed quickly.",
+          "ez": "快点穿好衣服。"
+        }
+      ],
+      "quiz": {
+        "stem": "It's cold outside. ___ your coat.",
+        "zh": "外面冷，把外套穿上。",
+        "answer": "Put on",
+        "options": [
+          "Wear",
+          "Put on",
+          "Dress",
+          "Take off"
+        ]
+      }
+    },
+    {
+      "id": "receive-accept",
+      "title": "接：receive / accept",
+      "tip": "receive 是收到（客观发生），accept 是接受（主观同意）。",
+      "items": [
+        {
+          "w": "receive",
+          "z": "收到（不一定接受）",
+          "pat": "receive a letter",
+          "e": "I received your email.",
+          "ez": "我收到你的邮件了。"
+        },
+        {
+          "w": "accept",
+          "z": "接受（同意、认可）",
+          "pat": "accept an offer",
+          "e": "We accept credit cards.",
+          "ez": "我们接受刷卡。"
+        }
+      ],
+      "quiz": {
+        "stem": "We ___ credit cards here.",
+        "zh": "我们这里收信用卡。",
+        "answer": "accept",
+        "options": [
+          "receive",
+          "accept",
+          "take",
+          "get"
+        ]
+      }
+    },
+    {
+      "id": "lookfor-find-findout",
+      "title": "找：look for / find / find out",
+      "tip": "look for 是找的过程，find 是找到了，find out 是查清一个信息。",
+      "items": [
+        {
+          "w": "look for",
+          "z": "寻找（过程，还没找到）",
+          "pat": "look for sth",
+          "e": "I'm looking for my keys.",
+          "ez": "我在找钥匙。"
+        },
+        {
+          "w": "find",
+          "z": "找到（结果）",
+          "pat": "find sth",
+          "e": "I found them under the sofa.",
+          "ez": "我在沙发下找到了。"
+        },
+        {
+          "w": "find out",
+          "z": "查明、打听清楚（信息）",
+          "pat": "find out about sth",
+          "e": "Let me find out.",
+          "ez": "我去问清楚。"
+        }
+      ],
+      "quiz": {
+        "stem": "I'll ___ what time the train leaves.",
+        "zh": "我去查一下火车几点开。",
+        "answer": "find out",
+        "options": [
+          "look for",
+          "find",
+          "find out",
+          "search"
+        ]
+      }
+    },
+    {
+      "id": "arrive-getto-reach",
+      "title": "到达：arrive / get to / reach",
+      "tip": "arrive 后面大地方用 in、小地方用 at，绝不加 to；reach 后面直接跟地点。",
+      "items": [
+        {
+          "w": "arrive",
+          "z": "到达（arrive in/at，不加 to）",
+          "pat": "arrive at the station",
+          "e": "We arrived at nine.",
+          "ez": "我们九点到的。"
+        },
+        {
+          "w": "get to",
+          "z": "到达（口语，后面必须跟地点）",
+          "pat": "get to the hotel",
+          "e": "How do I get to the station?",
+          "ez": "去车站怎么走？"
+        },
+        {
+          "w": "reach",
+          "z": "到达（及物，直接跟地点）",
+          "pat": "reach the airport",
+          "e": "We reached the airport at six.",
+          "ez": "我们六点到了机场。"
+        }
+      ],
+      "quiz": {
+        "stem": "What time did you ___ home last night?",
+        "zh": "你昨晚几点到家的？",
+        "answer": "get",
+        "options": [
+          "arrive",
+          "arrive to",
+          "get",
+          "reach to"
+        ]
+      }
+    },
+    {
+      "id": "advice-advise",
+      "title": "建议：advice / advise",
+      "tip": "advice 是名词（不可数，不能说 an advice），advise 是动词。",
+      "items": [
+        {
+          "w": "advice",
+          "z": "建议（名词，不可数）",
+          "pat": "some advice / a piece of advice",
+          "e": "Thanks for the advice.",
+          "ez": "谢谢你的建议。"
+        },
+        {
+          "w": "advise",
+          "z": "建议（动词）",
+          "pat": "advise sb to do",
+          "e": "I advise you to rest.",
+          "ez": "我建议你休息。"
+        }
+      ],
+      "quiz": {
+        "stem": "He gave me some good ___.",
+        "zh": "他给了我一些好建议。",
+        "answer": "advice",
+        "options": [
+          "advice",
+          "advise",
+          "advices",
+          "advising"
+        ]
+      }
+    },
+    {
+      "id": "affect-effect",
+      "title": "影响：affect / effect",
+      "tip": "affect 是动词（A 影响 B），effect 是名词（have an effect on）。",
+      "items": [
+        {
+          "w": "affect",
+          "z": "影响（动词）",
+          "pat": "sth affects sb",
+          "e": "Weather affects my mood.",
+          "ez": "天气影响我的心情。"
+        },
+        {
+          "w": "effect",
+          "z": "影响、效果（名词）",
+          "pat": "have an effect on",
+          "e": "It had no effect.",
+          "ez": "没有效果。"
+        }
+      ],
+      "quiz": {
+        "stem": "Lack of sleep can ___ your memory.",
+        "zh": "睡眠不足会影响记忆力。",
+        "answer": "affect",
+        "options": [
+          "affect",
+          "effect",
+          "affects on",
+          "effect on"
+        ]
+      }
+    },
+    {
+      "id": "rise-raise",
+      "title": "升：rise / raise",
+      "tip": "rise 自己升（不及物），raise 把东西举起来（及物，必须有宾语）。",
+      "items": [
+        {
+          "w": "rise",
+          "z": "上升（自己升，无宾语）",
+          "pat": "prices rise / the sun rises",
+          "e": "Prices keep rising.",
+          "ez": "物价一直涨。"
+        },
+        {
+          "w": "raise",
+          "z": "举起、提高（有宾语）",
+          "pat": "raise your hand / raise prices",
+          "e": "Raise your hand.",
+          "ez": "举手。"
+        }
+      ],
+      "quiz": {
+        "stem": "If you have a question, ___ your hand.",
+        "zh": "有问题就举手。",
+        "answer": "raise",
+        "options": [
+          "rise",
+          "raise",
+          "arise",
+          "lift up"
+        ]
+      }
+    },
+    {
+      "id": "in-on-at-time",
+      "title": "时间介词：in / on / at",
+      "tip": "at 配具体时刻，on 配具体某天，in 配月份、年份和较长时段。",
+      "items": [
+        {
+          "w": "at",
+          "z": "在（几点、此刻）",
+          "pat": "at six / at night",
+          "e": "See you at six.",
+          "ez": "六点见。"
+        },
+        {
+          "w": "on",
+          "z": "在（具体某一天）",
+          "pat": "on Monday / on May 1st",
+          "e": "See you on Monday.",
+          "ez": "周一见。"
+        },
+        {
+          "w": "in",
+          "z": "在（月份、年份、季节、较长时段）",
+          "pat": "in May / in 2026 / in the morning",
+          "e": "I was born in May.",
+          "ez": "我五月出生。"
+        }
+      ],
+      "quiz": {
+        "stem": "The meeting is ___ Friday morning.",
+        "zh": "会议在周五上午。",
+        "answer": "on",
+        "options": [
+          "in",
+          "on",
+          "at",
+          "by"
+        ]
+      }
+    },
+    {
+      "id": "since-for",
+      "title": "自从：since / for",
+      "tip": "since 接时间点（从那时起），for 接时间段（持续多久）。",
+      "items": [
+        {
+          "w": "since",
+          "z": "自从（后面跟时间点）",
+          "pat": "since 2020 / since Monday",
+          "e": "I've lived here since 2020.",
+          "ez": "我从 2020 年就住这儿了。"
+        },
+        {
+          "w": "for",
+          "z": "持续（后面跟时间段）",
+          "pat": "for three years",
+          "e": "I've lived here for three years.",
+          "ez": "我在这儿住了三年。"
+        }
+      ],
+      "quiz": {
+        "stem": "I've known her ___ ten years.",
+        "zh": "我认识她十年了。",
+        "answer": "for",
+        "options": [
+          "since",
+          "for",
+          "from",
+          "in"
+        ]
+      }
+    },
+    {
+      "id": "across-through-over",
+      "title": "穿过：across / through / over",
+      "tip": "across 从表面横过，through 从内部穿过，over 从上方越过。",
+      "items": [
+        {
+          "w": "across",
+          "z": "横过（表面）",
+          "pat": "walk across the street",
+          "e": "Walk across the street.",
+          "ez": "穿过马路。"
+        },
+        {
+          "w": "through",
+          "z": "穿过（内部）",
+          "pat": "go through the tunnel",
+          "e": "The train went through a tunnel.",
+          "ez": "火车穿过隧道。"
+        },
+        {
+          "w": "over",
+          "z": "越过（上方）",
+          "pat": "jump over the wall",
+          "e": "Jump over the wall.",
+          "ez": "跳过那堵墙。"
+        }
+      ],
+      "quiz": {
+        "stem": "We walked ___ the forest.",
+        "zh": "我们穿过了森林。",
+        "answer": "through",
+        "options": [
+          "across",
+          "through",
+          "over",
+          "along"
+        ]
+      }
+    },
+    {
+      "id": "so-such",
+      "title": "如此：so / such",
+      "tip": "so 修饰形容词或副词，such 修饰名词短语；有 many/much 时用 so。",
+      "items": [
+        {
+          "w": "so",
+          "z": "如此（+ 形容词/副词）",
+          "pat": "so hot / so many people",
+          "e": "It's so hot.",
+          "ez": "太热了。"
+        },
+        {
+          "w": "such",
+          "z": "如此（+ 名词短语）",
+          "pat": "such a nice day",
+          "e": "Such a nice day!",
+          "ez": "天气真好！"
+        }
+      ],
+      "quiz": {
+        "stem": "It was ___ a good movie that I watched it twice.",
+        "zh": "电影太好了，我看了两遍。",
+        "answer": "such",
+        "options": [
+          "so",
+          "such",
+          "very",
+          "too"
+        ]
+      }
+    },
+    {
+      "id": "another-other-others",
+      "title": "其他：another / other / others",
+      "tip": "another = an + other，后面跟单数；other 后面跟名词；others 自己当名词用。",
+      "items": [
+        {
+          "w": "another",
+          "z": "另一个（+ 单数名词）",
+          "pat": "another cup / another one",
+          "e": "Another coffee, please.",
+          "ez": "再来一杯咖啡。"
+        },
+        {
+          "w": "other",
+          "z": "其他的（+ 复数或不可数名词）",
+          "pat": "other people",
+          "e": "Other people think so too.",
+          "ez": "别人也这么想。"
+        },
+        {
+          "w": "others",
+          "z": "其他人/物（自己作名词，不加名词）",
+          "pat": "some ... others ...",
+          "e": "Some left, others stayed.",
+          "ez": "有的走了，有的留下。"
+        }
+      ],
+      "quiz": {
+        "stem": "I don't like this one. Show me ___ one.",
+        "zh": "我不喜欢这个，给我看另一个。",
+        "answer": "another",
+        "options": [
+          "another",
+          "other",
+          "others",
+          "the other"
+        ]
+      }
+    },
+    {
+      "id": "turn-phrasal",
+      "title": "开关调：turn on / off / up / down",
+      "tip": "on 开、off 关、up 调大、down 调小；代词要放中间（turn it on）。",
+      "items": [
+        {
+          "w": "turn on",
+          "z": "打开（电器）",
+          "pat": "turn on the light / turn it on",
+          "e": "Turn on the light.",
+          "ez": "把灯打开。"
+        },
+        {
+          "w": "turn off",
+          "z": "关掉（电器）",
+          "pat": "turn off the TV",
+          "e": "Turn off the TV.",
+          "ez": "把电视关了。"
+        },
+        {
+          "w": "turn up",
+          "z": "调大（音量）",
+          "pat": "turn up the volume",
+          "e": "Could you turn it up?",
+          "ez": "能调大点声吗？"
+        },
+        {
+          "w": "turn down",
+          "z": "调小；拒绝",
+          "pat": "turn down the music",
+          "e": "Turn it down, please.",
+          "ez": "请调小一点。"
+        }
+      ],
+      "quiz": {
+        "stem": "The music is too loud. Could you turn it ___?",
+        "zh": "音乐太吵了，能调小一点吗？",
+        "answer": "down",
+        "options": [
+          "on",
+          "off",
+          "up",
+          "down"
+        ]
+      }
+    },
+    {
+      "id": "giveup-givein",
+      "title": "放弃：give up / give in",
+      "tip": "give up 是放弃这件事，give in 是被说服、让步。",
+      "items": [
+        {
+          "w": "give up",
+          "z": "放弃（不再做）",
+          "pat": "give up smoking",
+          "e": "Never give up.",
+          "ez": "永不放弃。"
+        },
+        {
+          "w": "give in",
+          "z": "让步、屈服（被说服）",
+          "pat": "give in to sb",
+          "e": "Don't give in to him.",
+          "ez": "别对他让步。"
+        }
+      ],
+      "quiz": {
+        "stem": "He finally ___ and bought the toy for his son.",
+        "zh": "他最后让步，给儿子买了那个玩具。",
+        "answer": "gave in",
+        "options": [
+          "gave up",
+          "gave in",
+          "gave out",
+          "gave away"
+        ]
+      }
+    },
+    {
+      "id": "usedto-beusedto",
+      "title": "过去常常 vs 习惯于",
+      "tip": "used to do 是过去常做（现在不做了），be used to doing 是习惯了某事。",
+      "items": [
+        {
+          "w": "used to",
+          "z": "过去常常（现在不这样了）",
+          "pat": "used to do sth",
+          "e": "I used to smoke.",
+          "ez": "我以前抽烟。"
+        },
+        {
+          "w": "be used to",
+          "z": "习惯于（to 是介词，后面跟 doing）",
+          "pat": "be used to doing sth",
+          "e": "I'm used to getting up early.",
+          "ez": "我习惯早起。"
+        }
+      ],
+      "quiz": {
+        "stem": "I'm still not ___ driving on the left.",
+        "zh": "我还是不习惯靠左开车。",
+        "answer": "used to",
+        "options": [
+          "used to",
+          "use to",
+          "using to",
+          "used for"
+        ]
+      }
+    },
+    {
+      "id": "let-make-have",
+      "title": "使役：let / make / have",
+      "tip": "let 允许，make 强制，have 安排或请人做；后面都跟动词原形。",
+      "items": [
+        {
+          "w": "let",
+          "z": "让（允许）",
+          "pat": "let sb do",
+          "e": "Let me try.",
+          "ez": "让我试试。"
+        },
+        {
+          "w": "make",
+          "z": "使（强制或造成）",
+          "pat": "make sb do",
+          "e": "He made me wait.",
+          "ez": "他让我等着。"
+        },
+        {
+          "w": "have",
+          "z": "让（安排某人做事）",
+          "pat": "have sb do / have sth done",
+          "e": "I'll have him call you.",
+          "ez": "我让他打给你。"
+        }
+      ],
+      "quiz": {
+        "stem": "My boss ___ me work overtime yesterday.",
+        "zh": "昨天老板让我加班。",
+        "answer": "made",
+        "options": [
+          "let",
+          "made",
+          "had",
+          "allowed"
+        ]
+      }
+    },
+    {
+      "id": "loud-aloud-loudly",
+      "title": "大声：loud / aloud / loudly",
+      "tip": "loud 是形容词或口语副词，aloud 是“出声地”（不是在心里），loudly 是吵闹地。",
+      "items": [
+        {
+          "w": "loud",
+          "z": "响亮的（形容词；口语也可作副词）",
+          "pat": "a loud voice / speak loud",
+          "e": "The music is too loud.",
+          "ez": "音乐太吵了。"
+        },
+        {
+          "w": "aloud",
+          "z": "出声地（朗读）",
+          "pat": "read aloud",
+          "e": "Read the text aloud.",
+          "ez": "把课文朗读出来。"
+        },
+        {
+          "w": "loudly",
+          "z": "大声地（常含吵闹之意）",
+          "pat": "talk loudly",
+          "e": "Don't talk so loudly.",
+          "ez": "别这么大声说话。"
+        }
+      ],
+      "quiz": {
+        "stem": "Could you speak a bit ___? I can't hear you.",
+        "zh": "能大声一点吗？我听不见。",
+        "answer": "louder",
+        "options": [
+          "loud",
+          "louder",
+          "aloud",
+          "loudly"
+        ]
+      }
+    },
+    {
+      "id": "wait-expect",
+      "title": "等与期待：wait / expect",
+      "tip": "wait 是干等着（要加 for），expect 是心里预计会发生。",
+      "items": [
+        {
+          "w": "wait",
+          "z": "等（要加 for 再接对象）",
+          "pat": "wait for sb/sth",
+          "e": "I'm waiting for the bus.",
+          "ez": "我在等公交。"
+        },
+        {
+          "w": "expect",
+          "z": "预计、期待（心里认为会发生）",
+          "pat": "expect to do / expect sb",
+          "e": "I expect it to rain.",
+          "ez": "我预计会下雨。"
+        }
+      ],
+      "quiz": {
+        "stem": "I'm ___ for a friend. She'll be here soon.",
+        "zh": "我在等一个朋友，她快到了。",
+        "answer": "waiting",
+        "options": [
+          "waiting",
+          "expecting",
+          "waiting for",
+          "hoping"
+        ]
+      }
+    }
+  ]
+}

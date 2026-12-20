@@ -1,0 +1,159 @@
+<UserControl x:Class="SentenceGym.Views.WaterBackdropView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             IsHitTestVisible="False"
+             Focusable="False"
+             ClipToBounds="True">
+    <!-- 静态的水玻璃底：没有 timer、没有 BlurEffect，只靠多层半透明渐变撑出水感。 -->
+    <Grid x:Name="Root" ClipToBounds="True">
+        <Grid.Background>
+            <RadialGradientBrush Center="0.30,0.12" GradientOrigin="0.30,0.12"
+                                 RadiusX="1.28" RadiusY="1.18">
+                <GradientStop Color="#FAFFFE" Offset="0" />
+                <GradientStop Color="#DDF5F1" Offset="0.23" />
+                <GradientStop Color="#B2E2E6" Offset="0.56" />
+                <GradientStop Color="#7FC0CF" Offset="1" />
+            </RadialGradientBrush>
+        </Grid.Background>
+
+        <!-- 下层水：几团很淡的深水色，用径向渐变把边缘化开，不占 GPU -->
+        <Canvas ClipToBounds="True">
+            <Ellipse Canvas.Left="-180" Canvas.Top="-190" Width="980" Height="760">
+                <Ellipse.Fill>
+                    <RadialGradientBrush Center="0.45,0.40" GradientOrigin="0.45,0.40"
+                                         RadiusX="0.62" RadiusY="0.62">
+                        <GradientStop Color="#854A9EAD" Offset="0" />
+                        <GradientStop Color="#4A3F8C9C" Offset="0.46" />
+                        <GradientStop Color="#004A9EAD" Offset="1" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+
+            <Ellipse Canvas.Left="720" Canvas.Top="-180" Width="900" Height="700">
+                <Ellipse.Fill>
+                    <RadialGradientBrush Center="0.44,0.46" GradientOrigin="0.44,0.46"
+                                         RadiusX="0.60" RadiusY="0.60">
+                        <GradientStop Color="#7A4C7FB8" Offset="0" />
+                        <GradientStop Color="#3D416FA8" Offset="0.48" />
+                        <GradientStop Color="#004C7FB8" Offset="1" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+
+            <Ellipse Canvas.Left="-150" Canvas.Top="390" Width="920" Height="600">
+                <Ellipse.Fill>
+                    <RadialGradientBrush Center="0.46,0.42" GradientOrigin="0.46,0.42"
+                                         RadiusX="0.60" RadiusY="0.58">
+                        <GradientStop Color="#6E3F9C8E" Offset="0" />
+                        <GradientStop Color="#38368C82" Offset="0.46" />
+                        <GradientStop Color="#003F9C8E" Offset="1" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+
+            <Ellipse Canvas.Left="780" Canvas.Top="430" Width="760" Height="520">
+                <Ellipse.Fill>
+                    <RadialGradientBrush Center="0.46,0.44" GradientOrigin="0.46,0.44"
+                                         RadiusX="0.62" RadiusY="0.58">
+                        <GradientStop Color="#66F0B09C" Offset="0" />
+                        <GradientStop Color="#33E2A18F" Offset="0.46" />
+                        <GradientStop Color="#00F0B09C" Offset="1" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+
+            <Ellipse Canvas.Left="300" Canvas.Top="40" Width="760" Height="470">
+                <Ellipse.Fill>
+                    <RadialGradientBrush Center="0.48,0.44" GradientOrigin="0.48,0.44"
+                                         RadiusX="0.64" RadiusY="0.62">
+                        <GradientStop Color="#52FFE2A8" Offset="0" />
+                        <GradientStop Color="#24FFE7B8" Offset="0.50" />
+                        <GradientStop Color="#00FFE2A8" Offset="1" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+        </Canvas>
+
+        <!-- 水里折出的光：只留几条很轻的白色曲线，位置固定，不闪 -->
+        <Canvas ClipToBounds="True">
+            <Path Data="M -180,190 C 90,60 260,300 440,150 C 610,10 760,260 960,120 C 1120,0 1290,220 1560,95"
+                  Stroke="#26FFFFFF" StrokeThickness="22" StrokeLineJoin="Round" />
+            <Path Data="M -160,640 C 70,505 250,720 450,565 C 620,410 800,690 1000,520 C 1140,360 1320,590 1570,470"
+                  Stroke="#1FFFFFFF" StrokeThickness="28" StrokeLineJoin="Round" />
+            <Path Data="M -60,445 C 160,410 330,505 510,455 C 670,410 830,495 1020,445 C 1180,400 1370,470 1560,425"
+                  Stroke="#52FFFFFF" StrokeThickness="3.5" StrokeLineJoin="Round" />
+            <Path Data="M 1180,-60 C 1140,130 1260,260 1205,430 C 1160,590 1270,730 1200,960"
+                  Stroke="#20FFFFFF" StrokeThickness="16" StrokeLineJoin="Round" />
+        </Canvas>
+
+        <!-- 上层水膜：像一层装在气球里的透明水，几团高光、几颗小气泡 -->
+        <Canvas ClipToBounds="True">
+            <Ellipse Canvas.Left="900" Canvas.Top="-70" Width="430" Height="330" RenderTransformOrigin="0.5,0.5">
+                <Ellipse.RenderTransform>
+                    <RotateTransform Angle="-10" />
+                </Ellipse.RenderTransform>
+                <Ellipse.Fill>
+                    <RadialGradientBrush Center="0.40,0.36" GradientOrigin="0.40,0.36"
+                                         RadiusX="0.66" RadiusY="0.66">
+                        <GradientStop Color="#2AFFFFFF" Offset="0" />
+                        <GradientStop Color="#12FFFFFF" Offset="0.55" />
+                        <GradientStop Color="#00FFFFFF" Offset="1" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+                <Ellipse.Stroke>
+                    <SolidColorBrush Color="#20FFFFFF" />
+                </Ellipse.Stroke>
+                <Ellipse.StrokeThickness>1.2</Ellipse.StrokeThickness>
+            </Ellipse>
+
+            <Ellipse Canvas.Left="-120" Canvas.Top="170" Width="560" Height="370" RenderTransformOrigin="0.5,0.5">
+                <Ellipse.RenderTransform>
+                    <RotateTransform Angle="8" />
+                </Ellipse.RenderTransform>
+                <Ellipse.Fill>
+                    <RadialGradientBrush Center="0.46,0.38" GradientOrigin="0.46,0.38"
+                                         RadiusX="0.66" RadiusY="0.64">
+                        <GradientStop Color="#1EFFFFFF" Offset="0" />
+                        <GradientStop Color="#0AFFFFFF" Offset="0.58" />
+                        <GradientStop Color="#00FFFFFF" Offset="1" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+                <Ellipse.Stroke>
+                    <SolidColorBrush Color="#18FFFFFF" />
+                </Ellipse.Stroke>
+                <Ellipse.StrokeThickness>1.0</Ellipse.StrokeThickness>
+            </Ellipse>
+
+            <Ellipse Canvas.Left="720" Canvas.Top="560" Width="620" Height="360">
+                <Ellipse.Fill>
+                    <RadialGradientBrush Center="0.48,0.42" GradientOrigin="0.48,0.42"
+                                         RadiusX="0.64" RadiusY="0.62">
+                        <GradientStop Color="#14FFFFFF" Offset="0" />
+                        <GradientStop Color="#06FFFFFF" Offset="0.62" />
+                        <GradientStop Color="#00FFFFFF" Offset="1" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+
+            <!-- 气泡：小、淡、只在右上角露出一两颗 -->
+            <Ellipse Canvas.Left="1290" Canvas.Top="155" Width="34" Height="34"
+                     Fill="#10FFFFFF" Stroke="#38FFFFFF" StrokeThickness="1" />
+            <Ellipse Canvas.Left="1360" Canvas.Top="210" Width="18" Height="18"
+                     Fill="#08FFFFFF" Stroke="#30FFFFFF" StrokeThickness="0.9" />
+            <Ellipse Canvas.Left="1240" Canvas.Top="245" Width="12" Height="12"
+                     Fill="#08FFFFFF" Stroke="#2CFFFFFF" StrokeThickness="0.8" />
+        </Canvas>
+
+        <!-- 最后压一层极淡的玻璃反光，让整个底看起来有厚度 -->
+        <Border IsHitTestVisible="False">
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="0.8,1">
+                    <GradientStop Color="#12FFFFFF" Offset="0" />
+                    <GradientStop Color="#03FFFFFF" Offset="0.32" />
+                    <GradientStop Color="#0AFFFFFF" Offset="0.72" />
+                    <GradientStop Color="#02FFFFFF" Offset="1" />
+                </LinearGradientBrush>
+            </Border.Background>
+        </Border>
+    </Grid>
+</UserControl>

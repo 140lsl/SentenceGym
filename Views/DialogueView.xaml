@@ -1,0 +1,131 @@
+<UserControl x:Class="SentenceGym.DialogueView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="Transparent" Focusable="True"
+             PreviewKeyDown="Root_PreviewKeyDown">
+    <UserControl.Resources>
+        <Style x:Key="BubbleLeft" TargetType="Border">
+            <Setter Property="Background" Value="{DynamicResource CardBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource SoftBorderBrush}" />
+            <Setter Property="BorderThickness" Value="1.5" />
+            <Setter Property="CornerRadius" Value="4,14,14,14" />
+            <Setter Property="Padding" Value="16,11" />
+            <Setter Property="MaxWidth" Value="640" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="Margin" Value="0,0,0,10" />
+        </Style>
+        <Style x:Key="BubbleRight" TargetType="Border">
+            <Setter Property="Background" Value="{DynamicResource LimeFillBrush}" />
+            <Setter Property="BorderBrush" Value="{DynamicResource OutlineBrush}" />
+            <Setter Property="BorderThickness" Value="1.5" />
+            <Setter Property="CornerRadius" Value="14,4,14,14" />
+            <Setter Property="Padding" Value="16,11" />
+            <Setter Property="MaxWidth" Value="640" />
+            <Setter Property="HorizontalAlignment" Value="Right" />
+            <Setter Property="Margin" Value="0,0,0,10" />
+        </Style>
+    </UserControl.Resources>
+
+    <Grid Margin="0,16,0,6" MaxWidth="1120">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <!-- 顶栏 -->
+        <Grid Grid.Row="0" Margin="6,0,6,12">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+
+            <StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <Border Background="{DynamicResource SkyFillBrush}" CornerRadius="6" Padding="9,3">
+                        <TextBlock Text="三轮对话" FontSize="11" FontWeight="Bold"
+                                   Foreground="{DynamicResource OnAccentBrush}" />
+                    </Border>
+                    <TextBlock x:Name="SceneText" Text="场景" FontSize="19" FontWeight="Bold"
+                               Margin="10,0,0,0" VerticalAlignment="Center" />
+                </StackPanel>
+                <TextBlock x:Name="SceneHintText" Text="对方先说，你接一句；三问三答，走完一段完整对话。"
+                           Style="{StaticResource Caption}" Margin="0,5,0,0" />
+            </StackPanel>
+
+            <StackPanel x:Name="DotsPanel" Grid.Column="1" Orientation="Horizontal"
+                        VerticalAlignment="Center" Margin="16,0" />
+
+            <Button Grid.Column="2" Content="退出  Esc" Style="{StaticResource SmallGhostButton}"
+                    VerticalAlignment="Center" Click="Exit_Click" />
+        </Grid>
+
+        <!-- 对话区 -->
+        <Border Grid.Row="1" Background="{DynamicResource SurfaceWarmBrush}"
+                BorderBrush="{DynamicResource SoftBorderBrush}" BorderThickness="1"
+                CornerRadius="16" Padding="24,18">
+            <ScrollViewer x:Name="ChatScroll" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                <StackPanel x:Name="ChatPanel" />
+            </ScrollViewer>
+        </Border>
+
+        <!-- 输入区：只在你这一轮出现 -->
+        <Border x:Name="Composer" Grid.Row="2" Margin="0,12,0,0"
+                Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource InkBrush}"
+                BorderThickness="2" CornerRadius="14" Padding="18,14">
+            <StackPanel>
+                <Grid>
+                    <TextBlock x:Name="ComposerPrompt" Text="" FontSize="15" FontWeight="SemiBold"
+                               TextWrapping="Wrap" Foreground="{DynamicResource InkBrush}" />
+                    <TextBlock x:Name="RoundText" Text="第 1 / 3 轮" FontSize="11.5" FontWeight="Bold"
+                               HorizontalAlignment="Right" VerticalAlignment="Top"
+                               Foreground="{DynamicResource MutedBrush}" />
+                </Grid>
+                <Grid Margin="0,10,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <TextBox x:Name="AnswerBox" Height="46" FontSize="19" Padding="12,8"
+                             BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="0,0,0,2.5"
+                             Background="Transparent" VerticalContentAlignment="Center"
+                             KeyDown="AnswerBox_KeyDown" />
+                    <Button Grid.Column="1" x:Name="ListenMineButton" Content="听我的" Style="{StaticResource SmallGhostButton}"
+                            Margin="10,0,0,0" Click="ListenMine_Click" />
+                    <Button Grid.Column="2" x:Name="SubmitButton" Content="发送  Enter" Click="Submit_Click"
+                            MinWidth="110" Margin="10,0,0,0" />
+                </Grid>
+                <TextBlock x:Name="ComposerHint" Text="想到什么写什么，意思对就算过；Enter 发送"
+                           FontSize="11.5" Foreground="{DynamicResource MutedBrush}" Margin="0,8,0,0" />
+            </StackPanel>
+        </Border>
+
+        <!-- 收尾 -->
+        <Border x:Name="FinishPanel" Grid.Row="2" Margin="0,12,0,0" Visibility="Collapsed"
+                Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource InkBrush}"
+                BorderThickness="2" CornerRadius="14" Padding="20,16">
+            <Grid>
+                <StackPanel>
+                    <TextBlock x:Name="FinishTitle" Text="这一段走完了" FontSize="17" FontWeight="Bold" />
+                    <TextBlock x:Name="FinishStats" Text="" FontSize="12.5"
+                               Foreground="{DynamicResource MutedBrush}" Margin="0,5,0,0" />
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                    <Button x:Name="ReplayButton" Content="整段连读" Style="{StaticResource GhostButton}"
+                            MinWidth="120" Click="Replay_Click" />
+                    <Button x:Name="NextButton" Content="换一段  Enter" MinWidth="130" Margin="10,0,0,0"
+                            Click="Next_Click" />
+                    <Button x:Name="FinishExitButton" Content="退出" Style="{StaticResource SmallGhostButton}"
+                            Margin="10,0,0,0" Click="Exit_Click" />
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <TextBlock Grid.Row="3" x:Name="FooterHint" Margin="6,10,6,0"
+                   Text="对方的话点 🔊 可以重听；你自己的句子提交后也能再听一遍。"
+                   FontSize="11.5" Foreground="{DynamicResource MutedBrush}" />
+    </Grid>
+</UserControl>

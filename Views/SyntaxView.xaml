@@ -1,0 +1,199 @@
+<UserControl x:Class="SentenceGym.Views.SyntaxView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             FontFamily="Microsoft YaHei UI" FontSize="13"
+             Foreground="{DynamicResource InkBrush}">
+
+    <UserControl.Resources>
+        <Style x:Key="TokenCardButton" TargetType="Button">
+            <Setter Property="Background" Value="{DynamicResource CardBrush}" />
+            <Setter Property="BorderThickness" Value="2" />
+            <Setter Property="Padding" Value="12,8" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="HorizontalContentAlignment" Value="Left" />
+            <Setter Property="VerticalContentAlignment" Value="Top" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="10"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                              VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </UserControl.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+        <StackPanel Margin="0,0,6,0">
+
+            <!-- 输入区 -->
+            <Border Style="{StaticResource CardFlat}" Padding="22,20">
+                <StackPanel>
+                    <TextBlock Text="输入一句英文" Style="{StaticResource SectionTitle}" />
+                    <TextBlock Text="先查词典，再按规则切槽位，最后判定主谓宾 / 主系表。全部在本机完成。"
+                               Style="{StaticResource Caption}" Margin="0,4,0,12" />
+
+                    <TextBox x:Name="InputBox" MinHeight="64" MaxHeight="120"
+                             TextWrapping="Wrap" AcceptsReturn="True" VerticalScrollBarVisibility="Auto"
+                             FontSize="15" Padding="12,10"
+                             Background="{DynamicResource PaperBrush}"
+                             BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2"
+                             Foreground="{DynamicResource InkBrush}"
+                             Text="The old man was very tired after the long trip." />
+
+                    <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
+                        <Button Content="分析成分" Click="Analyze_Click"
+                                Style="{StaticResource ChunkyButton}" MinWidth="128" />
+                        <Button x:Name="ScopeButton" Content="范围：骨干" Click="Scope_Click"
+                                Style="{StaticResource SmallGhostButton}" MinWidth="110" Margin="10,0,0,0" />
+                        <Button x:Name="BtnDeepParse" Content="深度解析（依存句法）" Click="DeepParse_Click"
+                                Style="{StaticResource SmallGhostButton}" Margin="8,0,0,0" />
+                        <Button Content="换个例句" Click="Sample_Click"
+                                Style="{StaticResource SmallGhostButton}" Margin="8,0,0,0" />
+                        <Button Content="导入词典 / 规则" Click="Import_Click"
+                                Style="{StaticResource SmallGhostButton}" Margin="8,0,0,0" />
+                        <Button Content="打开数据目录" Click="OpenFolder_Click"
+                                Style="{StaticResource SmallGhostButton}" Margin="8,0,0,0" />
+                    </StackPanel>
+
+                    <TextBlock x:Name="DeepHint" Style="{StaticResource Caption}" Margin="0,8,0,0"
+                               TextWrapping="Wrap" />
+
+                    <TextBlock x:Name="SourceText" Style="{StaticResource Caption}" Margin="0,10,0,0"
+                               TextWrapping="Wrap" />
+                </StackPanel>
+            </Border>
+
+            <!-- 结论卡 -->
+            <Border x:Name="ResultCard" Style="{StaticResource CardFlat}"
+                    Background="{DynamicResource SidebarBrush}" Padding="24,20" Margin="0,16,0,0"
+                    Visibility="Collapsed">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel>
+                        <TextBlock Text="句型判定" FontSize="11" Foreground="#8C887F" />
+                        <TextBlock x:Name="StructureText" Text="—" FontSize="26" FontWeight="Bold"
+                                   Foreground="{DynamicResource LimeBrush}" Margin="0,4,0,0" />
+                        <TextBlock x:Name="StructureNoteText" Text="" FontSize="12" Foreground="#C9C4B9"
+                                   TextWrapping="Wrap" Margin="0,8,18,0" MaxWidth="720" />
+                        <WrapPanel x:Name="RuleSkeletonStrip" Margin="0,10,0,0" MaxWidth="780"
+                                   HorizontalAlignment="Left" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Right">
+                        <TextBlock x:Name="ConfidenceText" Text="—" FontSize="34" FontWeight="Bold"
+                                   Foreground="White" HorizontalAlignment="Right" />
+                        <TextBlock Text="置信度" FontSize="10.5" Foreground="#8C887F"
+                                   HorizontalAlignment="Right" Margin="0,2,0,0" />
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- 依存句法解析结果 -->
+            <StackPanel x:Name="ParserSection" Margin="0,16,0,0" Visibility="Collapsed">
+                <Border Style="{StaticResource CardFlat}" Background="{DynamicResource SidebarBrush}"
+                        Padding="24,20">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel>
+                            <TextBlock Text="依存句法判定" FontSize="11" Foreground="#8C887F" />
+                            <TextBlock x:Name="ParserStructure" Text="—" FontSize="26" FontWeight="Bold"
+                                       Foreground="{DynamicResource LimeBrush}" Margin="0,4,0,0" />
+                            <TextBlock x:Name="ParserMeta" Text="" FontSize="12" Foreground="#C9C4B9"
+                                       TextWrapping="Wrap" Margin="0,8,18,0" MaxWidth="760" />
+                            <WrapPanel x:Name="ParserSkeletonStrip" Margin="0,10,0,0" MaxWidth="800"
+                                       HorizontalAlignment="Left" />
+                        </StackPanel>
+                        <TextBlock x:Name="ParserMs" Grid.Column="1" Text="" FontSize="12"
+                                   Foreground="#8C887F" VerticalAlignment="Center" HorizontalAlignment="Right" />
+                    </Grid>
+                </Border>
+
+                <StackPanel x:Name="ParserWordsBlock">
+                    <TextBlock Text="词与成分" Style="{StaticResource SectionTitle}" Margin="0,18,0,4" />
+                    <TextBlock x:Name="ParserHint" Style="{StaticResource Caption}" Margin="0,0,0,10"
+                               TextWrapping="Wrap" />
+                    <TextBlock x:Name="ParserNotes" Style="{StaticResource Caption}" Margin="0,0,0,10"
+                               TextWrapping="Wrap" Foreground="{DynamicResource CoralBrush}"
+                               Visibility="Collapsed" />
+                    <WrapPanel x:Name="ParserStrip" />
+                </StackPanel>
+
+                <StackPanel x:Name="ParserClausesBlock">
+                    <TextBlock Text="从句与补语" Style="{StaticResource SectionTitle}" Margin="0,18,0,8" />
+                    <Border Style="{StaticResource CardFlat}" Padding="18,14">
+                        <StackPanel x:Name="ParserClauseList" />
+                    </Border>
+                </StackPanel>
+            </StackPanel>
+
+            <!-- 分句结构 -->
+            <StackPanel x:Name="ClauseSection" Margin="0,18,0,0" Visibility="Collapsed">
+                <TextBlock Text="分句结构" Style="{StaticResource SectionTitle}" Margin="0,0,0,8" />
+                <Border Style="{StaticResource CardFlat}" Padding="16,14">
+                    <StackPanel x:Name="ClauseList" />
+                </Border>
+            </StackPanel>
+
+            <!-- 分词条 -->
+            <StackPanel x:Name="TokenSection" Margin="0,20,0,0" Visibility="Collapsed">
+                <TextBlock Text="整句视图 · 每个词一个泡泡" Style="{StaticResource SectionTitle}" />
+                <TextBlock x:Name="TokenHint" Style="{StaticResource Caption}" Margin="0,4,0,10" />
+                <WrapPanel x:Name="BubbleStrip" Margin="0,0,0,4" />
+                <StackPanel x:Name="BubbleClauses" />
+                <TextBlock Text="逐词卡片" Style="{StaticResource SectionTitle}" Margin="0,18,0,0" />
+                <WrapPanel x:Name="TokenStrip" Margin="0,8,0,0" />
+            </StackPanel>
+
+            <!-- 逐词明细 -->
+            <StackPanel x:Name="DetailSection" Margin="0,20,0,0" Visibility="Collapsed">
+                <TextBlock Text="逐词明细" Style="{StaticResource SectionTitle}" Margin="0,0,0,8" />
+                <Border Style="{StaticResource CardFlat}" Padding="0">
+                    <StackPanel x:Name="DetailList" />
+                </Border>
+            </StackPanel>
+
+            <!-- 规则 -->
+            <StackPanel x:Name="RuleSection" Margin="0,20,0,0" Visibility="Collapsed">
+                <TextBlock Text="触发的规则" Style="{StaticResource SectionTitle}" Margin="0,0,0,8" />
+                <Border Style="{StaticResource CardFlat}" Padding="18,14">
+                    <StackPanel x:Name="RuleList" />
+                </Border>
+            </StackPanel>
+
+            <!-- 待确认问题 -->
+            <StackPanel x:Name="IssueSection" Margin="0,20,0,20" Visibility="Collapsed">
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="待补充的部分" Style="{StaticResource SectionTitle}" />
+                    <TextBlock x:Name="IssueCountText" Style="{StaticResource Caption}"
+                               Margin="10,6,0,0" Text="" />
+                </StackPanel>
+                <Border Style="{StaticResource CardFlat}" Padding="18,14" Margin="0,8,0,0">
+                    <StackPanel>
+                        <StackPanel x:Name="IssueList" />
+                        <StackPanel Orientation="Horizontal" Margin="0,12,0,0">
+                            <Button Content="导出词典模板（JSON）" Click="ExportTemplate_Click"
+                                    Style="{StaticResource SmallGhostButton}" />
+                            <Button Content="复制到剪贴板" Click="CopyTemplate_Click"
+                                    Style="{StaticResource SmallGhostButton}" Margin="8,0,0,0" />
+                        </StackPanel>
+                        <TextBlock x:Name="TemplateHint" Style="{StaticResource Caption}"
+                                   TextWrapping="Wrap" Margin="0,8,0,0" />
+                    </StackPanel>
+                </Border>
+            </StackPanel>
+
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

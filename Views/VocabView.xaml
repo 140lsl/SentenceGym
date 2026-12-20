@@ -1,0 +1,631 @@
+<UserControl x:Class="SentenceGym.Views.VocabView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:SentenceGym"
+             FontFamily="Microsoft YaHei UI" FontSize="14"
+             FocusVisualStyle="{x:Null}"
+             Foreground="{DynamicResource InkBrush}">
+
+    <UserControl.Resources>
+    <!-- 04 只补列表与筛选控件，卡片/按钮/输入框/进度条统一走 App.xaml 的新粗野样式 -->
+    <Style TargetType="ListBox">
+        <Setter Property="Background" Value="Transparent" />
+        <Setter Property="BorderThickness" Value="0" />
+        <Setter Property="Foreground" Value="{DynamicResource InkBrush}" />
+        <Setter Property="Padding" Value="2" />
+        <Setter Property="ScrollViewer.HorizontalScrollBarVisibility" Value="Disabled" />
+    </Style>
+
+    <Style TargetType="ListBoxItem">
+        <Setter Property="Foreground" Value="{DynamicResource InkBrush}" />
+        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+        <Setter Property="Padding" Value="8,6" />
+        <Setter Property="Margin" Value="0,1" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ListBoxItem">
+                    <Border x:Name="Bd" Background="Transparent" CornerRadius="7"
+                            Padding="{TemplateBinding Padding}">
+                        <ContentPresenter />
+                    </Border>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="Bd" Property="Background" Value="{DynamicResource SurfaceWarmBrush}" />
+                        </Trigger>
+                        <Trigger Property="IsSelected" Value="True">
+                            <Setter TargetName="Bd" Property="Background" Value="{DynamicResource LimeBrush}" />
+                            <Setter Property="Foreground" Value="{DynamicResource InkBrush}" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+
+    <Style TargetType="CheckBox">
+        <Setter Property="Foreground" Value="{DynamicResource InkBrush}" />
+        <Setter Property="FontSize" Value="12" />
+        <Setter Property="Cursor" Value="Hand" />
+        <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="CheckBox">
+                    <StackPanel Orientation="Horizontal" Background="Transparent">
+                        <Border x:Name="Box" Width="18" Height="18" CornerRadius="4"
+                                Background="{DynamicResource CardBrush}"
+                                BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="1.5">
+                            <TextBlock x:Name="Check" Text="✓" FontSize="12" FontWeight="Bold"
+                                       Foreground="{DynamicResource InkBrush}"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center"
+                                       Visibility="Collapsed" />
+                        </Border>
+                        <ContentPresenter Margin="8,0,0,0" VerticalAlignment="Center" />
+                    </StackPanel>
+                    <ControlTemplate.Triggers>
+                        <Trigger Property="IsMouseOver" Value="True">
+                            <Setter TargetName="Box" Property="BorderBrush" Value="{DynamicResource LimeDarkBrush}" />
+                        </Trigger>
+                        <Trigger Property="IsChecked" Value="True">
+                            <Setter TargetName="Box" Property="Background" Value="{DynamicResource LimeBrush}" />
+                            <Setter TargetName="Box" Property="BorderBrush" Value="{DynamicResource InkBrush}" />
+                            <Setter TargetName="Check" Property="Visibility" Value="Visible" />
+                        </Trigger>
+                        <Trigger Property="IsKeyboardFocused" Value="True">
+                            <Setter TargetName="Box" Property="BorderThickness" Value="2" />
+                        </Trigger>
+                    </ControlTemplate.Triggers>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+    <Style x:Key="BandProgress" TargetType="ProgressBar">
+        <Setter Property="Height" Value="10" />
+        <Setter Property="Background" Value="#EFE9DE" />
+        <Setter Property="Foreground" Value="{DynamicResource LimeDarkBrush}" />
+        <Setter Property="Template">
+            <Setter.Value>
+                <ControlTemplate TargetType="ProgressBar">
+                    <Border Background="{TemplateBinding Background}" CornerRadius="5" ClipToBounds="True">
+                        <Grid x:Name="PART_Track">
+                            <Border x:Name="PART_Indicator" HorizontalAlignment="Left"
+                                    Background="{TemplateBinding Foreground}" CornerRadius="4" />
+                        </Grid>
+                    </Border>
+                </ControlTemplate>
+            </Setter.Value>
+        </Setter>
+    </Style>
+</UserControl.Resources>
+
+    <Border CornerRadius="18" Background="Transparent" ClipToBounds="True">
+    <Grid Background="{DynamicResource PaperBrush}"><ScrollViewer x:Name="OverviewScroll" VerticalScrollBarVisibility="Auto"
+                      HorizontalScrollBarVisibility="Disabled">
+            <StackPanel Margin="26,12,22,24" MaxWidth="1360" HorizontalAlignment="Center">
+
+                <Border Style="{StaticResource CardFlat}" Background="{DynamicResource CardBrush}" Padding="22">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="210" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="326" />
+                        </Grid.ColumnDefinitions>
+
+                        <Border Background="{DynamicResource LimeFillBrush}" CornerRadius="12" Padding="18,16" MinHeight="142">
+                            <StackPanel VerticalAlignment="Center">
+                                <TextBlock Text="估算覆盖日常对话" FontSize="12" Foreground="#3D442F" />
+                                <TextBlock x:Name="CoverageText" Text="0%"
+                                           FontFamily="Bahnschrift, Microsoft YaHei UI"
+                                           FontSize="50" FontWeight="Bold" Foreground="{DynamicResource OnAccentBrush}"
+                                           Margin="0,2,0,0" />
+                                <TextBlock Text="按高频三档词表估算" FontSize="11" Foreground="#3D442F"
+                                           Margin="0,4,0,0" />
+                            </StackPanel>
+                        </Border>
+
+                        <StackPanel Grid.Column="1" Margin="24,0,18,0" VerticalAlignment="Center">
+                            <TextBlock x:Name="CoverageSub" Text="已掌握 0 词"
+                                       FontSize="13.5" Foreground="{DynamicResource InkBrush}" TextWrapping="Wrap" />
+                            <TextBlock x:Name="Cet4StatLine" Text="四级词库 4,451 词"
+                                       FontSize="12.5" Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap"
+                                       Margin="0,5,0,0" />
+                            <TextBlock x:Name="MemoryStatLine" Text="今天待背 0 词"
+                                       FontSize="12.5" Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap"
+                                       Margin="0,6,0,0" />
+                            <TextBlock Text="覆盖率按 Nation 口语语料折算：1000 词族约 85%，2000 词族约 90%，3000 词族约 95%。当前词表 1045 题，全部学完约到 85%——这是「听懂日常对话」的门槛线，不是「不用再学」。"
+                                       FontSize="12" Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" Margin="0,10,0,0" />
+                        </StackPanel>
+
+                        <Grid Grid.Column="2" Width="326" VerticalAlignment="Center">
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                                <RowDefinition Height="Auto" />
+                            </Grid.RowDefinitions>
+                            <Button Content="背今天的词" Click="StartMemory_Click"
+                                    Style="{StaticResource ChunkyButton}" MinHeight="42" />
+                            <Grid Grid.Row="1" Margin="0,8,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <Button Content="只背到期词" Click="StartMemoryDue_Click" x:Name="MemoryDueButton"
+                                        Style="{StaticResource SmallGhostButton}" Margin="0,0,8,0" />
+                                <Button Content="只背新词" Click="StartMemoryNew_Click" x:Name="MemoryNewButton"
+                                        Grid.Column="1" Style="{StaticResource SmallGhostButton}" />
+                            </Grid>
+                            <Grid Grid.Row="2" Margin="0,8,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <Button Content="查词 · 关系图" Click="OpenGraph_Click"
+                                        Style="{StaticResource SmallGhostButton}" Margin="0,0,8,0" />
+                                <Button Content="词汇树" Click="OpenTree_Click" Grid.Column="1"
+                                        Style="{StaticResource SmallGhostButton}" />
+                            </Grid>
+                        </Grid>
+                    </Grid>
+                </Border>
+
+                <TextBlock Text="按频率梯队推进" Style="{StaticResource SectionTitle}" Foreground="{DynamicResource InkBrush}" Margin="2,22,0,2" />
+                <TextBlock Text="先吃透最高频的一档，比打散着学一堆中频词划算得多。"
+                           Style="{StaticResource Caption}" Margin="2,0,0,12" />
+
+                <ItemsControl x:Name="BandList">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid Columns="3" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Style="{StaticResource CardFlat}" Margin="0,0,12,0" Padding="18,16">
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Label}" FontSize="16" FontWeight="Bold"
+                                               TextWrapping="Wrap" />
+                                    <TextBlock Text="{Binding Note}" Style="{StaticResource Caption}"
+                                               FontSize="13" Margin="0,8,0,0" Height="54"
+                                               TextTrimming="CharacterEllipsis" />
+                                    <Grid Margin="0,12,0,0">
+                                        <TextBlock Text="本档进度" FontSize="12.5"
+                                                   Foreground="{DynamicResource MutedBrush}" />
+                                        <TextBlock Text="{Binding Percent, StringFormat={}{0:0}%}"
+                                                   FontSize="13.5" FontWeight="Bold"
+                                                   Foreground="{DynamicResource LimeDarkBrush}"
+                                                   HorizontalAlignment="Right" />
+                                    </Grid>
+                                    <ProgressBar Style="{StaticResource BandProgress}"
+                                                 Value="{Binding Percent, Mode=OneWay}" Margin="0,5,0,0" />
+                                    <TextBlock Text="{Binding ProgressText}" FontSize="12.5"
+                                               Foreground="{DynamicResource MutedBrush}" Margin="0,7,0,0" />
+                                    <TextBlock Text="{Binding CoverageHint}" FontSize="12"
+                                               Foreground="{DynamicResource SuccessBrush}" Margin="0,3,0,0"
+                                               TextWrapping="Wrap" />
+                                    <Button Content="练这一档" Click="StartBand_Click" Tag="{Binding Band}"
+                                            Style="{StaticResource ChunkyButton}" Margin="0,14,0,0"
+                                            MinHeight="38" FontSize="14" />
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <TextBlock Text="四级词库 · 按序号切段" Style="{StaticResource SectionTitle}"
+                           Foreground="{DynamicResource InkBrush}" Margin="2,24,0,2" />
+                <TextBlock Text="四级不再只在高频词里“顺带出现”。按 1–1000 / 1001–2000 / 2001–3000 / 3001–4000 / 4001–4451 分五段练，缺哪段补哪段。"
+                           Style="{StaticResource Caption}" Margin="2,0,0,12" TextWrapping="Wrap" />
+
+                <ItemsControl x:Name="Cet4ChunkList">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid Columns="3" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Style="{StaticResource CardFlat}" Margin="0,0,12,12" Padding="16,15"
+                                    Background="{DynamicResource SkySoftBrush}">
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Label}" FontSize="15" FontWeight="Bold"
+                                               TextWrapping="Wrap" />
+                                    <TextBlock Text="{Binding Note}" Style="{StaticResource Caption}"
+                                               FontSize="12" Margin="0,6,0,0" Height="48"
+                                               TextTrimming="CharacterEllipsis" TextWrapping="Wrap" />
+                                    <Grid Margin="0,10,0,0">
+                                        <TextBlock Text="本段进度" FontSize="12"
+                                                   Foreground="{DynamicResource MutedBrush}" />
+                                        <TextBlock Text="{Binding Percent, StringFormat={}{0:0}%}"
+                                                   FontSize="13" FontWeight="Bold"
+                                                   Foreground="{DynamicResource InkBrush}"
+                                                   HorizontalAlignment="Right" />
+                                    </Grid>
+                                    <ProgressBar Style="{StaticResource BandProgress}"
+                                                 Value="{Binding Percent, Mode=OneWay}" Margin="0,5,0,0" />
+                                    <TextBlock Text="{Binding ProgressText}" FontSize="12"
+                                               Foreground="{DynamicResource MutedBrush}" Margin="0,6,0,0" />
+                                    <TextBlock Text="{Binding CoverageHint}" FontSize="11"
+                                               Foreground="{DynamicResource MutedBrush}" Margin="0,3,0,0"
+                                               TextWrapping="Wrap" />
+                                    <Button Content="学这一段" Click="StartCet4Chunk_Click" Tag="{Binding Band}"
+                                            Style="{StaticResource ChunkyButton}" Margin="0,12,0,0"
+                                            MinHeight="36" FontSize="13" />
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <Grid Margin="2,26,0,0">
+                    <StackPanel>
+                        <TextBlock Text="最容易混的词，放在一起比" Style="{StaticResource SectionTitle}" />
+                        <TextBlock x:Name="PairHint" Text="每组只讲一处差别，配一道辨析题。"
+                                   Style="{StaticResource Caption}" Margin="0,2,0,0" />
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                        <Button x:Name="PairExpandButton" Content="查看全部" Click="PairExpand_Click"
+                                Style="{StaticResource SmallGhostButton}" Margin="0,0,8,0" />
+                        <Button Content="开始辨析" Click="StartPairs_Click"
+                                Style="{StaticResource SmallGhostButton}" />
+                    </StackPanel>
+                </Grid>
+
+                <ItemsControl x:Name="GroupList" Margin="0,14,0,0">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid Columns="2" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                    <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                            <Border Style="{StaticResource CardFlat}" Padding="15,13" Margin="0,0,10,10">
+                                <StackPanel>
+                                    <TextBlock Text="{Binding Title}" FontSize="17" FontWeight="Bold"
+                                               TextWrapping="Wrap" />
+                                    <TextBlock Text="{Binding Tip}" FontSize="13"
+                                               Foreground="{DynamicResource MutedBrush}"
+                                               TextWrapping="Wrap" Margin="0,4,0,0" />
+                                    <ItemsControl ItemsSource="{Binding Items}" Margin="0,9,0,0">
+                                        <ItemsControl.ItemsPanel>
+                                            <ItemsPanelTemplate>
+                                                <WrapPanel />
+                                            </ItemsPanelTemplate>
+                                        </ItemsControl.ItemsPanel>
+                                        <ItemsControl.ItemTemplate>
+                                            <DataTemplate>
+                                                <Border Background="{DynamicResource CardBrush}"
+                                                        BorderBrush="{DynamicResource OutlineBrush}"
+                                                        BorderThickness="1.5" CornerRadius="8" Cursor="Hand"
+                                                        MouseLeftButtonUp="ConfusableCard_Click"
+                                                        Padding="9,6" Margin="0,0,7,7" MinWidth="170" MaxWidth="230">
+                                                    <Border.ToolTip>
+                                                        <StackPanel>
+                                                            <TextBlock Text="{Binding Example}" FontStyle="Italic"
+                                                                       TextWrapping="Wrap" MaxWidth="280" />
+                                                            <TextBlock Text="{Binding ExampleZh}" FontSize="12"
+                                                                       Foreground="{DynamicResource MutedBrush}"
+                                                                       TextWrapping="Wrap" MaxWidth="280" Margin="0,3,0,0" />
+                                                        </StackPanel>
+                                                    </Border.ToolTip>
+                                                    <StackPanel>
+                                                        <StackPanel Orientation="Horizontal">
+                                                            <TextBlock Text="{Binding Word}" FontFamily="Segoe UI"
+                                                                       FontSize="15" FontWeight="Bold" />
+                                                            <TextBlock Text="{Binding Pattern}" FontFamily="Consolas"
+                                                                       FontSize="10.5" Foreground="{DynamicResource CoralBrush}"
+                                                                       Margin="7,3,0,0" MaxWidth="140"
+                                                                       TextTrimming="CharacterEllipsis" />
+                                                        </StackPanel>
+                                                        <TextBlock Text="{Binding Difference}" FontSize="12"
+                                                                   Foreground="{DynamicResource MutedBrush}"
+                                                                   TextWrapping="Wrap" Margin="0,2,0,0" />
+                                                    </StackPanel>
+                                                </Border>
+                                            </DataTemplate>
+                                        </ItemsControl.ItemTemplate>
+                                    </ItemsControl>
+                                </StackPanel>
+                            </Border>
+                        </DataTemplate>
+                    </ItemsControl.ItemTemplate>
+                </ItemsControl>
+
+                <TextBlock Text="词表为高频梯队的代表词选摘，掌握量按梯队比例折算，覆盖率是估算值而非精确统计。"
+                           Style="{StaticResource Caption}" FontSize="11" Margin="2,10,0,18" />
+            </StackPanel>
+        </ScrollViewer>
+
+        <Grid x:Name="GraphPanel" Visibility="Collapsed" Background="{DynamicResource PaperBrush}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Grid Margin="0,0,0,12">
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button Content="← 返回" Click="CloseGraph_Click" Style="{StaticResource SmallGhostButton}" MinWidth="78" />
+                    <TextBlock Text="查词 · 关系图" Style="{StaticResource SectionTitle}" Margin="14,0,0,0" VerticalAlignment="Center" />
+                    <Border Style="{StaticResource Pill}" Padding="10,4" Margin="14,0,0,0">
+                        <TextBlock x:Name="GraphCount" Text="0 词" FontSize="11" />
+                    </Border>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                    <CheckBox x:Name="FilterConfusable" Content="易混词组" IsChecked="True"
+                              Checked="GraphFilter_Changed" Unchecked="GraphFilter_Changed" Margin="0,0,14,0" />
+                    <CheckBox x:Name="FilterCoOccurrence" Content="例句同现" IsChecked="True"
+                              Checked="GraphFilter_Changed" Unchecked="GraphFilter_Changed" />
+                </StackPanel>
+            </Grid>
+
+            <Grid Grid.Row="1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="300" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <Border Style="{StaticResource CardFlat}" Padding="12" Margin="0,0,12,0">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="*" />
+                        </Grid.RowDefinitions>
+                        <TextBox x:Name="GraphSearch" Height="38" FontSize="13"
+                                 VerticalContentAlignment="Center"
+                                 ToolTip="输入英文或中文意思查找"
+                                 TextChanged="GraphSearch_TextChanged" Margin="0,0,0,10" />
+                        <ListBox x:Name="WordIndexList" Grid.Row="1" BorderThickness="0"
+                                 Background="Transparent"
+                                 SelectionChanged="WordIndex_SelectionChanged">
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <StackPanel Orientation="Horizontal" Margin="2,5">
+                                        <Ellipse Width="8" Height="8" Fill="{Binding MasteryColor}"
+                                                 VerticalAlignment="Center" Margin="0,0,8,0" />
+                                        <StackPanel>
+                                            <StackPanel Orientation="Horizontal">
+                                                <TextBlock Text="{Binding Word}" FontFamily="Segoe UI"
+                                                           FontSize="14" FontWeight="Bold" />
+                                                <TextBlock Text="{Binding BandText}" FontSize="10"
+                                                           Foreground="{DynamicResource MutedBrush}"
+                                                           Margin="6,3,0,0" />
+                                            </StackPanel>
+                                            <TextBlock Text="{Binding Meaning}" FontSize="11"
+                                                       Foreground="{DynamicResource MutedBrush}"
+                                                       TextTrimming="CharacterEllipsis" MaxWidth="220" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                    </Grid>
+                </Border>
+
+                <Grid Grid.Column="1">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="*" />
+                        <RowDefinition Height="Auto" />
+                    </Grid.RowDefinitions>
+
+                    <Border Style="{StaticResource CardFlat}" Padding="0" ClipToBounds="True">
+                        <Grid>
+                            <Canvas x:Name="GraphCanvas" Background="{DynamicResource CanvasBrush}"
+                                    SizeChanged="GraphCanvas_SizeChanged" />
+                            <StackPanel Orientation="Horizontal" Margin="14,12" VerticalAlignment="Top"
+                                        HorizontalAlignment="Left">
+                                <Border Width="10" Height="10" CornerRadius="5" Background="{DynamicResource CoralFillBrush}" />
+                                <TextBlock Text="易混词组" FontSize="11" Margin="5,0,14,0" />
+                                <Border Width="10" Height="10" CornerRadius="5" Background="{DynamicResource PurpleFillBrush}" />
+                                <TextBlock Text="例句同现" FontSize="11" Margin="5,0,0,0" />
+                            </StackPanel>
+                            <TextBlock x:Name="GraphEmpty" Text="在左侧点一个词，或输入英文/中文查找"
+                                       FontSize="13" Foreground="{DynamicResource MutedBrush}"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center"
+                                       Visibility="Collapsed" />
+                        </Grid>
+                    </Border>
+
+                    <Border Grid.Row="1" Style="{StaticResource CardFlat}" Padding="16" Margin="0,12,0,0"
+                            MinHeight="136">
+                        <StackPanel>
+                            <!-- 第一行：词 + 释义 + 操作。例句单独占一整行，
+                                 泡泡横着铺得开，不用在三列夹缝里换行 -->
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <StackPanel VerticalAlignment="Center" MinWidth="170">
+                                    <TextBlock x:Name="DetailWord" FontFamily="Segoe UI" FontSize="26"
+                                               FontWeight="Bold" Cursor="Hand" MouseLeftButtonUp="DetailWord_Click" />
+                                    <TextBlock x:Name="DetailPhonetic" FontFamily="Segoe UI" FontSize="12"
+                                               Foreground="{DynamicResource MutedBrush}" Margin="0,2,0,0" />
+                                </StackPanel>
+                                <TextBlock x:Name="DetailMeaning" Grid.Column="1" Margin="18,0"
+                                           FontSize="15" TextWrapping="Wrap"
+                                           VerticalAlignment="Center" />
+                                <StackPanel Grid.Column="2" VerticalAlignment="Center" Orientation="Horizontal">
+                                    <Border Style="{StaticResource Pill}" Padding="10,4" VerticalAlignment="Center">
+                                        <TextBlock x:Name="DetailMasteryText" Text="未学" FontSize="11" />
+                                    </Border>
+                                    <Button Content="练这个词" Click="DrillWord_Click"
+                                            Style="{StaticResource SmallGhostButton}" Margin="10,0,0,0"
+                                            MinWidth="90" VerticalAlignment="Center" />
+                                </StackPanel>
+                            </Grid>
+
+                            <Border Height="1.2" Background="{DynamicResource SoftBrush}" Margin="0,12,0,10" />
+
+                            <ContentControl x:Name="DetailExampleHost" HorizontalContentAlignment="Left" />
+                            <TextBlock x:Name="DetailExampleZh" FontSize="15"
+                                       Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap"
+                                       Margin="0,6,0,0" />
+                        </StackPanel>
+                    </Border>
+                </Grid>
+            </Grid>
+        </Grid>
+
+        <Grid x:Name="MemoryPanel" Visibility="Collapsed" Background="{DynamicResource PaperBrush}">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Grid Margin="0,0,0,12">
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                    <Button Content="← 回词库" Click="CloseMemory_Click"
+                            Style="{StaticResource SmallGhostButton}" MinWidth="92"
+                            ToolTip="退出背词，回到 04 总览" />
+                    <TextBlock Text="背单词" Style="{StaticResource SectionTitle}"
+                               Margin="14,0,0,0" VerticalAlignment="Center" />
+                    <Border Style="{StaticResource Pill}" Padding="10,4" Margin="14,0,0,0">
+                        <TextBlock x:Name="MemoryModeText" Text="今日 20 词" FontSize="11" />
+                    </Border>
+                    <Border Background="{DynamicResource SoftBrush}" CornerRadius="8" Padding="3" Margin="10,0,0,0">
+                        <StackPanel Orientation="Horizontal">
+                            <RadioButton x:Name="MemorySelfRadio" Content="自评"
+                                         Style="{StaticResource SegmentRadio}" GroupName="MemoryMode"
+                                         IsChecked="True" Click="MemoryMode_Changed" />
+                            <RadioButton x:Name="MemoryTypeRadio" Content="打字"
+                                         Style="{StaticResource SegmentRadio}" GroupName="MemoryMode"
+                                         Click="MemoryMode_Changed" />
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+
+                <StackPanel HorizontalAlignment="Right" VerticalAlignment="Center">
+                    <TextBlock x:Name="MemoryCounter" Text="1 / 20" FontSize="12"
+                               Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Right" />
+                    <ProgressBar x:Name="MemoryBar" Style="{StaticResource ChunkyProgress}"
+                                 Width="180" Height="6" Margin="0,6,0,0" />
+                </StackPanel>
+            </Grid>
+
+            <Border Grid.Row="1" Style="{StaticResource CardFlat}"
+                    Background="{DynamicResource CardBrush}" MaxWidth="820" Margin="20,0"
+                    HorizontalAlignment="Stretch" VerticalAlignment="Center" Padding="38,30">
+                <Grid>
+                    <StackPanel x:Name="MemoryCardStack">
+                        <TextBlock x:Name="MemoryTag" Text="高频词 · 第 1 档"
+                                   FontSize="11.5" Foreground="{DynamicResource MutedBrush}"
+                                   HorizontalAlignment="Center" />
+
+                        <TextBlock x:Name="MemoryWord" Text="word"
+                                   FontFamily="Segoe UI" FontSize="62" FontWeight="Bold"
+                                   Cursor="Hand" MouseLeftButtonUp="MemoryWord_Click"
+                                   HorizontalAlignment="Center" Margin="0,8,0,0" />
+
+                        <StackPanel x:Name="MemoryPronRow" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,6,0,0">
+                            <TextBlock x:Name="MemoryPhonetic" Text="/wɜːd/"
+                                       FontFamily="Segoe UI" FontSize="14"
+                                       Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" />
+                            <Button Content="发音" Click="MemorySpeak_Click"
+                                    Style="{StaticResource SmallGhostButton}"
+                                    MinWidth="64" Margin="12,0,0,0" />
+                        </StackPanel>
+
+                        <Border Height="1.2" Background="{DynamicResource SoftBrush}" Margin="0,22,0,18" />
+
+                        <StackPanel x:Name="MemoryPrompt">
+                            <TextBlock Text="先别翻答案：先想它的意思和常见搭配。"
+                                       FontSize="14" Foreground="{DynamicResource MutedBrush}"
+                                       HorizontalAlignment="Center" TextWrapping="Wrap" />
+                            <Button Content="显示释义" Click="MemoryReveal_Click"
+                                    Style="{StaticResource ChunkyButton}"
+                                    HorizontalAlignment="Center" MinWidth="150" Margin="0,16,0,0" />
+                        </StackPanel>
+
+                        <StackPanel x:Name="MemoryAnswer" Visibility="Collapsed">
+                            <TextBlock x:Name="MemoryMeaning" Text=""
+                                       FontSize="24" FontWeight="Bold" TextWrapping="Wrap"
+                                       HorizontalAlignment="Center" TextAlignment="Center" />
+                            <TextBlock x:Name="MemoryPos" Text=""
+                                       FontSize="12" Foreground="{DynamicResource MutedBrush}"
+                                       HorizontalAlignment="Center" Margin="0,4,0,0" />
+
+                            <Border Height="1" Background="{DynamicResource SoftBrush}" Margin="0,16,0,12" />
+
+                            <TextBlock Text="例句" FontSize="11.5" FontWeight="Bold"
+                                       Foreground="{DynamicResource MutedBrush}" />
+                            <TextBlock x:Name="MemoryExample" Text=""
+                                       FontFamily="Segoe UI" FontSize="18" FontStyle="Italic"
+                                       TextWrapping="Wrap" Margin="0,6,0,0" />
+                            <TextBlock x:Name="MemoryExampleZh" Text=""
+                                       FontSize="15" Foreground="{DynamicResource MutedBrush}"
+                                       TextWrapping="Wrap" Margin="0,4,0,0" />
+                            <TextBlock x:Name="MemoryMorph" Text=""
+                                       FontSize="12" Foreground="{DynamicResource MutedBrush}"
+                                       TextWrapping="Wrap" Margin="0,8,0,0" />
+                        </StackPanel>
+
+                        <StackPanel x:Name="MemoryTypingPanel" Visibility="Collapsed">
+                            <TextBlock Text="看中文，拼出这个词"
+                                       FontSize="12" FontWeight="Bold"
+                                       Foreground="{DynamicResource MutedBrush}"
+                                       HorizontalAlignment="Center" />
+                            <TextBlock x:Name="MemoryTypingMeaning" Text=""
+                                       FontSize="28" FontWeight="Bold" TextWrapping="Wrap"
+                                       HorizontalAlignment="Center" TextAlignment="Center"
+                                       Margin="0,8,0,0" />
+                            <TextBlock x:Name="MemoryTypingPos" Text=""
+                                       FontSize="12" Foreground="{DynamicResource MutedBrush}"
+                                       HorizontalAlignment="Center" Margin="0,4,0,0" />
+
+                            <TextBox x:Name="MemoryTypingBox" Height="44" Width="360"
+                                     FontFamily="Segoe UI" FontSize="20"
+                                     TextAlignment="Center" VerticalContentAlignment="Center"
+                                     Margin="0,18,0,0" KeyDown="MemoryTypingBox_KeyDown" />
+
+                            <TextBlock x:Name="MemoryTypingFeedback" Text=""
+                                       FontSize="13" HorizontalAlignment="Center"
+                                       TextWrapping="Wrap" Margin="0,10,0,0" />
+
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,12,0,0">
+                                <Button x:Name="MemoryTypingCheckButton" Content="检查"
+                                        Style="{StaticResource ChunkyButton}"
+                                        Click="MemoryTypingCheck_Click" MinWidth="120" />
+                                <Button x:Name="MemoryTypingNextButton" Content="下一个"
+                                        Style="{StaticResource SmallGhostButton}"
+                                        Click="MemoryTypingNext_Click" MinWidth="110"
+                                        Margin="12,0,0,0" Visibility="Collapsed" />
+                            </StackPanel>
+                        </StackPanel>
+
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,26,0,0">
+                            <Button x:Name="MemoryUnknownButton" Content="不认识"
+                                    Style="{StaticResource DangerButton}"
+                                    Click="MemoryUnknown_Click" MinWidth="120"
+                                    Visibility="Collapsed" />
+                            <Button x:Name="MemoryKnownButton" Content="认识"
+                                    Style="{StaticResource ChunkyButton}"
+                                    Click="MemoryKnown_Click" MinWidth="140"
+                                    Margin="12,0,0,0" Visibility="Collapsed" />
+                        </StackPanel>
+
+                        <TextBlock x:Name="MemoryHint" Text="空格 显示释义　·　1 认识　·　2 不认识　·　Esc 回词库"
+                                   FontSize="11.5" Foreground="{DynamicResource MutedBrush}"
+                                   HorizontalAlignment="Center" Margin="0,18,0,0" TextWrapping="Wrap" />
+                    </StackPanel>
+
+                    <StackPanel x:Name="MemoryDonePanel" Visibility="Collapsed"
+                                VerticalAlignment="Center">
+                        <TextBlock Text="这一轮背完了" FontSize="30" FontWeight="Bold"
+                                   HorizontalAlignment="Center" />
+                        <TextBlock x:Name="MemoryDoneText" Text="认识 0 · 不认识 0"
+                                   FontSize="14" Foreground="{DynamicResource MutedBrush}"
+                                   HorizontalAlignment="Center" Margin="0,10,0,0" TextWrapping="Wrap" />
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,24,0,0">
+                            <Button Content="再背一组" Click="MemoryAgain_Click"
+                                    Style="{StaticResource ChunkyButton}" MinWidth="140" />
+                            <Button Content="回词库" Click="CloseMemory_Click"
+                                    Style="{StaticResource SmallGhostButton}" MinWidth="100"
+                                    Margin="12,0,0,0" />
+                        </StackPanel>
+                    </StackPanel>
+                </Grid>
+            </Border>
+        </Grid>
+
+    </Grid>
+    </Border>
+</UserControl>

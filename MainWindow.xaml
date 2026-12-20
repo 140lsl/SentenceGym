@@ -1,0 +1,437 @@
+<Window x:Class="SentenceGym.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:views="clr-namespace:SentenceGym.Views"
+        mc:Ignorable="d"
+        Title="句场 · Sentence Gym"
+        Width="1400" Height="820" MinWidth="1280" MinHeight="660"
+        WindowStartupLocation="CenterScreen"
+        Background="{DynamicResource ShellBrush}"
+        FontFamily="Microsoft YaHei UI"
+        FontSize="14"
+        Foreground="{DynamicResource InkBrush}"
+        UseLayoutRounding="True">
+
+    <Window.Resources>
+        <!-- 专属页面：去掉外层卡片，只留页面本身（AI 语法老师用这一档） -->
+        <Style x:Key="BarePageStyle" TargetType="ContentControl">
+            <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+            <Setter Property="VerticalContentAlignment" Value="Stretch" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ContentControl">
+                        <ContentPresenter HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                                          VerticalAlignment="{TemplateBinding VerticalContentAlignment}" />
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+    </Window.Resources>
+
+    <Grid x:Name="ShellGrid" PreviewMouseLeftButtonDown="Shell_PreviewMouseLeftButtonDown">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition x:Name="SideWidth" Width="236" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- 毛玻璃主题专用雾面底色：铺满整窗，侧栏半透明也能透出雾面 -->
+        <Border x:Name="GlassBackdrop" Grid.ColumnSpan="2"
+                Visibility="Collapsed" IsHitTestVisible="False" Panel.ZIndex="0">
+            <Grid ClipToBounds="True">
+                <Grid.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#F8FAFD" Offset="0" />
+                        <GradientStop Color="#EDF2FA" Offset="0.5" />
+                        <GradientStop Color="#F5F7FC" Offset="1" />
+                    </LinearGradientBrush>
+                </Grid.Background>
+                <Canvas IsHitTestVisible="False">
+                    <Ellipse Canvas.Left="-120" Canvas.Top="-170" Width="640" Height="620"
+                             Fill="#4D9FC8FF">
+                        <Ellipse.Effect>
+                            <BlurEffect Radius="100" RenderingBias="Performance" />
+                        </Ellipse.Effect>
+                    </Ellipse>
+                    <Ellipse Canvas.Left="720" Canvas.Top="-80" Width="620" Height="620"
+                             Fill="#3DBDB4FF">
+                        <Ellipse.Effect>
+                            <BlurEffect Radius="105" RenderingBias="Performance" />
+                        </Ellipse.Effect>
+                    </Ellipse>
+                    <Ellipse Canvas.Left="-60" Canvas.Top="430" Width="640" Height="460"
+                             Fill="#33B7E3D5">
+                        <Ellipse.Effect>
+                            <BlurEffect Radius="95" RenderingBias="Performance" />
+                        </Ellipse.Effect>
+                    </Ellipse>
+                    <Ellipse Canvas.Left="520" Canvas.Top="610" Width="480" Height="330"
+                             Fill="#1FFFD8C8">
+                        <Ellipse.Effect>
+                            <BlurEffect Radius="90" RenderingBias="Performance" />
+                        </Ellipse.Effect>
+                    </Ellipse>
+
+                    <!-- 斜向高光，模仿玻璃被一束光擦过的反光 -->
+                    <Rectangle Canvas.Left="-300" Canvas.Top="-190" Width="1120" Height="300"
+                               Fill="#40FFFFFF" RenderTransformOrigin="0.5,0.5">
+                        <Rectangle.RenderTransform>
+                            <RotateTransform Angle="-22" />
+                        </Rectangle.RenderTransform>
+                        <Rectangle.Effect>
+                            <BlurEffect Radius="70" RenderingBias="Performance" />
+                        </Rectangle.Effect>
+                    </Rectangle>
+                    <Rectangle Canvas.Left="660" Canvas.Top="680" Width="860" Height="180"
+                               Fill="#1FFFFFFF" RenderTransformOrigin="0.5,0.5">
+                        <Rectangle.RenderTransform>
+                            <RotateTransform Angle="16" />
+                        </Rectangle.RenderTransform>
+                        <Rectangle.Effect>
+                            <BlurEffect Radius="65" RenderingBias="Performance" />
+                        </Rectangle.Effect>
+                    </Rectangle>
+                </Canvas>
+            </Grid>
+        </Border>
+
+        <!-- 日出 / 日落油画主题专用底图：铺满整窗，页面用半透明纸卡压住，仍然能透出画。 -->
+        <Border x:Name="ArtBackdrop" Grid.ColumnSpan="2"
+                Visibility="Collapsed" IsHitTestVisible="False" Panel.ZIndex="0">
+            <Grid ClipToBounds="True">
+                <Image x:Name="ArtBackdropImage" Stretch="UniformToFill" Opacity="1" />
+                <Border Background="Transparent" />
+            </Grid>
+        </Border>
+
+        <!-- 水感拟态主题专用水景：下层水流、折光焦散、上层水膜，鼠标划过会起纹 -->
+        <views:WaterBackdropView x:Name="WaterBackdrop" Grid.ColumnSpan="2"
+                                 Visibility="Collapsed" Panel.ZIndex="0" />
+
+        <!-- 侧边栏 -->
+        <Border x:Name="Sidebar" Grid.Column="0" Panel.ZIndex="1" Background="{DynamicResource WarmWhiteBrush}" BorderBrush="{DynamicResource CardEdgeBrush}" BorderThickness="0,0,2,0" Padding="18,22,18,18">
+            <Grid ClipToBounds="True">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="*" />
+                    <RowDefinition Height="0" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <StackPanel Orientation="Horizontal">
+                    <Border Width="42" Height="42" CornerRadius="11" Background="{DynamicResource LimeFillBrush}" BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2">
+                        <TextBlock Text="句" FontSize="21" FontWeight="Bold"
+                                   Foreground="{DynamicResource OnAccentBrush}"
+                                   HorizontalAlignment="Center" VerticalAlignment="Center" />
+                    </Border>
+                    <StackPanel Margin="11,0,0,0" VerticalAlignment="Center">
+                        <TextBlock Text="句场" FontSize="19" FontWeight="Bold" Foreground="{DynamicResource InkBrush}" />
+                        <TextBlock Text="SENTENCE GYM" FontSize="8.5" Foreground="{DynamicResource MutedBrush}" Margin="0,3,0,0" />
+                    </StackPanel>
+                    <Image x:Name="BubuMini" Width="34" Height="42" Margin="6,0,0,0"
+                           VerticalAlignment="Center" Visibility="Collapsed" IsHitTestVisible="False"
+                           Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-tongue.png" />
+                    <Image x:Name="BubuBearMini" Width="24" Height="31" Margin="3,0,0,0"
+                           VerticalAlignment="Center" Visibility="Collapsed" IsHitTestVisible="False"
+                           Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/bubu-bear.png" />
+                </StackPanel>
+
+                <ScrollViewer Grid.Row="1" Margin="0,18,0,0" VerticalScrollBarVisibility="Auto"
+                              HorizontalScrollBarVisibility="Disabled">
+                    <StackPanel x:Name="NavPanel">
+                    <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="home"
+                                 Content="01   今日" IsChecked="True" Click="Nav_Click" />
+                    <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="course"
+                                 Content="02   课程" Click="Nav_Click" />
+                    <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="review"
+                                 Content="03   复习" Click="Nav_Click" />
+                    <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="stats"
+                                 Content="04   数据" Click="Nav_Click" />
+                    <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="settings"
+                                 Content="05   设置" Click="Nav_Click" />
+
+                    <Button x:Name="NavMoreButton" Content="⋯  更多" Click="NavMore_Click"
+                            Style="{StaticResource LinkButton}" HorizontalAlignment="Left"
+                            Margin="8,10,0,0" FontSize="12" Foreground="{DynamicResource MutedBrush}" />
+                    <StackPanel x:Name="NavMorePanel" Visibility="Collapsed" Margin="0,4,0,0">
+                        <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="pronunciation"
+                                     Content="发音专项" Click="Nav_Click" />
+                        <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="courses"
+                                     Content="课程库" Click="Nav_Click" />
+                        <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="vocab"
+                                     Content="背单词" Click="Nav_Click" />
+                        <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="wordlist"
+                                     Content="词表" Click="Nav_Click" />
+                        <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="roots"
+                                     Content="词汇树" Click="Nav_Click" />
+                        <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="grammar"
+                                     Content="语法微课" Click="Nav_Click" />
+                        <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="syntax"
+                                     Content="句子工作台" Click="Nav_Click" />
+                        <RadioButton Style="{StaticResource NavItem}" GroupName="Nav" Tag="ai"
+                                     Content="AI 语法老师" Click="Nav_Click" />
+                    </StackPanel>
+                    </StackPanel>
+                </ScrollViewer>
+
+                <Border Grid.Row="3" Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2" CornerRadius="14" Padding="15">
+                    <Grid>
+                    <StackPanel>
+                        <TextBlock Text="连续学习" FontSize="11" Foreground="{DynamicResource MutedBrush}" />
+                        <StackPanel Orientation="Horizontal" Margin="0,2,0,0">
+                            <TextBlock x:Name="SidebarStreak" Text="0"
+                                       FontFamily="Bahnschrift, Microsoft YaHei UI"
+                                       FontSize="30" FontWeight="Bold" Foreground="{DynamicResource InkBrush}" />
+                            <TextBlock Text="天" FontSize="12" Foreground="{DynamicResource InkBrush}" VerticalAlignment="Bottom" Margin="5,0,0,6" />
+                        </StackPanel>
+
+                        <ProgressBar x:Name="SidebarGoalBar" Style="{StaticResource ChunkyProgress}"
+                                     Value="0" Height="10" Margin="0,10,0,0"
+                                     Foreground="{DynamicResource LimeDarkBrush}"
+                                     Background="{DynamicResource SoftBrush}" BorderBrush="{DynamicResource OutlineBrush}" />
+
+                        <TextBlock x:Name="SidebarGoalText" Text="今日 0/10 句"
+                                   FontSize="11" Foreground="{DynamicResource MutedBrush}" Margin="0,7,0,0" />
+
+                        <Border Height="1" Background="{DynamicResource SoftBrush}" Margin="0,13" />
+
+                        <Grid>
+                            <TextBlock x:Name="SidebarXpText" Text="0 XP"
+                                       FontSize="14" FontWeight="Bold" Foreground="{DynamicResource InkBrush}" VerticalAlignment="Center" />
+                            <Border Background="{DynamicResource SoftBrush}" BorderBrush="{DynamicResource OutlineBrush}"
+                                    BorderThickness="1" CornerRadius="4" Padding="7,2" HorizontalAlignment="Right" VerticalAlignment="Center">
+                                <TextBlock x:Name="SidebarLevelText" Text="Lv.1" FontSize="10" FontWeight="Bold" Foreground="{DynamicResource InkBrush}" />
+                            </Border>
+                        </Grid>
+                        <ProgressBar x:Name="SidebarXpBar" Style="{StaticResource ChunkyProgress}"
+                                     Value="0" Height="6" Margin="0,8,0,0"
+                                     Foreground="{DynamicResource PurpleBrush}"
+                                     Background="{DynamicResource SoftBrush}" BorderBrush="{DynamicResource OutlineBrush}" />
+                        <TextBlock x:Name="SidebarXpRule" Text="0 / 200 XP · 还差 200 升 Lv.2"
+                                   FontSize="10.5" Foreground="{DynamicResource MutedBrush}" Margin="0,5,0,0" />
+                        <TextBlock Text="答对一句 +10 XP；连击最多再 +10。每 200 XP 升一级。"
+                                   FontSize="10" Foreground="{DynamicResource MutedBrush}" Margin="0,3,0,0"
+                                   TextWrapping="Wrap" />
+                    </StackPanel>
+                    <Image x:Name="BubuBearCorner" Width="46" Height="52" HorizontalAlignment="Right" VerticalAlignment="Top"
+                           Margin="0,-6,-6,0" Visibility="Collapsed" IsHitTestVisible="False"
+                           Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/bubu-bear.png" />
+                    </Grid>
+                </Border>
+            </Grid>
+        </Border>
+
+        <!-- 主区域 -->
+        <Grid Grid.Column="1" Panel.ZIndex="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+
+            <Grid x:Name="GlobalHeader" Margin="32,26,32,0" Panel.ZIndex="1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="Auto" />
+                </Grid.ColumnDefinitions>
+                <Border x:Name="HeaderScrim" Grid.ColumnSpan="2" Background="Transparent"
+                        CornerRadius="12" Margin="-12,-8,-12,-6" IsHitTestVisible="False" />
+
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock x:Name="PageTitleText" Style="{StaticResource PageTitle}" Text="今日练习"
+                                   TextWrapping="Wrap" />
+                        <Image x:Name="BubuHeaderSticker" Width="36" Height="34" Margin="9,0,0,0"
+                               VerticalAlignment="Center" Visibility="Collapsed" IsHitTestVisible="False"
+                               Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-angry-head.png" />
+                    </StackPanel>
+                    <TextBlock x:Name="PageSubtitleText" Style="{StaticResource Caption}" Margin="0,5,0,0" Text="把看懂，练成说得出。" />
+                </StackPanel>
+
+                <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBlock x:Name="HeaderDateText" FontSize="12" VerticalAlignment="Center"
+                               Foreground="{DynamicResource MutedBrush}" />
+                    <Border x:Name="HeaderDivider" Width="1" Height="16" Margin="10,0" Background="{DynamicResource SoftBorderBrush}" />
+                    <Border x:Name="HeaderGoalBadge" Background="{DynamicResource LimeFillBrush}" CornerRadius="4" Padding="8,3">
+                        <TextBlock x:Name="HeaderGoalText" FontSize="12" FontWeight="Bold"
+                                   Foreground="{DynamicResource OnAccentBrush}" Text="今日 0/10 句" />
+                    </Border>
+                </StackPanel>
+            </Grid>
+
+            <!-- 句子工作台：同一句在不同练法之间切换 -->
+            <Border x:Name="WorkspaceBar" Grid.Row="1" Margin="32,12,32,0" Visibility="Collapsed"
+                    Background="{DynamicResource SurfaceWarmBrush}"
+                    BorderBrush="{DynamicResource SoftBorderBrush}" BorderThickness="1"
+                    CornerRadius="12" Padding="10,7">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel Orientation="Horizontal">
+                        <RadioButton x:Name="WsTabSyntax" Style="{StaticResource SegmentRadio}"
+                                     GroupName="WorkspaceMode" Content="成分分析" Tag="syntax"
+                                     Click="WorkspaceMode_Click" />
+                        <RadioButton x:Name="WsTabChunks" Style="{StaticResource SegmentRadio}"
+                                     GroupName="WorkspaceMode" Content="句块拆解" Tag="chunks"
+                                     Click="WorkspaceMode_Click" />
+                        <RadioButton x:Name="WsTabLab" Style="{StaticResource SegmentRadio}"
+                                     GroupName="WorkspaceMode" Content="自由练习" Tag="lab"
+                                     Click="WorkspaceMode_Click" />
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1" Orientation="Horizontal">
+                        <Button x:Name="WsSpeakButton" Content="朗读当前句" Style="{StaticResource SmallGhostButton}"
+                                Click="WorkspaceSpeak_Click" />
+                        <TextBlock x:Name="WorkspaceCarryText" Text="当前句会跟着切换"
+                                   FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                   VerticalAlignment="Center" Margin="12,0,6,0" />
+                    </StackPanel>
+                </Grid>
+            </Border>
+
+            <!-- 全站默认是一张浮在纸面上的大卡片；AI 语法老师等专属页会切回 BarePageStyle -->
+            <Grid x:Name="CardStage" Grid.Row="2" Margin="32,14,32,26">
+                <ContentControl x:Name="PageCard" Style="{StaticResource CardShadow}" Padding="0"
+                                Background="{DynamicResource PaperBrush}">
+                    <ContentControl x:Name="PageHost" Margin="0"
+                                    HorizontalContentAlignment="Stretch" VerticalContentAlignment="Stretch" />
+                </ContentControl>
+            </Grid>
+
+            <!-- 页面内容滚到页头下方时，用一层顶部虚化过渡代替硬切口 -->
+            <Border x:Name="PageTopBlur" Grid.Row="2" Margin="32,14,32,0"
+                    Height="46" VerticalAlignment="Top" IsHitTestVisible="False"
+                    Panel.ZIndex="5" Opacity="0" ClipToBounds="True">
+                <Border.Background>
+                    <VisualBrush Visual="{Binding ElementName=PageHost}"
+                                 Stretch="None" AlignmentX="Left" AlignmentY="Top" />
+                </Border.Background>
+                <Border.Effect>
+                    <BlurEffect Radius="9" KernelType="Gaussian" />
+                </Border.Effect>
+                <Border.OpacityMask>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                        <GradientStop Color="#FF000000" Offset="0" />
+                        <GradientStop Color="#C8000000" Offset="0.42" />
+                        <GradientStop Color="#00000000" Offset="1" />
+                    </LinearGradientBrush>
+                </Border.OpacityMask>
+            </Border>
+
+            <!-- 用主题纸色把切口再柔化一层，避免顶部只“糊”不“化” -->
+            <Border x:Name="PageTopFade" Grid.Row="2" Margin="32,14,32,0"
+                    Height="46" VerticalAlignment="Top" IsHitTestVisible="False"
+                    Panel.ZIndex="6" Opacity="0" Background="{DynamicResource PaperBrush}">
+                <Border.OpacityMask>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                        <GradientStop Color="#FF000000" Offset="0" />
+                        <GradientStop Color="#B8000000" Offset="0.45" />
+                        <GradientStop Color="#00000000" Offset="1" />
+                    </LinearGradientBrush>
+                </Border.OpacityMask>
+            </Border>
+
+            <!-- 页面底部同样做一层虚化 + 纸色渐隐，滚动到底时不会像被刀切掉 -->
+            <Border x:Name="PageBottomBlur" Grid.Row="2" Margin="32,0,32,26"
+                    Height="54" VerticalAlignment="Bottom" IsHitTestVisible="False"
+                    Panel.ZIndex="5" Opacity="0" ClipToBounds="True">
+                <Border.Background>
+                    <VisualBrush Visual="{Binding ElementName=PageHost}"
+                                 Stretch="None" AlignmentX="Left" AlignmentY="Bottom" />
+                </Border.Background>
+                <Border.Effect>
+                    <BlurEffect Radius="9" KernelType="Gaussian" />
+                </Border.Effect>
+                <Border.OpacityMask>
+                    <LinearGradientBrush StartPoint="0,1" EndPoint="0,0">
+                        <GradientStop Color="#FF000000" Offset="0" />
+                        <GradientStop Color="#C8000000" Offset="0.44" />
+                        <GradientStop Color="#00000000" Offset="1" />
+                    </LinearGradientBrush>
+                </Border.OpacityMask>
+            </Border>
+
+            <Border x:Name="PageBottomFade" Grid.Row="2" Margin="32,0,32,26"
+                    Height="54" VerticalAlignment="Bottom" IsHitTestVisible="False"
+                    Panel.ZIndex="6" Opacity="0" Background="{DynamicResource PaperBrush}">
+                <Border.OpacityMask>
+                    <LinearGradientBrush StartPoint="0,1" EndPoint="0,0">
+                        <GradientStop Color="#FF000000" Offset="0" />
+                        <GradientStop Color="#B8000000" Offset="0.4" />
+                        <GradientStop Color="#00000000" Offset="1" />
+                    </LinearGradientBrush>
+                </Border.OpacityMask>
+            </Border>
+        </Grid>
+
+        <!-- 自动导入提示：新卡组到达时短暂浮现在右上角 -->
+        <Border x:Name="InboxToast" Grid.Column="1" VerticalAlignment="Top" HorizontalAlignment="Right"
+                Margin="0,16,32,0" Padding="16,11" CornerRadius="12"
+                Background="{DynamicResource SidebarBrush}" Visibility="Collapsed" Panel.ZIndex="99"
+                MaxWidth="420">
+            <StackPanel Orientation="Horizontal">
+                <Border Width="26" Height="26" CornerRadius="8" Background="{DynamicResource LimeFillBrush}"
+                        VerticalAlignment="Center">
+                    <TextBlock Text="+" FontSize="17" FontWeight="Bold" Foreground="{DynamicResource OnAccentBrush}"
+                               HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+                <StackPanel Margin="11,0,0,0" VerticalAlignment="Center">
+                    <TextBlock Text="新课程已送达" FontSize="12" FontWeight="Bold" Foreground="White" />
+                    <TextBlock x:Name="InboxToastText" FontSize="11" Foreground="#B8B4AB" Margin="0,2,0,0"
+                               TextTrimming="CharacterEllipsis" />
+                </StackPanel>
+            </StackPanel>
+        </Border>
+        <!-- 全站词卡：所有页面的单词都弹这一张，贴着被点的词放 -->
+        <Border x:Name="GlobalWordCard" Grid.ColumnSpan="2" HorizontalAlignment="Left"
+                VerticalAlignment="Top" Width="310" Margin="0" Visibility="Collapsed"
+                Panel.ZIndex="120">
+            <Border Style="{StaticResource CardFlat}" Background="{DynamicResource CardBrush}"
+                    Padding="18,14">
+                <StackPanel>
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock x:Name="GlobalWordCardWord" FontSize="24" FontWeight="Bold"
+                                   TextWrapping="Wrap" Margin="0,0,24,0" />
+                        <Button Grid.Column="1" Content="×" Style="{StaticResource LinkButton}"
+                                FontSize="18" Padding="2,0" VerticalAlignment="Top"
+                                ToolTip="关闭词卡" Click="CloseGlobalWordCard_Click" />
+                    </Grid>
+                    <TextBlock x:Name="GlobalWordCardPhonetic" FontSize="13.5" FontWeight="SemiBold"
+                               Foreground="{DynamicResource MutedBrush}" Margin="0,2,0,0" />
+                    <TextBlock x:Name="GlobalWordCardPos" FontSize="11.5" FontWeight="Bold"
+                               Foreground="{DynamicResource LimeDarkBrush}" Margin="0,4,0,0" />
+                    <TextBlock x:Name="GlobalWordCardForms" FontSize="11.5" Foreground="{DynamicResource MutedBrush}"
+                               TextWrapping="Wrap" Margin="0,4,0,0" Visibility="Collapsed" />
+                    <TextBlock x:Name="GlobalWordCardMeaning" FontSize="14" TextWrapping="Wrap"
+                               LineHeight="21" Margin="0,6,0,0" />
+                    <TextBlock x:Name="GlobalWordCardRole" FontSize="11"
+                               Foreground="{DynamicResource PurpleBrush}" Margin="0,7,0,0"
+                               TextWrapping="Wrap" />
+                    <TextBlock x:Name="GlobalWordCardSource" FontSize="10.5"
+                               Foreground="{DynamicResource MutedBrush}" Margin="0,2,0,0"
+                               TextWrapping="Wrap" />
+                    <StackPanel Orientation="Horizontal" Margin="0,7,0,0">
+                        <Button Content="再读一遍" Style="{StaticResource LinkButton}" FontSize="12"
+                                Click="GlobalWordSpeak_Click" />
+                        <Button x:Name="GlobalWordVolumeButton" Content="音量 · 大声"
+                                Style="{StaticResource LinkButton}" FontSize="12" Margin="14,0,0,0"
+                                Click="GlobalWordVolume_Click"
+                                ToolTip="点一下循环切换朗读音量" />
+                        <Button x:Name="GlobalWordRateButton" Content="速度 · 正常"
+                                Style="{StaticResource LinkButton}" FontSize="12" Margin="14,0,0,0"
+                                Click="GlobalWordRate_Click"
+                                ToolTip="点一下在正常和慢速之间切换" />
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </Border>
+    </Grid>
+</Window>

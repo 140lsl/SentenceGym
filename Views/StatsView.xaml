@@ -1,0 +1,437 @@
+<UserControl x:Class="SentenceGym.Views.StatsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Padding="0,0,8,0">
+        <StackPanel>
+            <!-- 第一屏只留两句：连续了几天、今天裸说了几句 -->
+            <Grid Margin="0,0,0,4">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="14" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <ContentControl Grid.Column="0" Style="{StaticResource CardShadow}" Padding="18">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Border Width="46" Height="46" CornerRadius="12" Background="{DynamicResource LimeFillBrush}"
+                                BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2">
+                            <TextBlock Text="连" FontSize="17" FontWeight="Bold"
+                                       Foreground="{DynamicResource OnAccentBrush}"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <StackPanel Grid.Column="1" Margin="14,0,0,0" VerticalAlignment="Center">
+                            <TextBlock Text="连续学习" Style="{StaticResource Caption}" />
+                            <TextBlock x:Name="StreakValue" Text="0 天" FontSize="30" FontWeight="Bold" Margin="0,2,0,0" />
+                            <TextBlock Text="每周 1 天休息日" FontSize="10.5" Foreground="{DynamicResource MutedBrush}"
+                                       Margin="0,2,0,0" />
+                        </StackPanel>
+                    </Grid>
+                </ContentControl>
+
+                <ContentControl Grid.Column="2" Style="{StaticResource CardShadow}" Padding="18">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Border Width="46" Height="46" CornerRadius="12" Background="{DynamicResource CoralFillBrush}"
+                                BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2">
+                            <TextBlock Text="练" FontSize="17" FontWeight="Bold"
+                                       Foreground="{DynamicResource OnAccentBrush}"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <StackPanel Grid.Column="1" Margin="14,0,0,0" VerticalAlignment="Center">
+                            <TextBlock Text="今天裸说" Style="{StaticResource Caption}" />
+                            <TextBlock x:Name="BareTodayValue" Text="0 / 8" FontSize="30" FontWeight="Bold" Margin="0,2,0,0" />
+                            <TextBlock x:Name="BareTodayHint" Text="已练 0 句 · 不看提示一次说对"
+                                       FontSize="10.5" Foreground="{DynamicResource MutedBrush}" Margin="0,2,0,0"
+                                       TextTrimming="CharacterEllipsis" />
+                            <TextBlock x:Name="SayTodayLine" Text="" Visibility="Collapsed"
+                                       FontSize="10.5" FontWeight="SemiBold" Foreground="{DynamicResource LimeDarkBrush}"
+                                       Margin="0,4,0,0" TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                    </Grid>
+                </ContentControl>
+            </Grid>
+
+            <!-- 只盯一个数：这周有几句话是不看提示说出来的 -->
+            <ContentControl Style="{StaticResource CardShadow}" Padding="18" Margin="0,16,0,0">
+                <StackPanel>
+                    <Grid>
+                        <StackPanel>
+                            <TextBlock Text="裸说 · 最近 7 天" Style="{StaticResource SectionTitle}" FontSize="16" />
+                            <TextBlock x:Name="BareWeekSentence" Text="今天还没裸说过 · 说一句就亮"
+                                       Style="{StaticResource Caption}" FontSize="12" Margin="0,5,0,0" />
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                            <TextBlock x:Name="BareWeekTotal" Text="0" FontFamily="Bahnschrift"
+                                       FontSize="26" FontWeight="Bold" Foreground="{DynamicResource CoralBrush}"
+                                       VerticalAlignment="Bottom" />
+                            <TextBlock Text="句 · 这周" FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                       Margin="6,0,0,4" VerticalAlignment="Bottom" />
+                        </StackPanel>
+                    </Grid>
+
+                    <ItemsControl x:Name="BareWeekBars" Margin="0,10,0,0">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <UniformGrid Columns="7" />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <StackPanel Margin="6,0">
+                                    <TextBlock Text="{Binding Count}" FontSize="12" FontWeight="SemiBold"
+                                               HorizontalAlignment="Center" Foreground="{Binding CountBrush}" />
+                                    <Grid Height="46" Margin="0,4,0,0">
+                                        <Border Width="26" Height="46" CornerRadius="6,6,3,3"
+                                                Background="{DynamicResource SoftBrush}" Opacity="0.42"
+                                                HorizontalAlignment="Center" VerticalAlignment="Bottom" />
+                                        <Border Width="26" Height="{Binding BarHeight}" MinHeight="3" MaxHeight="46"
+                                                CornerRadius="6,6,3,3" Background="{Binding BarBrush}"
+                                                BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="1"
+                                                HorizontalAlignment="Center" VerticalAlignment="Bottom" />
+                                    </Grid>
+                                    <TextBlock Text="{Binding DayLabel}" FontSize="11"
+                                               HorizontalAlignment="Center" Foreground="{Binding DayBrush}"
+                                               Margin="0,6,0,0" />
+                                </StackPanel>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </StackPanel>
+            </ContentControl>
+
+            <!-- 其余数字统一收进第二屏，不跟第一屏抢注意力 -->
+            <Border Style="{StaticResource CardFlat}" Padding="16,12" Margin="0,16,0,0"
+                    Background="{DynamicResource CardBrush}">
+                <Grid>
+                    <StackPanel>
+                        <TextBlock Text="更多数据" FontSize="14" FontWeight="Bold" />
+                        <TextBlock Text="经验、正确率、7 天走势、复习证据、课程进度——要核对时再展开。"
+                                   Style="{StaticResource Caption}" FontSize="11.5" Margin="0,3,0,0" />
+                    </StackPanel>
+                    <Button x:Name="MoreStatsToggle" Content="展开" Style="{StaticResource SmallGhostButton}"
+                            HorizontalAlignment="Right" VerticalAlignment="Center"
+                            MinHeight="32" Padding="12,4" FontSize="12" Click="MoreStats_Click" />
+                </Grid>
+            </Border>
+
+            <StackPanel x:Name="MoreStatsPanel" Visibility="Collapsed">
+                <Grid Margin="0,16,0,4">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <ContentControl Grid.Column="0" Style="{StaticResource CardShadow}" Padding="16" Margin="0,0,12,0">
+                        <StackPanel>
+                            <TextBlock Text="累计经验" Style="{StaticResource Caption}" />
+                            <TextBlock x:Name="XpValue" Text="0" FontSize="26" FontWeight="Bold" Margin="0,4,0,0" />
+                            <TextBlock Text="XP" FontSize="10.5" Foreground="{DynamicResource MutedBrush}" />
+                        </StackPanel>
+                    </ContentControl>
+                    <ContentControl Grid.Column="1" Style="{StaticResource CardShadow}" Padding="16" Margin="0,0,12,0">
+                        <StackPanel>
+                            <TextBlock Text="已学句子" Style="{StaticResource Caption}" />
+                            <TextBlock x:Name="LearnedValue" Text="0" FontSize="26" FontWeight="Bold" Margin="0,4,0,0" />
+                            <TextBlock Text="接触过至少一次" FontSize="10.5" Foreground="{DynamicResource MutedBrush}" />
+                        </StackPanel>
+                    </ContentControl>
+                    <ContentControl Grid.Column="2" Style="{StaticResource CardShadow}" Padding="16" Margin="0,0,12,0">
+                        <StackPanel>
+                            <TextBlock Text="掌握句子" Style="{StaticResource Caption}" />
+                            <TextBlock x:Name="MasteredValue" Text="0" FontSize="26" FontWeight="Bold" Margin="0,4,0,0" />
+                            <TextBlock Text="复习等级 4 以上" FontSize="10.5" Foreground="{DynamicResource MutedBrush}" />
+                        </StackPanel>
+                    </ContentControl>
+                    <ContentControl Grid.Column="3" Style="{StaticResource CardShadow}" Padding="16">
+                        <StackPanel>
+                            <TextBlock Text="累计正确率" Style="{StaticResource Caption}" />
+                            <TextBlock x:Name="AccuracyValue" Text="0%" FontSize="26" FontWeight="Bold" Margin="0,4,0,0" />
+                            <TextBlock Text="按答题次数统计" FontSize="10.5" Foreground="{DynamicResource MutedBrush}" />
+                        </StackPanel>
+                    </ContentControl>
+                </Grid>
+
+            <ContentControl Style="{StaticResource CardShadow}" Padding="18" Margin="0,4,0,0">
+                <StackPanel>                    <Grid>
+                        <TextBlock Text="最近 7 天" Style="{StaticResource SectionTitle}" FontSize="15" />
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                            <TextBlock x:Name="WeekTotalText" Style="{StaticResource Caption}" FontSize="12"
+                                       VerticalAlignment="Center" Margin="0,0,10,0" />
+                            <RadioButton x:Name="WeekLineButton" Content="折线" Tag="line" IsChecked="True"
+                                         GroupName="WeekChartMode" Style="{StaticResource SegmentRadio}"
+                                         Click="WeekMode_Click" />
+                            <RadioButton x:Name="WeekBarButton" Content="柱状" Tag="bar"
+                                         GroupName="WeekChartMode" Style="{StaticResource SegmentRadio}"
+                                         Click="WeekMode_Click" />
+                            <RadioButton x:Name="WeekPieButton" Content="饼图" Tag="pie"
+                                         GroupName="WeekChartMode" Style="{StaticResource SegmentRadio}"
+                                         Click="WeekMode_Click" />
+                            <Button x:Name="WeekToggle" Content="按天明细" Style="{StaticResource SmallGhostButton}"
+                                    MinHeight="28" Padding="10,2" FontSize="11.5" Margin="8,0,0,0"
+                                    Click="WeekToggle_Click" />
+                        </StackPanel>
+                    </Grid>
+
+                    <!-- 三种画法共用同一组 7 天数据：折线看走势，柱状看单日，饼图看占比 -->
+                    <Grid Margin="0,12,0,0" Height="150">
+                        <Grid x:Name="WeekBarPanel" Visibility="Collapsed">
+                            <Border Height="1.2" VerticalAlignment="Bottom" Margin="0,0,0,25"
+                                    Background="{DynamicResource SoftBrush}" />
+                            <ItemsControl x:Name="WeekMiniChart">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <UniformGrid Columns="7" />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid Margin="8,0">
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="Auto" />
+                                                <RowDefinition Height="88" />
+                                                <RowDefinition Height="Auto" />
+                                            </Grid.RowDefinitions>
+
+                                            <TextBlock Text="{Binding Count}" FontSize="12.5" FontWeight="SemiBold"
+                                                       HorizontalAlignment="Center" Foreground="{Binding CountBrush}"
+                                                       Margin="0,0,0,5" />
+
+                                            <Grid Grid.Row="1">
+                                                <Border Width="34" Height="84" CornerRadius="7,7,3,3"
+                                                        Background="{DynamicResource SoftBrush}" Opacity="0.42"
+                                                        HorizontalAlignment="Center" VerticalAlignment="Bottom" />
+                                                <Border Width="34" Height="{Binding BarHeight}" MaxHeight="84"
+                                                        MinHeight="4" CornerRadius="7,7,3,3"
+                                                        Background="{Binding BarBrush}"
+                                                        BorderBrush="{DynamicResource OutlineBrush}"
+                                                        BorderThickness="1"
+                                                        HorizontalAlignment="Center" VerticalAlignment="Bottom" />
+                                            </Grid>
+
+                                            <TextBlock Grid.Row="2" Text="{Binding DayLabel}" FontSize="12"
+                                                       HorizontalAlignment="Center" Foreground="{Binding DayBrush}"
+                                                       Margin="0,8,0,0" />
+                                        </Grid>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </Grid>
+
+                        <Canvas x:Name="WeekLinePanel" SizeChanged="WeekLine_SizeChanged" />
+                        <Canvas x:Name="WeekPiePanel" Visibility="Collapsed" SizeChanged="WeekPie_SizeChanged" />
+                    </Grid>
+
+                    <StackPanel x:Name="WeekDetailPanel" Visibility="Collapsed">
+                        <ItemsControl x:Name="WeekChart" Margin="0,10,0,0">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <UniformGrid Columns="7" />
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Grid Margin="0,0,0,0">
+                                        <Grid.RowDefinitions>
+                                            <RowDefinition Height="Auto" />
+                                            <RowDefinition Height="92" />
+                                            <RowDefinition Height="Auto" />
+                                        </Grid.RowDefinitions>
+
+                                        <TextBlock Text="{Binding Count}" FontSize="12.5" FontWeight="SemiBold"
+                                                   HorizontalAlignment="Center" Foreground="{Binding CountBrush}"
+                                                   Margin="0,0,0,8" />
+
+                                        <Grid Grid.Row="1">
+                                            <Border Height="1.5" VerticalAlignment="Bottom"
+                                                    Background="#E4DCCD" HorizontalAlignment="Stretch" />
+                                            <Border Width="34" Height="84" CornerRadius="6"
+                                                    Background="{DynamicResource SoftBrush}" Opacity="0.42"
+                                                    HorizontalAlignment="Center" VerticalAlignment="Bottom" />
+                                            <Border Width="34" Height="{Binding BarHeight}" MaxHeight="84"
+                                                    CornerRadius="6"
+                                                    Background="{Binding BarBrush}"
+                                                    BorderBrush="{DynamicResource OutlineBrush}"
+                                                    BorderThickness="1"
+                                                    HorizontalAlignment="Center" VerticalAlignment="Bottom" />
+                                        </Grid>
+
+                                        <TextBlock Grid.Row="2" Text="{Binding DayLabel}" FontSize="12.5"
+                                                   HorizontalAlignment="Center" Foreground="{Binding DayBrush}"
+                                                   Margin="0,9,0,0" />
+                                    </Grid>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </StackPanel>
+            </ContentControl>
+
+            <!-- 复习证据：保持率、反应时间、错因分布 / 近 7 天趋势 -->
+            <ContentControl Style="{StaticResource CardShadow}" Padding="18" Margin="0,16,0,0">
+                <StackPanel>
+                    <Grid>
+                        <StackPanel>
+                            <TextBlock Text="复习证据" Style="{StaticResource SectionTitle}" FontSize="16" />
+                            <TextBlock Text="保持率看重复句，反应时间看最近答题，错题看近 7 天趋势。"
+                                       Style="{StaticResource Caption}" FontSize="12" Margin="0,3,0,0" />
+                        </StackPanel>
+                        <Border Style="{StaticResource Pill}" HorizontalAlignment="Right" VerticalAlignment="Top"
+                                Padding="9,4">
+                            <TextBlock Text="记忆账本 · 只算真实答题" FontSize="10.5" FontWeight="Bold" />
+                        </Border>
+                    </Grid>
+
+                    <Grid Margin="0,14,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="1.05*" />
+                            <ColumnDefinition Width="10" />
+                            <ColumnDefinition Width="1.05*" />
+                            <ColumnDefinition Width="10" />
+                            <ColumnDefinition Width="1.05*" />
+                            <ColumnDefinition Width="16" />
+                            <ColumnDefinition Width="1.55*" />
+                        </Grid.ColumnDefinitions>
+
+                        <Border Grid.Column="0" Style="{StaticResource CardFlat}" Padding="12" Background="{DynamicResource LimeFillBrush}">
+                            <StackPanel>
+                                <TextBlock Text="保持率" Style="{StaticResource Caption}" />
+                                <TextBlock x:Name="EvidenceRetentionText" Text="—" FontSize="30" FontWeight="Bold"
+                                           Margin="0,4,0,0" />
+                                <TextBlock x:Name="EvidenceRetentionHint" Text="还没有重复句样本"
+                                           FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                           TextWrapping="Wrap" Margin="0,3,0,0" />
+                            </StackPanel>
+                        </Border>
+
+                        <Border Grid.Column="2" Style="{StaticResource CardFlat}" Padding="12" Background="{DynamicResource SkyFillBrush}">
+                            <StackPanel>
+                                <TextBlock Text="反应时间" Style="{StaticResource Caption}" />
+                                <TextBlock x:Name="EvidenceResponseText" Text="—" FontSize="30" FontWeight="Bold"
+                                           Margin="0,4,0,0" />
+                                <TextBlock x:Name="EvidenceResponseHint" Text="还没有有效反应时间"
+                                           FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                           TextWrapping="Wrap" Margin="0,3,0,0" />
+                            </StackPanel>
+                        </Border>
+
+                        <Border Grid.Column="4" Style="{StaticResource CardFlat}" Padding="12" Background="{DynamicResource YellowFillBrush}">
+                            <StackPanel>
+                                <TextBlock Text="近 7 天错题" Style="{StaticResource Caption}" />
+                                <TextBlock x:Name="EvidenceErrorText" Text="0" FontSize="30" FontWeight="Bold"
+                                           Margin="0,4,0,0" />
+                                <TextBlock x:Name="EvidenceErrorHint" Text="近 7 天没有错题"
+                                           FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                           TextWrapping="Wrap" Margin="0,3,0,0" />
+                            </StackPanel>
+                        </Border>
+
+                        <StackPanel Grid.Column="6">
+                            <TextBlock Text="近 7 天错题趋势" FontSize="12" FontWeight="Bold" />
+                            <ItemsControl x:Name="EvidenceErrorBars" Height="72" Margin="0,5,0,0">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <UniformGrid Columns="7" />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid>
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="16" />
+                                                <RowDefinition Height="42" />
+                                                <RowDefinition Height="14" />
+                                            </Grid.RowDefinitions>
+                                            <TextBlock Text="{Binding Count}" FontSize="10" FontWeight="SemiBold"
+                                                       HorizontalAlignment="Center" VerticalAlignment="Center"
+                                                       Foreground="{DynamicResource MutedBrush}" />
+                                            <Grid Grid.Row="1">
+                                                <Border Width="13" Height="{Binding BarHeight}" MinHeight="2"
+                                                        CornerRadius="4,4,2,2"
+                                                        Background="{DynamicResource CoralBrush}"
+                                                        BorderBrush="{DynamicResource OutlineBrush}"
+                                                        BorderThickness="1"
+                                                        HorizontalAlignment="Center" VerticalAlignment="Bottom" />
+                                            </Grid>
+                                            <TextBlock Grid.Row="2" Text="{Binding DayLabel}" FontSize="10"
+                                                       HorizontalAlignment="Center" Foreground="{DynamicResource MutedBrush}" />
+                                        </Grid>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                            <TextBlock x:Name="EvidenceTopReasons" Text="暂无错题样本"
+                                       FontSize="10.5" Foreground="{DynamicResource MutedBrush}"
+                                       TextWrapping="Wrap" TextTrimming="CharacterEllipsis"
+                                       Margin="0,4,0,0" />
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+            </ContentControl>
+
+            <ContentControl Style="{StaticResource CardShadow}" Padding="20" Margin="0,16,0,0">
+                <StackPanel>
+                    <Grid>
+                        <StackPanel>
+                            <TextBlock Text="课程进度" Style="{StaticResource SectionTitle}" FontSize="16" />
+                            <TextBlock Text="按课程看已学与掌握，展开后逐行核对。" Style="{StaticResource Caption}"
+                                       FontSize="12" Margin="0,3,0,0" />
+                        </StackPanel>
+                        <Button x:Name="DeckProgressToggle" Content="展开" Style="{StaticResource SmallGhostButton}"
+                                HorizontalAlignment="Right" VerticalAlignment="Center"
+                                MinHeight="28" Padding="10,2" FontSize="11.5" Click="DeckProgressToggle_Click" />
+                    </Grid>
+
+                    <StackPanel x:Name="DeckProgressPanel" Visibility="Collapsed" Margin="0,14,0,0">
+                        <ItemsControl x:Name="DeckProgressList">
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Grid Margin="0,0,0,9">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="210" />
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="52" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel VerticalAlignment="Center">
+                                            <TextBlock Text="{Binding Title}" FontSize="12.5" FontWeight="Bold"
+                                                       TextTrimming="CharacterEllipsis" />
+                                            <TextBlock Text="{Binding Detail}" Style="{StaticResource Caption}"
+                                                       FontSize="10.5" Margin="0,2,0,0"
+                                                       TextTrimming="CharacterEllipsis" />
+                                        </StackPanel>
+                                        <TextBlock Grid.Column="2" Text="{Binding Percent, StringFormat={}{0:F0}%}"
+                                                   FontSize="12" FontWeight="Bold" VerticalAlignment="Center"
+                                                   HorizontalAlignment="Right" Width="48" />
+                                    </Grid>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </StackPanel>
+                </StackPanel>
+            </ContentControl>
+            </StackPanel>
+
+            <Border Style="{StaticResource CardFlat}" Padding="18" Margin="0,16,0,0" Background="{DynamicResource CardBrush}">
+                <Grid>
+                    <StackPanel>
+                        <TextBlock Text="重置学习数据" FontSize="14" FontWeight="Bold" />
+                        <TextBlock Text="清空经验、连续天数、复习计划与自定义课程，回到全新状态。"
+                                   Style="{StaticResource Caption}" Margin="0,4,0,0" />
+                    </StackPanel>
+                    <Button Content="重置" Style="{StaticResource DangerButton}" HorizontalAlignment="Right"
+                            VerticalAlignment="Center" MinHeight="36" Padding="14,6" FontSize="12" Click="Reset_Click" />
+                </Grid>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

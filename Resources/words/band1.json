@@ -1,0 +1,1799 @@
+{
+  "band": 1,
+  "label": "第 1–300 位 · 骨架词",
+  "note": "口语里出现最多的功能词与万能动词。学会这一档，日常对话的句子骨架就通了。",
+  "words": [
+    {
+      "w": "the",
+      "i": "/ðə/",
+      "p": "art.",
+      "z": "这个；那个（特指）",
+      "e": "The bus is late.",
+      "ez": "公交车晚点了。"
+    },
+    {
+      "w": "a",
+      "i": "/ə/",
+      "p": "art.",
+      "z": "一个（泛指）",
+      "e": "I need a pen.",
+      "ez": "我需要一支笔。"
+    },
+    {
+      "w": "be",
+      "i": "/biː/",
+      "p": "v.",
+      "z": "是；在",
+      "e": "Don't be late for the meeting.",
+      "ez": "开会别迟到。"
+    },
+    {
+      "w": "is",
+      "i": "/ɪz/",
+      "p": "v.",
+      "z": "是（第三人称单数）",
+      "e": "She is my sister.",
+      "ez": "她是我妹妹。"
+    },
+    {
+      "w": "was",
+      "i": "/wʌz/",
+      "p": "v.",
+      "z": "是（过去式）",
+      "e": "The film was better than I expected.",
+      "ez": "这部电影比我预想的好。"
+    },
+    {
+      "w": "I",
+      "i": "/aɪ/",
+      "p": "pron.",
+      "z": "我",
+      "e": "I called you three times yesterday.",
+      "ez": "我昨天给你打了三次电话。"
+    },
+    {
+      "w": "you",
+      "i": "/juː/",
+      "p": "pron.",
+      "z": "你；你们",
+      "e": "Can you help me?",
+      "ez": "你能帮我吗？"
+    },
+    {
+      "w": "it",
+      "i": "/ɪt/",
+      "p": "pron.",
+      "z": "它",
+      "e": "It doesn't matter to me at all.",
+      "ez": "这事对我来说一点都不重要。"
+    },
+    {
+      "w": "we",
+      "i": "/wiː/",
+      "p": "pron.",
+      "z": "我们",
+      "e": "We are late for the train.",
+      "ez": "我们赶不上火车了。"
+    },
+    {
+      "w": "they",
+      "i": "/ðeɪ/",
+      "p": "pron.",
+      "z": "他们",
+      "e": "They live next door.",
+      "ez": "他们住隔壁。"
+    },
+    {
+      "w": "he",
+      "i": "/hiː/",
+      "p": "pron.",
+      "z": "他",
+      "e": "He is my boss.",
+      "ez": "他是我上司。"
+    },
+    {
+      "w": "she",
+      "i": "/ʃiː/",
+      "p": "pron.",
+      "z": "她",
+      "e": "She called you twice this morning.",
+      "ez": "她今早给你打了两次电话。"
+    },
+    {
+      "w": "this",
+      "i": "/ðɪs/",
+      "p": "det.",
+      "z": "这个",
+      "e": "This way leads to the station.",
+      "ez": "这条路通往车站。"
+    },
+    {
+      "w": "that",
+      "i": "/ðæt/",
+      "p": "det.",
+      "z": "那个",
+      "e": "That sounds good to me.",
+      "ez": "我觉得那听起来不错。"
+    },
+    {
+      "w": "here",
+      "i": "/hɪr/",
+      "p": "adv.",
+      "z": "这里",
+      "e": "Come here and sit down.",
+      "ez": "过来坐下。"
+    },
+    {
+      "w": "there",
+      "i": "/ðer/",
+      "p": "adv.",
+      "z": "那里",
+      "e": "Put it there on the table.",
+      "ez": "就放在那张桌子上。"
+    },
+    {
+      "w": "my",
+      "i": "/maɪ/",
+      "p": "pron.",
+      "z": "我的",
+      "e": "This is my bag.",
+      "ez": "这是我的包。"
+    },
+    {
+      "w": "your",
+      "i": "/jʊr/",
+      "p": "pron.",
+      "z": "你的",
+      "e": "Is this your seat?",
+      "ez": "这是你的座位吗？"
+    },
+    {
+      "w": "and",
+      "i": "/ənd/",
+      "p": "conj.",
+      "z": "和；然后",
+      "e": "You and me can talk tomorrow.",
+      "ez": "你和我明天可以谈谈。"
+    },
+    {
+      "w": "but",
+      "i": "/bʌt/",
+      "p": "conj.",
+      "z": "但是",
+      "e": "I'm tired but happy.",
+      "ez": "我累但开心。"
+    },
+    {
+      "w": "or",
+      "i": "/ɔːr/",
+      "p": "conj.",
+      "z": "或者",
+      "e": "Tea or coffee, which do you want?",
+      "ez": "茶还是咖啡，你要哪个？"
+    },
+    {
+      "w": "so",
+      "i": "/soʊ/",
+      "p": "adv.",
+      "z": "所以；这么",
+      "e": "It's so hot outside today.",
+      "ez": "今天外面太热了。"
+    },
+    {
+      "w": "because",
+      "i": "/bɪˈkɔːz/",
+      "p": "conj.",
+      "z": "因为",
+      "e": "I'm late because of the traffic.",
+      "ez": "我因为堵车迟到了。"
+    },
+    {
+      "w": "if",
+      "i": "/ɪf/",
+      "p": "conj.",
+      "z": "如果",
+      "e": "Call me if you need help.",
+      "ez": "需要帮忙就打给我。"
+    },
+    {
+      "w": "when",
+      "i": "/wen/",
+      "p": "adv.",
+      "z": "什么时候",
+      "e": "When are you free?",
+      "ez": "你什么时候有空？"
+    },
+    {
+      "w": "where",
+      "i": "/wer/",
+      "p": "adv.",
+      "z": "哪里",
+      "e": "Where do you live?",
+      "ez": "你住在哪儿？"
+    },
+    {
+      "w": "what",
+      "i": "/wʌt/",
+      "p": "pron.",
+      "z": "什么",
+      "e": "What do you mean?",
+      "ez": "你什么意思？"
+    },
+    {
+      "w": "who",
+      "i": "/huː/",
+      "p": "pron.",
+      "z": "谁",
+      "e": "Who is it at the door?",
+      "ez": "门口是谁？"
+    },
+    {
+      "w": "why",
+      "i": "/waɪ/",
+      "p": "adv.",
+      "z": "为什么",
+      "e": "Why not try again tomorrow?",
+      "ez": "为什么不明天再试一次？"
+    },
+    {
+      "w": "how",
+      "i": "/haʊ/",
+      "p": "adv.",
+      "z": "怎样",
+      "e": "How was your day?",
+      "ez": "你今天过得怎么样？"
+    },
+    {
+      "w": "which",
+      "i": "/wɪtʃ/",
+      "p": "pron.",
+      "z": "哪一个",
+      "e": "Which one do you want?",
+      "ez": "你要哪一个？"
+    },
+    {
+      "w": "in",
+      "i": "/ɪn/",
+      "p": "prep.",
+      "z": "在……里",
+      "e": "I'm in the car.",
+      "ez": "我在车里。"
+    },
+    {
+      "w": "on",
+      "i": "/ɑːn/",
+      "p": "prep.",
+      "z": "在……上",
+      "e": "It's on the table.",
+      "ez": "在桌上。"
+    },
+    {
+      "w": "at",
+      "i": "/æt/",
+      "p": "prep.",
+      "z": "在（某一点）",
+      "e": "See you at six.",
+      "ez": "六点见。"
+    },
+    {
+      "w": "to",
+      "i": "/tuː/",
+      "p": "prep.",
+      "z": "朝；到",
+      "e": "I'm going to work.",
+      "ez": "我去上班。"
+    },
+    {
+      "w": "from",
+      "i": "/frʌm/",
+      "p": "prep.",
+      "z": "从",
+      "e": "Where are you from?",
+      "ez": "你来自哪里？"
+    },
+    {
+      "w": "with",
+      "i": "/wɪð/",
+      "p": "prep.",
+      "z": "和；用",
+      "e": "Come with me to the office.",
+      "ez": "跟我一起去办公室。"
+    },
+    {
+      "w": "without",
+      "i": "/wɪˈðaʊt/",
+      "p": "prep.",
+      "z": "没有",
+      "e": "I can't do it without you.",
+      "ez": "没有你我不行。"
+    },
+    {
+      "w": "for",
+      "i": "/fɔːr/",
+      "p": "prep.",
+      "z": "为了；给",
+      "e": "This is for you.",
+      "ez": "这是给你的。"
+    },
+    {
+      "w": "about",
+      "i": "/əˈbaʊt/",
+      "p": "prep.",
+      "z": "关于",
+      "e": "What are you talking about?",
+      "ez": "你在说什么？"
+    },
+    {
+      "w": "of",
+      "i": "/ʌv/",
+      "p": "prep.",
+      "z": "……的",
+      "e": "A cup of tea.",
+      "ez": "一杯茶。"
+    },
+    {
+      "w": "by",
+      "i": "/baɪ/",
+      "p": "prep.",
+      "z": "通过；在……旁边",
+      "e": "By the way, I found your key.",
+      "ez": "顺便说一下，我找到你的钥匙了。"
+    },
+    {
+      "w": "into",
+      "i": "/ˈɪntuː/",
+      "p": "prep.",
+      "z": "进入",
+      "e": "Get into the car.",
+      "ez": "上车。"
+    },
+    {
+      "w": "out",
+      "i": "/aʊt/",
+      "p": "adv.",
+      "z": "出去",
+      "e": "Let's go out for dinner tonight.",
+      "ez": "今晚我们出去吃饭吧。"
+    },
+    {
+      "w": "up",
+      "i": "/ʌp/",
+      "p": "adv.",
+      "z": "向上",
+      "e": "Look up at the sky.",
+      "ez": "抬头看天空。"
+    },
+    {
+      "w": "down",
+      "i": "/daʊn/",
+      "p": "adv.",
+      "z": "向下",
+      "e": "Calm down and tell me everything.",
+      "ez": "冷静下来，把事情都告诉我。"
+    },
+    {
+      "w": "over",
+      "i": "/ˈoʊvər/",
+      "p": "prep.",
+      "z": "在……上方；过来",
+      "e": "Come over tonight if you are free.",
+      "ez": "今晚有空就过来。"
+    },
+    {
+      "w": "under",
+      "i": "/ˈʌndər/",
+      "p": "prep.",
+      "z": "在……下面",
+      "e": "It's under the bed.",
+      "ez": "在床底下。"
+    },
+    {
+      "w": "between",
+      "i": "/bɪˈtwiːn/",
+      "p": "prep.",
+      "z": "在……之间",
+      "e": "Between you and me.",
+      "ez": "就我们俩知道。"
+    },
+    {
+      "w": "before",
+      "i": "/bɪˈfɔːr/",
+      "p": "prep.",
+      "z": "在……之前",
+      "e": "Before you go, sign this form.",
+      "ez": "走之前把这张表签了。"
+    },
+    {
+      "w": "after",
+      "i": "/ˈæftər/",
+      "p": "prep.",
+      "z": "在……之后",
+      "e": "After work, let's grab a coffee.",
+      "ez": "下班后我们去喝杯咖啡。"
+    },
+    {
+      "w": "now",
+      "i": "/naʊ/",
+      "p": "adv.",
+      "z": "现在",
+      "e": "I'm busy now, call me later.",
+      "ez": "我现在忙，晚点打给我。"
+    },
+    {
+      "w": "then",
+      "i": "/ðen/",
+      "p": "adv.",
+      "z": "然后；那时",
+      "e": "And then what did you say?",
+      "ez": "然后你说了什么？"
+    },
+    {
+      "w": "today",
+      "i": "/təˈdeɪ/",
+      "p": "adv.",
+      "z": "今天",
+      "e": "See you today at the station.",
+      "ez": "今天车站见。"
+    },
+    {
+      "w": "tomorrow",
+      "i": "/təˈmɑːroʊ/",
+      "p": "adv.",
+      "z": "明天",
+      "e": "I'll call you tomorrow.",
+      "ez": "我明天打给你。"
+    },
+    {
+      "w": "yesterday",
+      "i": "/ˈjestərdeɪ/",
+      "p": "adv.",
+      "z": "昨天",
+      "e": "I saw him yesterday.",
+      "ez": "我昨天见到他了。"
+    },
+    {
+      "w": "soon",
+      "i": "/suːn/",
+      "p": "adv.",
+      "z": "不久",
+      "e": "See you soon, take care.",
+      "ez": "回头见，保重。"
+    },
+    {
+      "w": "later",
+      "i": "/ˈleɪtər/",
+      "p": "adv.",
+      "z": "稍后",
+      "e": "Talk to you later.",
+      "ez": "待会儿聊。"
+    },
+    {
+      "w": "very",
+      "i": "/ˈveri/",
+      "p": "adv.",
+      "z": "非常",
+      "e": "It's very kind of you.",
+      "ez": "你真好。"
+    },
+    {
+      "w": "really",
+      "i": "/ˈriːəli/",
+      "p": "adv.",
+      "z": "真的；确实",
+      "e": "I really like it.",
+      "ez": "我真的很喜欢。"
+    },
+    {
+      "w": "just",
+      "i": "/dʒʌst/",
+      "p": "adv.",
+      "z": "只是；刚刚",
+      "e": "I just got here.",
+      "ez": "我刚到。"
+    },
+    {
+      "w": "only",
+      "i": "/ˈoʊnli/",
+      "p": "adv.",
+      "z": "仅仅",
+      "e": "Only you can answer that question.",
+      "ez": "只有你能回答那个问题。"
+    },
+    {
+      "w": "still",
+      "i": "/stɪl/",
+      "p": "adv.",
+      "z": "仍然",
+      "e": "Are you still there?",
+      "ez": "你还在吗？"
+    },
+    {
+      "w": "already",
+      "i": "/ɔːlˈredi/",
+      "p": "adv.",
+      "z": "已经",
+      "e": "I've already eaten, thanks.",
+      "ez": "我已经吃过了，谢谢。"
+    },
+    {
+      "w": "again",
+      "i": "/əˈɡen/",
+      "p": "adv.",
+      "z": "再次",
+      "e": "Say it again a bit slower.",
+      "ez": "再慢一点说一遍。"
+    },
+    {
+      "w": "always",
+      "i": "/ˈɔːlweɪz/",
+      "p": "adv.",
+      "z": "总是",
+      "e": "He's always late for class.",
+      "ez": "他上课总是迟到。"
+    },
+    {
+      "w": "usually",
+      "i": "/ˈjuːʒuəli/",
+      "p": "adv.",
+      "z": "通常",
+      "e": "I usually walk to work.",
+      "ez": "我通常走路上班。"
+    },
+    {
+      "w": "often",
+      "i": "/ˈɔːfn/",
+      "p": "adv.",
+      "z": "经常",
+      "e": "How often do you exercise?",
+      "ez": "你多久锻炼一次？"
+    },
+    {
+      "w": "sometimes",
+      "i": "/ˈsʌmtaɪmz/",
+      "p": "adv.",
+      "z": "有时",
+      "e": "Sometimes I cook at home.",
+      "ez": "我有时在家做饭。"
+    },
+    {
+      "w": "never",
+      "i": "/ˈnevər/",
+      "p": "adv.",
+      "z": "从不",
+      "e": "I never eat out.",
+      "ez": "我从不在外面吃。"
+    },
+    {
+      "w": "too",
+      "i": "/tuː/",
+      "p": "adv.",
+      "z": "也；太",
+      "e": "I want to go too, please.",
+      "ez": "我也想去，拜托。"
+    },
+    {
+      "w": "also",
+      "i": "/ˈɔːlsoʊ/",
+      "p": "adv.",
+      "z": "也",
+      "e": "She also works here.",
+      "ez": "她也在这儿工作。"
+    },
+    {
+      "w": "some",
+      "i": "/sʌm/",
+      "p": "det.",
+      "z": "一些",
+      "e": "I need some water.",
+      "ez": "我需要点水。"
+    },
+    {
+      "w": "any",
+      "i": "/ˈeni/",
+      "p": "det.",
+      "z": "任何；一些（疑问/否定）",
+      "e": "Do you have any questions?",
+      "ez": "你有什么问题吗？"
+    },
+    {
+      "w": "all",
+      "i": "/ɔːl/",
+      "p": "det.",
+      "z": "全部",
+      "e": "That's all for today's lesson.",
+      "ez": "今天的课就到这里。"
+    },
+    {
+      "w": "many",
+      "i": "/ˈmeni/",
+      "p": "det.",
+      "z": "许多（可数）",
+      "e": "Many people came to the party.",
+      "ez": "很多人来参加了聚会。"
+    },
+    {
+      "w": "much",
+      "i": "/mʌtʃ/",
+      "p": "det.",
+      "z": "许多（不可数）",
+      "e": "I don't have much time left.",
+      "ez": "我剩下的时间不多了。"
+    },
+    {
+      "w": "few",
+      "i": "/fjuː/",
+      "p": "det.",
+      "z": "很少；几个",
+      "e": "Only a few minutes are left.",
+      "ez": "只剩几分钟了。"
+    },
+    {
+      "w": "other",
+      "i": "/ˈʌðər/",
+      "p": "det.",
+      "z": "其他的",
+      "e": "Do you have any other questions?",
+      "ez": "你还有其他问题吗？"
+    },
+    {
+      "w": "another",
+      "i": "/əˈnʌðər/",
+      "p": "det.",
+      "z": "另一个",
+      "e": "Give me another chance.",
+      "ez": "再给我一次机会。"
+    },
+    {
+      "w": "every",
+      "i": "/ˈevri/",
+      "p": "det.",
+      "z": "每个",
+      "e": "Every day I read ten pages.",
+      "ez": "我每天读十页。"
+    },
+    {
+      "w": "no",
+      "i": "/noʊ/",
+      "p": "det.",
+      "z": "没有；不",
+      "e": "No problem, I can wait.",
+      "ez": "没问题，我可以等。"
+    },
+    {
+      "w": "not",
+      "i": "/nɑːt/",
+      "p": "adv.",
+      "z": "不",
+      "e": "Why not come with us?",
+      "ez": "为什么不和我们一起来？"
+    },
+    {
+      "w": "can",
+      "i": "/kæn/",
+      "p": "modal",
+      "z": "能；可以",
+      "e": "Can you drive me to work?",
+      "ez": "你能开车送我去上班吗？"
+    },
+    {
+      "w": "could",
+      "i": "/kʊd/",
+      "p": "modal",
+      "z": "能（更委婉）",
+      "e": "Could you help me?",
+      "ez": "能帮我一下吗？"
+    },
+    {
+      "w": "will",
+      "i": "/wɪl/",
+      "p": "modal",
+      "z": "将要",
+      "e": "Will you be there at eight?",
+      "ez": "你八点到那儿吗？"
+    },
+    {
+      "w": "would",
+      "i": "/wʊd/",
+      "p": "modal",
+      "z": "会（委婉）",
+      "e": "Would you like some tea?",
+      "ez": "要来点茶吗？"
+    },
+    {
+      "w": "should",
+      "i": "/ʃʊd/",
+      "p": "modal",
+      "z": "应该",
+      "e": "You should rest for a while.",
+      "ez": "你应该休息一会儿。"
+    },
+    {
+      "w": "may",
+      "i": "/meɪ/",
+      "p": "modal",
+      "z": "可以；可能",
+      "e": "May I come in?",
+      "ez": "我可以进来吗？"
+    },
+    {
+      "w": "must",
+      "i": "/mʌst/",
+      "p": "modal",
+      "z": "必须",
+      "e": "You must try this.",
+      "ez": "你一定要试试这个。"
+    },
+    {
+      "w": "have",
+      "i": "/hæv/",
+      "p": "v.",
+      "z": "有",
+      "e": "Do you have time?",
+      "ez": "你有时间吗？"
+    },
+    {
+      "w": "do",
+      "i": "/duː/",
+      "p": "v.",
+      "z": "做",
+      "e": "What do you do?",
+      "ez": "你做什么工作？"
+    },
+    {
+      "w": "go",
+      "i": "/ɡoʊ/",
+      "p": "v.",
+      "z": "去",
+      "e": "Let's go home before it rains.",
+      "ez": "下雨前我们回家吧。"
+    },
+    {
+      "w": "come",
+      "i": "/kʌm/",
+      "p": "v.",
+      "z": "来",
+      "e": "Come on, we are going to be late.",
+      "ez": "快点，我们要迟到了。"
+    },
+    {
+      "w": "get",
+      "i": "/ɡet/",
+      "p": "v.",
+      "z": "得到；到达；拿",
+      "e": "I'll get it, don't worry.",
+      "ez": "我去拿，别担心。"
+    },
+    {
+      "w": "make",
+      "i": "/meɪk/",
+      "p": "v.",
+      "z": "做；使得",
+      "e": "Make yourself at home.",
+      "ez": "别客气，当自己家。"
+    },
+    {
+      "w": "take",
+      "i": "/teɪk/",
+      "p": "v.",
+      "z": "拿；花费；乘坐",
+      "e": "Take your time, we are not late.",
+      "ez": "慢慢来，我们没迟到。"
+    },
+    {
+      "w": "give",
+      "i": "/ɡɪv/",
+      "p": "v.",
+      "z": "给",
+      "e": "Give me a call.",
+      "ez": "给我打个电话。"
+    },
+    {
+      "w": "say",
+      "i": "/seɪ/",
+      "p": "v.",
+      "z": "说（说话的内容）",
+      "e": "What did you say?",
+      "ez": "你说什么？"
+    },
+    {
+      "w": "tell",
+      "i": "/tel/",
+      "p": "v.",
+      "z": "告诉（某人）",
+      "e": "Tell me more about your trip.",
+      "ez": "多告诉我一些你旅行的事。"
+    },
+    {
+      "w": "speak",
+      "i": "/spiːk/",
+      "p": "v.",
+      "z": "说（语言）",
+      "e": "Do you speak English?",
+      "ez": "你会说英语吗？"
+    },
+    {
+      "w": "talk",
+      "i": "/tɔːk/",
+      "p": "v./n.",
+      "z": "交谈",
+      "e": "Can we talk after the meeting?",
+      "ez": "我们散会后能谈谈吗？"
+    },
+    {
+      "w": "see",
+      "i": "/siː/",
+      "p": "v.",
+      "z": "看见；明白",
+      "e": "I see your point.",
+      "ez": "我明白你的意思。"
+    },
+    {
+      "w": "look",
+      "i": "/lʊk/",
+      "p": "v.",
+      "z": "看（主动去看）",
+      "e": "Look at this photo I took.",
+      "ez": "看看我拍的这张照片。"
+    },
+    {
+      "w": "watch",
+      "i": "/wɑːtʃ/",
+      "p": "v./n.",
+      "z": "观看（动态的东西）",
+      "e": "I watch movies at night.",
+      "ez": "我晚上看电影。"
+    },
+    {
+      "w": "hear",
+      "i": "/hɪr/",
+      "p": "v.",
+      "z": "听见（无意听到）",
+      "e": "I can't hear you.",
+      "ez": "我听不清你说话。"
+    },
+    {
+      "w": "listen",
+      "i": "/ˈlɪsn/",
+      "p": "v.",
+      "z": "听（主动去听）",
+      "e": "Listen to me for one minute.",
+      "ez": "听我说一分钟。"
+    },
+    {
+      "w": "know",
+      "i": "/noʊ/",
+      "p": "v.",
+      "z": "知道；认识",
+      "e": "I don't know yet.",
+      "ez": "我还不知道。"
+    },
+    {
+      "w": "think",
+      "i": "/θɪŋk/",
+      "p": "v.",
+      "z": "想；认为",
+      "e": "I think so, but I'm not sure.",
+      "ez": "我想是这样，但我不确定。"
+    },
+    {
+      "w": "want",
+      "i": "/wɑːnt/",
+      "p": "v.",
+      "z": "想要",
+      "e": "I want to go home.",
+      "ez": "我想回家。"
+    },
+    {
+      "w": "need",
+      "i": "/niːd/",
+      "p": "v.",
+      "z": "需要",
+      "e": "I need your help.",
+      "ez": "我需要你帮忙。"
+    },
+    {
+      "w": "like",
+      "i": "/laɪk/",
+      "p": "v.",
+      "z": "喜欢；像",
+      "e": "I like it here.",
+      "ez": "我喜欢这儿。"
+    },
+    {
+      "w": "love",
+      "i": "/lʌv/",
+      "p": "v./n.",
+      "z": "爱；很喜欢",
+      "e": "I love this song.",
+      "ez": "我很喜欢这首歌。"
+    },
+    {
+      "w": "feel",
+      "i": "/fiːl/",
+      "p": "v.",
+      "z": "感觉",
+      "e": "I feel tired after the long trip.",
+      "ez": "长途旅行后我觉得很累。"
+    },
+    {
+      "w": "find",
+      "i": "/faɪnd/",
+      "p": "v.",
+      "z": "找到",
+      "e": "I can't find my keys.",
+      "ez": "我找不到钥匙。"
+    },
+    {
+      "w": "work",
+      "i": "/wɜːrk/",
+      "p": "v./n.",
+      "z": "工作；奏效",
+      "e": "It works, we can use this app.",
+      "ez": "它有用，我们可以用这个应用。"
+    },
+    {
+      "w": "try",
+      "i": "/traɪ/",
+      "p": "v./n.",
+      "z": "尝试",
+      "e": "Try again tomorrow morning.",
+      "ez": "明天早上再试一次。"
+    },
+    {
+      "w": "ask",
+      "i": "/æsk/",
+      "p": "v.",
+      "z": "问；请求",
+      "e": "Can I ask you something?",
+      "ez": "我能问你个事吗？"
+    },
+    {
+      "w": "wait",
+      "i": "/weɪt/",
+      "p": "v.",
+      "z": "等",
+      "e": "Wait a minute, I'll check.",
+      "ez": "等一下，我查一下。"
+    },
+    {
+      "w": "help",
+      "i": "/help/",
+      "p": "v./n.",
+      "z": "帮助",
+      "e": "Can you help me?",
+      "ez": "你能帮我吗？"
+    },
+    {
+      "w": "meet",
+      "i": "/miːt/",
+      "p": "v.",
+      "z": "见面",
+      "e": "Nice to meet you.",
+      "ez": "很高兴见到你。"
+    },
+    {
+      "w": "call",
+      "i": "/kɔːl/",
+      "p": "v./n.",
+      "z": "打电话；叫",
+      "e": "Call me later when you are free.",
+      "ez": "你有空的时候再打给我。"
+    },
+    {
+      "w": "pay",
+      "i": "/peɪ/",
+      "p": "v.",
+      "z": "付钱",
+      "e": "I'll pay for the coffee.",
+      "ez": "咖啡我来付。"
+    },
+    {
+      "w": "buy",
+      "i": "/baɪ/",
+      "p": "v.",
+      "z": "买",
+      "e": "I'll buy you coffee.",
+      "ez": "我请你喝咖啡。"
+    },
+    {
+      "w": "eat",
+      "i": "/iːt/",
+      "p": "v.",
+      "z": "吃",
+      "e": "Let's eat something before the movie.",
+      "ez": "看电影前我们吃点东西吧。"
+    },
+    {
+      "w": "drink",
+      "i": "/drɪŋk/",
+      "p": "v.",
+      "z": "喝",
+      "e": "What do you want to drink?",
+      "ez": "你想喝点什么？"
+    },
+    {
+      "w": "sleep",
+      "i": "/sliːp/",
+      "p": "v.",
+      "z": "睡觉",
+      "e": "I need to sleep.",
+      "ez": "我得睡了。"
+    },
+    {
+      "w": "drive",
+      "i": "/draɪv/",
+      "p": "v.",
+      "z": "开车",
+      "e": "I'll drive you home.",
+      "ez": "我开车送你回家。"
+    },
+    {
+      "w": "walk",
+      "i": "/wɔːk/",
+      "p": "v./n.",
+      "z": "走路",
+      "e": "Let's walk to the station together.",
+      "ez": "我们一起走到车站吧。"
+    },
+    {
+      "w": "stay",
+      "i": "/steɪ/",
+      "p": "v.",
+      "z": "待；停留",
+      "e": "Stay here until I come back.",
+      "ez": "待在这里直到我回来。"
+    },
+    {
+      "w": "leave",
+      "i": "/liːv/",
+      "p": "v.",
+      "z": "离开；留下",
+      "e": "I have to leave.",
+      "ez": "我得走了。"
+    },
+    {
+      "w": "start",
+      "i": "/stɑːrt/",
+      "p": "v.",
+      "z": "开始",
+      "e": "Let's start the meeting now.",
+      "ez": "我们现在开始开会吧。"
+    },
+    {
+      "w": "stop",
+      "i": "/stɑːp/",
+      "p": "v.",
+      "z": "停止",
+      "e": "Stop it, that's not funny.",
+      "ez": "别闹了，一点都不好笑。"
+    },
+    {
+      "w": "keep",
+      "i": "/kiːp/",
+      "p": "v.",
+      "z": "保持；继续",
+      "e": "Keep going, you are almost there.",
+      "ez": "继续走，你快到了。"
+    },
+    {
+      "w": "open",
+      "i": "/ˈoʊpən/",
+      "p": "v./adj.",
+      "z": "打开",
+      "e": "Open the window, it's hot inside.",
+      "ez": "开下窗，里面太热了。"
+    },
+    {
+      "w": "close",
+      "i": "/kloʊz/",
+      "p": "v./adj.",
+      "z": "关闭",
+      "e": "Close the door, please.",
+      "ez": "请关一下门。"
+    },
+    {
+      "w": "remember",
+      "i": "/rɪˈmembər/",
+      "p": "v.",
+      "z": "记得",
+      "e": "I remember you from high school.",
+      "ez": "我记得你，我们是高中的。"
+    },
+    {
+      "w": "forget",
+      "i": "/fərˈɡet/",
+      "p": "v.",
+      "z": "忘记",
+      "e": "Don't forget to bring your passport.",
+      "ez": "别忘了带护照。"
+    },
+    {
+      "w": "understand",
+      "i": "/ˌʌndərˈstænd/",
+      "p": "v.",
+      "z": "理解",
+      "e": "I understand how you feel.",
+      "ez": "我理解你的感受。"
+    },
+    {
+      "w": "change",
+      "i": "/tʃeɪndʒ/",
+      "p": "v./n.",
+      "z": "改变；找零",
+      "e": "Keep the change, thank you.",
+      "ez": "零钱留着，谢谢。"
+    },
+    {
+      "w": "happen",
+      "i": "/ˈhæpən/",
+      "p": "v.",
+      "z": "发生",
+      "e": "What happened to your car?",
+      "ez": "你的车怎么了？"
+    },
+    {
+      "w": "agree",
+      "i": "/əˈɡriː/",
+      "p": "v.",
+      "z": "同意",
+      "e": "I agree with you on that point.",
+      "ez": "在这一点上我同意你。"
+    },
+    {
+      "w": "spend",
+      "i": "/spend/",
+      "p": "v.",
+      "z": "花（钱或时间）",
+      "e": "How do you spend your weekends?",
+      "ez": "你周末怎么过？"
+    },
+    {
+      "w": "bring",
+      "i": "/brɪŋ/",
+      "p": "v.",
+      "z": "带来",
+      "e": "Bring your friend to the party.",
+      "ez": "把你朋友带来聚会。"
+    },
+    {
+      "w": "send",
+      "i": "/send/",
+      "p": "v.",
+      "z": "发送",
+      "e": "Send me the address.",
+      "ez": "把地址发给我。"
+    },
+    {
+      "w": "book",
+      "i": "/bʊk/",
+      "p": "n./v.",
+      "z": "预订",
+      "e": "I'd like to book a table.",
+      "ez": "我想订个位子。"
+    },
+    {
+      "w": "order",
+      "i": "/ˈɔːrdər/",
+      "p": "v.",
+      "z": "点（餐）",
+      "e": "Are you ready to order?",
+      "ez": "可以点餐了吗？"
+    },
+    {
+      "w": "borrow",
+      "i": "/ˈbɑːroʊ/",
+      "p": "v.",
+      "z": "借入（从别人那儿借）",
+      "e": "Can I borrow your pen?",
+      "ez": "能借你的笔用一下吗？"
+    },
+    {
+      "w": "lend",
+      "i": "/lend/",
+      "p": "v.",
+      "z": "借出（借给别人）",
+      "e": "Can you lend me ten dollars?",
+      "ez": "能借我十美元吗？"
+    },
+    {
+      "w": "return",
+      "i": "/rɪˈtɜːrn/",
+      "p": "v.",
+      "z": "归还；返回",
+      "e": "I'll return it tomorrow.",
+      "ez": "我明天还你。"
+    },
+    {
+      "w": "live",
+      "i": "/lɪv/",
+      "p": "v./adj.",
+      "z": "住；生活",
+      "e": "Where do you live?",
+      "ez": "你住哪儿？"
+    },
+    {
+      "w": "play",
+      "i": "/pleɪ/",
+      "p": "v./n.",
+      "z": "玩；演奏",
+      "e": "Let's play basketball after school.",
+      "ez": "放学后打篮球吧。"
+    },
+    {
+      "w": "run",
+      "i": "/rʌn/",
+      "p": "v.",
+      "z": "跑；经营",
+      "e": "I run every morning.",
+      "ez": "我每天早上跑步。"
+    },
+    {
+      "w": "cook",
+      "i": "/kʊk/",
+      "p": "v./n.",
+      "z": "做饭",
+      "e": "I can cook simple Chinese food.",
+      "ez": "我会做简单的中国菜。"
+    },
+    {
+      "w": "wash",
+      "i": "/wɑːʃ/",
+      "p": "v./n.",
+      "z": "洗",
+      "e": "I'll wash the dishes.",
+      "ez": "我来洗碗。"
+    },
+    {
+      "w": "time",
+      "i": "/taɪm/",
+      "p": "n.",
+      "z": "时间；次数",
+      "e": "What time is it?",
+      "ez": "几点了？"
+    },
+    {
+      "w": "day",
+      "i": "/deɪ/",
+      "p": "n.",
+      "z": "天；日子",
+      "e": "Have a nice day.",
+      "ez": "祝你今天愉快。"
+    },
+    {
+      "w": "year",
+      "i": "/jɪr/",
+      "p": "n.",
+      "z": "年",
+      "e": "Happy New Year to you all.",
+      "ez": "祝大家新年快乐。"
+    },
+    {
+      "w": "week",
+      "i": "/wiːk/",
+      "p": "n.",
+      "z": "周",
+      "e": "See you next week.",
+      "ez": "下周见。"
+    },
+    {
+      "w": "month",
+      "i": "/mʌnθ/",
+      "p": "n.",
+      "z": "月",
+      "e": "I'll be back in a month.",
+      "ez": "我一个月后回来。"
+    },
+    {
+      "w": "hour",
+      "i": "/aʊər/",
+      "p": "n.",
+      "z": "小时",
+      "e": "The train leaves in an hour.",
+      "ez": "火车一小时后开。"
+    },
+    {
+      "w": "minute",
+      "i": "/ˈmɪnɪt/",
+      "p": "n.",
+      "z": "分钟",
+      "e": "Just a minute, I'm coming.",
+      "ez": "等一下，我就来。"
+    },
+    {
+      "w": "morning",
+      "i": "/ˈmɔːrnɪŋ/",
+      "p": "n.",
+      "z": "早晨",
+      "e": "Good morning, did you sleep well?",
+      "ez": "早上好，你睡得好吗？"
+    },
+    {
+      "w": "night",
+      "i": "/naɪt/",
+      "p": "n.",
+      "z": "夜晚",
+      "e": "Good night, see you tomorrow.",
+      "ez": "晚安，明天见。"
+    },
+    {
+      "w": "people",
+      "i": "/ˈpiːpl/",
+      "p": "n.",
+      "z": "人们",
+      "e": "Too many people are waiting here.",
+      "ez": "太多人在这儿等了。"
+    },
+    {
+      "w": "friend",
+      "i": "/frend/",
+      "p": "n.",
+      "z": "朋友",
+      "e": "He's my best friend.",
+      "ez": "他是我最好的朋友。"
+    },
+    {
+      "w": "family",
+      "i": "/ˈfæməli/",
+      "p": "n.",
+      "z": "家庭；家人",
+      "e": "Family comes first for me.",
+      "ez": "对我来说家人最重要。"
+    },
+    {
+      "w": "home",
+      "i": "/hoʊm/",
+      "p": "n.",
+      "z": "家",
+      "e": "I'm going home after work.",
+      "ez": "我下班后回家。"
+    },
+    {
+      "w": "house",
+      "i": "/haʊs/",
+      "p": "n.",
+      "z": "房子",
+      "e": "Nice house, who designed it?",
+      "ez": "房子不错，谁设计的？"
+    },
+    {
+      "w": "money",
+      "i": "/ˈmʌni/",
+      "p": "n.",
+      "z": "钱",
+      "e": "I have no money.",
+      "ez": "我没钱。"
+    },
+    {
+      "w": "water",
+      "i": "/ˈwɔːtər/",
+      "p": "n./v.",
+      "z": "水",
+      "e": "A glass of water, please.",
+      "ez": "请给我一杯水。"
+    },
+    {
+      "w": "food",
+      "i": "/fuːd/",
+      "p": "n.",
+      "z": "食物",
+      "e": "The food is great.",
+      "ez": "这儿的菜很棒。"
+    },
+    {
+      "w": "place",
+      "i": "/pleɪs/",
+      "p": "n.",
+      "z": "地方",
+      "e": "This is a nice place.",
+      "ez": "这地方不错。"
+    },
+    {
+      "w": "thing",
+      "i": "/θɪŋ/",
+      "p": "n.",
+      "z": "东西；事情",
+      "e": "One more thing before you go.",
+      "ez": "走之前还有一件事。"
+    },
+    {
+      "w": "way",
+      "i": "/weɪ/",
+      "p": "n.",
+      "z": "方法；路",
+      "e": "This way is faster in the morning.",
+      "ez": "早上走这条路更快。"
+    },
+    {
+      "w": "name",
+      "i": "/neɪm/",
+      "p": "n./v.",
+      "z": "名字",
+      "e": "What's your name and number?",
+      "ez": "你的名字和电话是什么？"
+    },
+    {
+      "w": "number",
+      "i": "/ˈnʌmbər/",
+      "p": "n.",
+      "z": "号码；数字",
+      "e": "Your phone number is wrong.",
+      "ez": "你的电话号码错了。"
+    },
+    {
+      "w": "problem",
+      "i": "/ˈprɑːbləm/",
+      "p": "n.",
+      "z": "问题；麻烦",
+      "e": "No problem, I can handle it.",
+      "ez": "没问题，我能处理。"
+    },
+    {
+      "w": "question",
+      "i": "/ˈkwestʃən/",
+      "p": "n./v.",
+      "z": "问题（提问）",
+      "e": "Do you have any questions about it?",
+      "ez": "你对此有什么问题吗？"
+    },
+    {
+      "w": "idea",
+      "i": "/aɪˈdiːə/",
+      "p": "n.",
+      "z": "主意；想法",
+      "e": "Good idea, let's do that.",
+      "ez": "好主意，就这么办。"
+    },
+    {
+      "w": "reason",
+      "i": "/ˈriːzn/",
+      "p": "n.",
+      "z": "原因；理由",
+      "e": "For some reason he didn't call.",
+      "ez": "不知为什么他没打电话。"
+    },
+    {
+      "w": "job",
+      "i": "/dʒɑːb/",
+      "p": "n.",
+      "z": "工作（职位）",
+      "e": "I like my job.",
+      "ez": "我喜欢我的工作。"
+    },
+    {
+      "w": "weather",
+      "i": "/ˈweðər/",
+      "p": "n.",
+      "z": "天气",
+      "e": "Nice weather today, let's go out.",
+      "ez": "今天天气好，我们出去吧。"
+    },
+    {
+      "w": "coffee",
+      "i": "/ˈkɔːfi/",
+      "p": "n.",
+      "z": "咖啡",
+      "e": "Two coffees, please, no sugar.",
+      "ez": "两杯咖啡，不要糖。"
+    },
+    {
+      "w": "tea",
+      "i": "/tiː/",
+      "p": "n.",
+      "z": "茶",
+      "e": "Tea or coffee, what do you prefer?",
+      "ez": "茶还是咖啡，你更喜欢哪个？"
+    },
+    {
+      "w": "ticket",
+      "i": "/ˈtɪkɪt/",
+      "p": "n.",
+      "z": "票",
+      "e": "One ticket to Chengdu, please.",
+      "ez": "一张到成都的票，谢谢。"
+    },
+    {
+      "w": "bag",
+      "i": "/bæɡ/",
+      "p": "n.",
+      "z": "包",
+      "e": "Where's my bag, I can't find it?",
+      "ez": "我的包在哪，我找不到。"
+    },
+    {
+      "w": "price",
+      "i": "/praɪs/",
+      "p": "n.",
+      "z": "价格",
+      "e": "What's the price of this jacket?",
+      "ez": "这件外套多少钱？"
+    },
+    {
+      "w": "car",
+      "i": "/kɑːr/",
+      "p": "n.",
+      "z": "汽车",
+      "e": "Nice car, is it new?",
+      "ez": "车不错，是新的吗？"
+    },
+    {
+      "w": "bus",
+      "i": "/bʌs/",
+      "p": "n.",
+      "z": "公共汽车",
+      "e": "I'll take the bus.",
+      "ez": "我坐公交。"
+    },
+    {
+      "w": "phone",
+      "i": "/foʊn/",
+      "p": "n.",
+      "z": "电话；手机",
+      "e": "My phone is dead.",
+      "ez": "我手机没电了。"
+    },
+    {
+      "w": "door",
+      "i": "/dɔːr/",
+      "p": "n.",
+      "z": "门",
+      "e": "Answer the door, someone is knocking.",
+      "ez": "去开门，有人敲门。"
+    },
+    {
+      "w": "room",
+      "i": "/ruːm/",
+      "p": "n.",
+      "z": "房间",
+      "e": "Is the room ready?",
+      "ez": "房间准备好了吗？"
+    },
+    {
+      "w": "good",
+      "i": "/ɡʊd/",
+      "p": "adj.",
+      "z": "好的",
+      "e": "Good job, you finished it early.",
+      "ez": "干得好，你提前完成了。"
+    },
+    {
+      "w": "bad",
+      "i": "/bæd/",
+      "p": "adj.",
+      "z": "坏的",
+      "e": "Not bad, but you can improve.",
+      "ez": "还不错，但你还能提高。"
+    },
+    {
+      "w": "big",
+      "i": "/bɪɡ/",
+      "p": "adj.",
+      "z": "大的",
+      "e": "A big problem needs a big solution.",
+      "ez": "大问题需要大方案。"
+    },
+    {
+      "w": "small",
+      "i": "/smɔːl/",
+      "p": "adj.",
+      "z": "小的",
+      "e": "Can you do me a small favor?",
+      "ez": "你能帮我个小忙吗？"
+    },
+    {
+      "w": "long",
+      "i": "/lɔːŋ/",
+      "p": "adj.",
+      "z": "长的；久的",
+      "e": "Long time no see.",
+      "ez": "好久不见。"
+    },
+    {
+      "w": "new",
+      "i": "/nuː/",
+      "p": "adj.",
+      "z": "新的",
+      "e": "I'm new here, could you help?",
+      "ez": "我刚来这里，能帮个忙吗？"
+    },
+    {
+      "w": "old",
+      "i": "/oʊld/",
+      "p": "adj.",
+      "z": "旧的；年长的",
+      "e": "How old are you?",
+      "ez": "你多大了？"
+    },
+    {
+      "w": "right",
+      "i": "/raɪt/",
+      "p": "adj.",
+      "z": "对的；右边的",
+      "e": "You're right, I was wrong.",
+      "ez": "你说得对，我错了。"
+    },
+    {
+      "w": "wrong",
+      "i": "/rɔːŋ/",
+      "p": "adj.",
+      "z": "错的",
+      "e": "Wrong number, sorry to bother you.",
+      "ez": "打错电话了，抱歉打扰。"
+    },
+    {
+      "w": "same",
+      "i": "/seɪm/",
+      "p": "adj.",
+      "z": "相同的",
+      "e": "Same to you, have a nice day.",
+      "ez": "你也一样，祝你今天愉快。"
+    },
+    {
+      "w": "different",
+      "i": "/ˈdɪfrənt/",
+      "p": "adj.",
+      "z": "不同的",
+      "e": "Is there something different about me?",
+      "ez": "我有什么不一样吗？"
+    },
+    {
+      "w": "easy",
+      "i": "/ˈiːzi/",
+      "p": "adj.",
+      "z": "容易的",
+      "e": "Take it easy, everything will be fine.",
+      "ez": "放轻松，一切都会好的。"
+    },
+    {
+      "w": "hard",
+      "i": "/hɑːrd/",
+      "p": "adj.",
+      "z": "难的；努力地",
+      "e": "It's not that hard.",
+      "ez": "没那么难。"
+    },
+    {
+      "w": "happy",
+      "i": "/ˈhæpi/",
+      "p": "adj.",
+      "z": "开心的",
+      "e": "I'm happy for you.",
+      "ez": "我为你高兴。"
+    },
+    {
+      "w": "tired",
+      "i": "/ˈtaɪərd/",
+      "p": "adj.",
+      "z": "累的",
+      "e": "I'm so tired after the trip.",
+      "ez": "旅行之后我太累了。"
+    },
+    {
+      "w": "hungry",
+      "i": "/ˈhʌŋɡri/",
+      "p": "adj.",
+      "z": "饿的",
+      "e": "I'm hungry, let's get something to eat.",
+      "ez": "我饿了，我们吃点东西吧。"
+    },
+    {
+      "w": "busy",
+      "i": "/ˈbɪzi/",
+      "p": "adj.",
+      "z": "忙的",
+      "e": "I'm a bit busy.",
+      "ez": "我有点忙。"
+    },
+    {
+      "w": "free",
+      "i": "/friː/",
+      "p": "adj.",
+      "z": "有空的；免费的",
+      "e": "Are you free tonight?",
+      "ez": "你今晚有空吗？"
+    },
+    {
+      "w": "nice",
+      "i": "/naɪs/",
+      "p": "adj.",
+      "z": "好的；友善的",
+      "e": "That's nice of you.",
+      "ez": "你人真好。"
+    },
+    {
+      "w": "fine",
+      "i": "/faɪn/",
+      "p": "adj.",
+      "z": "还行的；挺好的",
+      "e": "I'm fine, thanks for asking.",
+      "ez": "我很好，谢谢关心。"
+    },
+    {
+      "w": "sure",
+      "i": "/ʃʊr/",
+      "p": "adj.",
+      "z": "确定的；当然",
+      "e": "Sure, why not, let's try it.",
+      "ez": "当然，为什么不呢，试试吧。"
+    },
+    {
+      "w": "ready",
+      "i": "/ˈredi/",
+      "p": "adj.",
+      "z": "准备好的",
+      "e": "Are you ready to leave now?",
+      "ez": "你现在准备走了吗？"
+    },
+    {
+      "w": "important",
+      "i": "/ɪmˈpɔːrtnt/",
+      "p": "adj.",
+      "z": "重要的",
+      "e": "It's important to me.",
+      "ez": "这对我很重要。"
+    },
+    {
+      "w": "hot",
+      "i": "/hɑːt/",
+      "p": "adj.",
+      "z": "热的",
+      "e": "It's hot today, drink more water.",
+      "ez": "今天很热，多喝水。"
+    },
+    {
+      "w": "cold",
+      "i": "/koʊld/",
+      "p": "adj./n.",
+      "z": "冷的",
+      "e": "I'm cold, can I close the window?",
+      "ez": "我冷，我能关窗吗？"
+    },
+    {
+      "w": "cheap",
+      "i": "/tʃiːp/",
+      "p": "adj.",
+      "z": "便宜的",
+      "e": "That's cheap, is the quality good?",
+      "ez": "那很便宜，质量好吗？"
+    },
+    {
+      "w": "expensive",
+      "i": "/ɪkˈspensɪv/",
+      "p": "adj.",
+      "z": "贵的",
+      "e": "Too expensive, can you lower the price?",
+      "ez": "太贵了，能便宜点吗？"
+    },
+    {
+      "w": "fast",
+      "i": "/fæst/",
+      "p": "adj.",
+      "z": "快的",
+      "e": "Not so fast, I can't follow you.",
+      "ez": "别这么快，我跟不上你。"
+    },
+    {
+      "w": "slow",
+      "i": "/sloʊ/",
+      "p": "adj.",
+      "z": "慢的",
+      "e": "The bus is slow in the morning.",
+      "ez": "早上公交车很慢。"
+    },
+    {
+      "w": "late",
+      "i": "/leɪt/",
+      "p": "adj.",
+      "z": "迟的；晚的",
+      "e": "Sorry I'm late, the traffic was bad.",
+      "ez": "抱歉我迟到了，交通很差。"
+    },
+    {
+      "w": "great",
+      "i": "/ɡreɪt/",
+      "p": "adj.",
+      "z": "很棒的",
+      "e": "That's great news, congratulations!",
+      "ez": "好消息，恭喜！"
+    }
+  ]
+}

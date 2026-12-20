@@ -1,0 +1,19 @@
+# ---- 构建产物 / 依赖 ----
+bin/
+obj/
+dist/
+pipeline/.venv/
+__pycache__/
+*.pyc
+
+# ---- 大数据集 / 原始语料（体积大、可重新下载，不入库）----
+pipeline/data/_src/
+pipeline/data/ud/
+pipeline/data/backups/
+
+# ---- 备份 / 临时文件 ----
+*.bak
+*.bak.json
+.backup_pre_*/
+.workbuddy/
+nprpage_tmp.html

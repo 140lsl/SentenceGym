@@ -1,0 +1,1207 @@
+{
+  "band": 3,
+  "label": "第 1001–3000 位 · 表达词",
+  "note": "从“能沟通”到“说得体”。这一档决定你能不能表达态度、解释原因、处理分歧，也是考证阅读的主力区间。",
+  "words": [
+    {
+      "w": "apologize",
+      "i": "/əˈpɑːlədʒaɪz/",
+      "p": "v.",
+      "z": "道歉",
+      "e": "I apologize for being late.",
+      "ez": "抱歉我迟到了。"
+    },
+    {
+      "w": "appreciate",
+      "i": "/əˈpriːʃieɪt/",
+      "p": "v.",
+      "z": "感激；欣赏",
+      "e": "I really appreciate it.",
+      "ez": "我真的很感谢。"
+    },
+    {
+      "w": "argue",
+      "i": "/ˈɑːrɡjuː/",
+      "p": "v.",
+      "z": "争论",
+      "e": "Let's not argue about small things.",
+      "ez": "别为小事争吵了。"
+    },
+    {
+      "w": "arrange",
+      "i": "/əˈreɪndʒ/",
+      "p": "v.",
+      "z": "安排",
+      "e": "I'll arrange the meeting for Friday.",
+      "ez": "我会把会议安排在周五。"
+    },
+    {
+      "w": "attend",
+      "i": "/əˈtend/",
+      "p": "v.",
+      "z": "出席",
+      "e": "Can you attend the meeting?",
+      "ez": "你能出席会议吗？"
+    },
+    {
+      "w": "avoid",
+      "i": "/əˈvɔɪd/",
+      "p": "v.",
+      "z": "避免",
+      "e": "Avoid the rush hour.",
+      "ez": "避开高峰期。"
+    },
+    {
+      "w": "compare",
+      "i": "/kəmˈper/",
+      "p": "v.",
+      "z": "比较",
+      "e": "Don't compare yourself to others.",
+      "ez": "别拿自己跟别人比。"
+    },
+    {
+      "w": "complain",
+      "i": "/kəmˈpleɪn/",
+      "p": "v.",
+      "z": "抱怨",
+      "e": "He's always complaining about the food.",
+      "ez": "他总在抱怨饭菜。"
+    },
+    {
+      "w": "consider",
+      "i": "/kənˈsɪdər/",
+      "p": "v.",
+      "z": "考虑",
+      "e": "I'll consider your advice carefully.",
+      "ez": "我会认真考虑你的建议。"
+    },
+    {
+      "w": "continue",
+      "i": "/kənˈtɪnjuː/",
+      "p": "v.",
+      "z": "继续",
+      "e": "Please continue, I'm listening.",
+      "ez": "请继续，我在听。"
+    },
+    {
+      "w": "control",
+      "i": "/kənˈtroʊl/",
+      "p": "v.",
+      "z": "控制",
+      "e": "Control yourself, this is a meeting.",
+      "ez": "控制一下，这是开会。"
+    },
+    {
+      "w": "count",
+      "i": "/kaʊnt/",
+      "p": "v.",
+      "z": "数；算数",
+      "e": "Count me in, I want to join.",
+      "ez": "算我一个，我想参加。"
+    },
+    {
+      "w": "cover",
+      "i": "/ˈkʌvər/",
+      "p": "v.",
+      "z": "覆盖；承担",
+      "e": "I'll cover the bill.",
+      "ez": "我来付账。"
+    },
+    {
+      "w": "create",
+      "i": "/kriˈeɪt/",
+      "p": "v.",
+      "z": "创造",
+      "e": "Let's create something new.",
+      "ez": "我们做点新东西吧。"
+    },
+    {
+      "w": "deal",
+      "i": "/diːl/",
+      "p": "v.",
+      "z": "处理；交易",
+      "e": "I'll deal with it.",
+      "ez": "我来处理。"
+    },
+    {
+      "w": "deliver",
+      "i": "/dɪˈlɪvər/",
+      "p": "v.",
+      "z": "配送；传达",
+      "e": "Can you deliver it today?",
+      "ez": "今天能送到吗？"
+    },
+    {
+      "w": "depend",
+      "i": "/dɪˈpend/",
+      "p": "v.",
+      "z": "依赖；视情况而定",
+      "e": "It depends on the weather tomorrow.",
+      "ez": "这得看明天的天气。"
+    },
+    {
+      "w": "develop",
+      "i": "/dɪˈveləp/",
+      "p": "v.",
+      "z": "发展；培养",
+      "e": "I want to develop this skill.",
+      "ez": "我想培养这项技能。"
+    },
+    {
+      "w": "disagree",
+      "i": "/ˌdɪsəˈɡriː/",
+      "p": "v.",
+      "z": "不同意",
+      "e": "I'm afraid I disagree.",
+      "ez": "恐怕我不同意。"
+    },
+    {
+      "w": "disappear",
+      "i": "/ˌdɪsəˈpɪr/",
+      "p": "v.",
+      "z": "消失",
+      "e": "It disappeared before I could react.",
+      "ez": "我还没来得及反应它就不见了。"
+    },
+    {
+      "w": "doubt",
+      "i": "/daʊt/",
+      "p": "v.",
+      "z": "怀疑",
+      "e": "I doubt it, the price seems too low.",
+      "ez": "我不信，价格看着太低了。"
+    },
+    {
+      "w": "earn",
+      "i": "/ɜːrn/",
+      "p": "v.",
+      "z": "赚；赢得",
+      "e": "She earns good money as a teacher.",
+      "ez": "她当老师挣得不少。"
+    },
+    {
+      "w": "encourage",
+      "i": "/ɪnˈkɜːrɪdʒ/",
+      "p": "v.",
+      "z": "鼓励",
+      "e": "He encouraged me to try one more time.",
+      "ez": "他鼓励我再试一次。"
+    },
+    {
+      "w": "expect",
+      "i": "/ɪkˈspekt/",
+      "p": "v.",
+      "z": "期待；预计",
+      "e": "I didn't expect that.",
+      "ez": "我没料到。"
+    },
+    {
+      "w": "express",
+      "i": "/ɪkˈspres/",
+      "p": "v.",
+      "z": "表达",
+      "e": "I can't express it in English.",
+      "ez": "我用英语表达不出来。"
+    },
+    {
+      "w": "fail",
+      "i": "/feɪl/",
+      "p": "v.",
+      "z": "失败；没做到",
+      "e": "I failed the exam but I'll retake it.",
+      "ez": "我考试没过，但我会补考。"
+    },
+    {
+      "w": "forgive",
+      "i": "/fərˈɡɪv/",
+      "p": "v.",
+      "z": "原谅",
+      "e": "Forgive me, I didn't mean it.",
+      "ez": "原谅我，我不是那个意思。"
+    },
+    {
+      "w": "gain",
+      "i": "/ɡeɪn/",
+      "p": "v.",
+      "z": "获得；增加",
+      "e": "You'll gain experience from this job.",
+      "ez": "你从这份工作里会得到经验。"
+    },
+    {
+      "w": "hurry",
+      "i": "/ˈhɜːri/",
+      "p": "v.",
+      "z": "赶快",
+      "e": "Hurry up, the bus is coming.",
+      "ez": "快点，公交车来了。"
+    },
+    {
+      "w": "imagine",
+      "i": "/ɪˈmædʒɪn/",
+      "p": "v.",
+      "z": "想象",
+      "e": "I can imagine how hard that was.",
+      "ez": "我能想象那有多难。"
+    },
+    {
+      "w": "improve",
+      "i": "/ɪmˈpruːv/",
+      "p": "v.",
+      "z": "改善；提高",
+      "e": "My English is improving every week.",
+      "ez": "我的英语每周都在进步。"
+    },
+    {
+      "w": "include",
+      "i": "/ɪnˈkluːd/",
+      "p": "v.",
+      "z": "包含",
+      "e": "Is breakfast included in the price?",
+      "ez": "价格中含早餐吗？"
+    },
+    {
+      "w": "increase",
+      "i": "/ɪnˈkriːs/",
+      "p": "v.",
+      "z": "增加",
+      "e": "Prices increased again this month.",
+      "ez": "这个月物价又涨了。"
+    },
+    {
+      "w": "insist",
+      "i": "/ɪnˈsɪst/",
+      "p": "v.",
+      "z": "坚持（主张）",
+      "e": "He insisted on paying for dinner.",
+      "ez": "他坚持要付晚饭钱。"
+    },
+    {
+      "w": "introduce",
+      "i": "/ˌɪntrəˈduːs/",
+      "p": "v.",
+      "z": "介绍",
+      "e": "Let me introduce myself.",
+      "ez": "我自我介绍一下。"
+    },
+    {
+      "w": "invite",
+      "i": "/ɪnˈvaɪt/",
+      "p": "v.",
+      "z": "邀请",
+      "e": "Thanks for inviting me to dinner.",
+      "ez": "谢谢你邀请我吃晚饭。"
+    },
+    {
+      "w": "involve",
+      "i": "/ɪnˈvɑːlv/",
+      "p": "v.",
+      "z": "涉及；需要",
+      "e": "It involves a lot of paperwork.",
+      "ez": "这需要办很多手续。"
+    },
+    {
+      "w": "manage",
+      "i": "/ˈmænɪdʒ/",
+      "p": "v.",
+      "z": "设法做到；管理",
+      "e": "I managed to finish it on time.",
+      "ez": "我设法按时完成了。"
+    },
+    {
+      "w": "mention",
+      "i": "/ˈmenʃn/",
+      "p": "v.",
+      "z": "提到",
+      "e": "Thanks for mentioning it to me.",
+      "ez": "谢谢你跟我提这件事。"
+    },
+    {
+      "w": "occur",
+      "i": "/əˈkɜːr/",
+      "p": "v.",
+      "z": "发生；想起",
+      "e": "It didn't occur to me.",
+      "ez": "我没往那儿想。"
+    },
+    {
+      "w": "prepare",
+      "i": "/prɪˈper/",
+      "p": "v.",
+      "z": "准备",
+      "e": "I'll prepare everything before you arrive.",
+      "ez": "你到之前我会把一切准备好。"
+    },
+    {
+      "w": "pretend",
+      "i": "/prɪˈtend/",
+      "p": "v.",
+      "z": "假装",
+      "e": "Don't pretend you don't know.",
+      "ez": "别装不知道。"
+    },
+    {
+      "w": "prevent",
+      "i": "/prɪˈvent/",
+      "p": "v.",
+      "z": "阻止；预防",
+      "e": "We must prevent this.",
+      "ez": "我们必须阻止这种事。"
+    },
+    {
+      "w": "produce",
+      "i": "/prəˈduːs/",
+      "p": "v.",
+      "z": "生产；产出",
+      "e": "This factory produces car parts.",
+      "ez": "这家工厂生产汽车零件。"
+    },
+    {
+      "w": "provide",
+      "i": "/prəˈvaɪd/",
+      "p": "v.",
+      "z": "提供",
+      "e": "We provide free water.",
+      "ez": "我们提供免费饮水。"
+    },
+    {
+      "w": "raise",
+      "i": "/reɪz/",
+      "p": "v.",
+      "z": "提高；举起；抚养",
+      "e": "Could you raise your voice?",
+      "ez": "你能大点声吗？"
+    },
+    {
+      "w": "reach",
+      "i": "/riːtʃ/",
+      "p": "v.",
+      "z": "到达；联系到",
+      "e": "I'll reach out to him.",
+      "ez": "我会联系他。"
+    },
+    {
+      "w": "receive",
+      "i": "/rɪˈsiːv/",
+      "p": "v.",
+      "z": "收到",
+      "e": "I received your email this morning.",
+      "ez": "我今早收到了你的邮件。"
+    },
+    {
+      "w": "recognize",
+      "i": "/ˈrekəɡnaɪz/",
+      "p": "v.",
+      "z": "认出",
+      "e": "I didn't recognize you.",
+      "ez": "我没认出你。"
+    },
+    {
+      "w": "recommend",
+      "i": "/ˌrekəˈmend/",
+      "p": "v.",
+      "z": "推荐",
+      "e": "Can you recommend a place?",
+      "ez": "能推荐个地方吗？"
+    },
+    {
+      "w": "reduce",
+      "i": "/rɪˈduːs/",
+      "p": "v.",
+      "z": "减少",
+      "e": "We need to reduce costs.",
+      "ez": "我们得降低成本。"
+    },
+    {
+      "w": "remind",
+      "i": "/rɪˈmaɪnd/",
+      "p": "v.",
+      "z": "提醒",
+      "e": "Remind me to call her tomorrow.",
+      "ez": "提醒我明天给她打电话。"
+    },
+    {
+      "w": "remove",
+      "i": "/rɪˈmuːv/",
+      "p": "v.",
+      "z": "移除",
+      "e": "Please remove your shoes.",
+      "ez": "请脱鞋。"
+    },
+    {
+      "w": "repair",
+      "i": "/rɪˈper/",
+      "p": "v.",
+      "z": "修理",
+      "e": "It needs repairing before the trip.",
+      "ez": "旅行前它得修一下。"
+    },
+    {
+      "w": "replace",
+      "i": "/rɪˈpleɪs/",
+      "p": "v.",
+      "z": "替换",
+      "e": "Can you replace it?",
+      "ez": "能换一个吗？"
+    },
+    {
+      "w": "reply",
+      "i": "/rɪˈplaɪ/",
+      "p": "v.",
+      "z": "回复",
+      "e": "He didn't reply to my message.",
+      "ez": "他没回我的消息。"
+    },
+    {
+      "w": "require",
+      "i": "/rɪˈkwaɪər/",
+      "p": "v.",
+      "z": "需要；要求",
+      "e": "It requires patience and practice.",
+      "ez": "这需要耐心和练习。"
+    },
+    {
+      "w": "respect",
+      "i": "/rɪˈspekt/",
+      "p": "v.",
+      "z": "尊重",
+      "e": "I respect your decision.",
+      "ez": "我尊重你的决定。"
+    },
+    {
+      "w": "seem",
+      "i": "/siːm/",
+      "p": "v.",
+      "z": "似乎",
+      "e": "You seem tired, go to bed early.",
+      "ez": "你看起来很累，早点睡吧。"
+    },
+    {
+      "w": "solve",
+      "i": "/sɑːlv/",
+      "p": "v.",
+      "z": "解决",
+      "e": "We'll solve it together, don't panic.",
+      "ez": "我们一起解决，别慌。"
+    },
+    {
+      "w": "sound",
+      "i": "/saʊnd/",
+      "p": "v.",
+      "z": "听起来",
+      "e": "Your plan sounds good to me.",
+      "ez": "你的计划在我看来不错。"
+    },
+    {
+      "w": "succeed",
+      "i": "/səkˈsiːd/",
+      "p": "v.",
+      "z": "成功",
+      "e": "You'll succeed if you keep trying.",
+      "ez": "只要坚持你就会成功。"
+    },
+    {
+      "w": "suffer",
+      "i": "/ˈsʌfər/",
+      "p": "v.",
+      "z": "遭受",
+      "e": "He suffers from headaches in summer.",
+      "ez": "他夏天会头痛。"
+    },
+    {
+      "w": "surprise",
+      "i": "/sərˈpraɪz/",
+      "p": "v.",
+      "z": "使惊讶",
+      "e": "You surprised me with that answer.",
+      "ez": "那个回答让我吃了一惊。"
+    },
+    {
+      "w": "trust",
+      "i": "/trʌst/",
+      "p": "v.",
+      "z": "信任",
+      "e": "Trust me, I've done this before.",
+      "ez": "相信我，我以前做过这个。"
+    },
+    {
+      "w": "treat",
+      "i": "/triːt/",
+      "p": "v.",
+      "z": "对待；请客",
+      "e": "Don't treat me like a child.",
+      "ez": "别把我当小孩。"
+    },
+    {
+      "w": "ability",
+      "i": "/əˈbɪləti/",
+      "p": "n.",
+      "z": "能力",
+      "e": "He has the ability to lead.",
+      "ez": "他有领导能力。"
+    },
+    {
+      "w": "accident",
+      "i": "/ˈæksɪdənt/",
+      "p": "n.",
+      "z": "事故；意外",
+      "e": "It was an accident.",
+      "ez": "那是意外。"
+    },
+    {
+      "w": "attention",
+      "i": "/əˈtenʃn/",
+      "p": "n.",
+      "z": "注意力",
+      "e": "Thanks for your attention.",
+      "ez": "谢谢大家的聆听。"
+    },
+    {
+      "w": "attitude",
+      "i": "/ˈætɪtuːd/",
+      "p": "n.",
+      "z": "态度",
+      "e": "I don't like his attitude.",
+      "ez": "我不喜欢他的态度。"
+    },
+    {
+      "w": "benefit",
+      "i": "/ˈbenɪfɪt/",
+      "p": "n.",
+      "z": "好处；福利",
+      "e": "What's the benefit of joining the club?",
+      "ez": "加入这个社团有什么好处？"
+    },
+    {
+      "w": "career",
+      "i": "/kəˈrɪr/",
+      "p": "n.",
+      "z": "职业；事业",
+      "e": "She has a good career.",
+      "ez": "她事业不错。"
+    },
+    {
+      "w": "culture",
+      "i": "/ˈkʌltʃər/",
+      "p": "n.",
+      "z": "文化",
+      "e": "I love Chinese culture.",
+      "ez": "我喜欢中国文化。"
+    },
+    {
+      "w": "decision",
+      "i": "/dɪˈsɪʒn/",
+      "p": "n.",
+      "z": "决定",
+      "e": "It's a big decision.",
+      "ez": "这是个重大决定。"
+    },
+    {
+      "w": "education",
+      "i": "/ˌedʒuˈkeɪʃn/",
+      "p": "n.",
+      "z": "教育",
+      "e": "Good education changes a person's life.",
+      "ez": "好的教育能改变一个人的一生。"
+    },
+    {
+      "w": "effort",
+      "i": "/ˈefərt/",
+      "p": "n.",
+      "z": "努力",
+      "e": "Good effort, but we need more practice.",
+      "ez": "努力不错，但我们还需要更多练习。"
+    },
+    {
+      "w": "environment",
+      "i": "/ɪnˈvaɪrənmənt/",
+      "p": "n.",
+      "z": "环境",
+      "e": "We must protect the environment.",
+      "ez": "我们必须保护环境。"
+    },
+    {
+      "w": "fact",
+      "i": "/fækt/",
+      "p": "n.",
+      "z": "事实",
+      "e": "In fact, I agree.",
+      "ez": "事实上，我同意。"
+    },
+    {
+      "w": "habit",
+      "i": "/ˈhæbɪt/",
+      "p": "n.",
+      "z": "习惯",
+      "e": "It's a good habit.",
+      "ez": "这是个好习惯。"
+    },
+    {
+      "w": "interest",
+      "i": "/ˈɪntrəst/",
+      "p": "n.",
+      "z": "兴趣；利益",
+      "e": "I have no interest in it.",
+      "ez": "我对这个没兴趣。"
+    },
+    {
+      "w": "knowledge",
+      "i": "/ˈnɑːlɪdʒ/",
+      "p": "n.",
+      "z": "知识",
+      "e": "Knowledge is power in every field.",
+      "ez": "在任何领域知识都是力量。"
+    },
+    {
+      "w": "language",
+      "i": "/ˈlæŋɡwɪdʒ/",
+      "p": "n.",
+      "z": "语言",
+      "e": "English is a useful language to learn.",
+      "ez": "英语是一门有用的语言。"
+    },
+    {
+      "w": "memory",
+      "i": "/ˈmeməri/",
+      "p": "n.",
+      "z": "记忆；内存",
+      "e": "I have a bad memory.",
+      "ez": "我记性不好。"
+    },
+    {
+      "w": "mood",
+      "i": "/muːd/",
+      "p": "n.",
+      "z": "心情",
+      "e": "I'm not in the mood.",
+      "ez": "我没心情。"
+    },
+    {
+      "w": "opinion",
+      "i": "/əˈpɪnjən/",
+      "p": "n.",
+      "z": "看法",
+      "e": "In my opinion, you're right.",
+      "ez": "在我看来你是对的。"
+    },
+    {
+      "w": "opportunity",
+      "i": "/ˌɑːpərˈtuːnəti/",
+      "p": "n.",
+      "z": "机会",
+      "e": "Don't miss the opportunity.",
+      "ez": "别错过机会。"
+    },
+    {
+      "w": "patience",
+      "i": "/ˈpeɪʃns/",
+      "p": "n.",
+      "z": "耐心",
+      "e": "Thank you for your patience.",
+      "ez": "感谢你的耐心。"
+    },
+    {
+      "w": "purpose",
+      "i": "/ˈpɜːrpəs/",
+      "p": "n.",
+      "z": "目的",
+      "e": "What's the purpose of this meeting?",
+      "ez": "这次会议的目的是什么？"
+    },
+    {
+      "w": "relationship",
+      "i": "/rɪˈleɪʃnʃɪp/",
+      "p": "n.",
+      "z": "关系",
+      "e": "We have a good relationship.",
+      "ez": "我们关系很好。"
+    },
+    {
+      "w": "result",
+      "i": "/rɪˈzʌlt/",
+      "p": "n.",
+      "z": "结果",
+      "e": "As a result, we won.",
+      "ez": "结果我们赢了。"
+    },
+    {
+      "w": "sense",
+      "i": "/sens/",
+      "p": "n.",
+      "z": "意义；感觉",
+      "e": "That makes sense to me now.",
+      "ez": "现在这对我来说说得通了。"
+    },
+    {
+      "w": "service",
+      "i": "/ˈsɜːrvɪs/",
+      "p": "n.",
+      "z": "服务",
+      "e": "The service is great.",
+      "ez": "服务很好。"
+    },
+    {
+      "w": "situation",
+      "i": "/ˌsɪtʃuˈeɪʃn/",
+      "p": "n.",
+      "z": "情况",
+      "e": "It's a difficult situation.",
+      "ez": "情况有点棘手。"
+    },
+    {
+      "w": "skill",
+      "i": "/skɪl/",
+      "p": "n.",
+      "z": "技能",
+      "e": "Speaking is a skill.",
+      "ez": "口语是一项技能。"
+    },
+    {
+      "w": "success",
+      "i": "/səkˈses/",
+      "p": "n.",
+      "z": "成功",
+      "e": "Wish you success in the exam.",
+      "ez": "祝你考试成功。"
+    },
+    {
+      "w": "value",
+      "i": "/ˈvæljuː/",
+      "p": "n.",
+      "z": "价值",
+      "e": "This hotel is good value for money.",
+      "ez": "这家酒店性价比很高。"
+    },
+    {
+      "w": "view",
+      "i": "/vjuː/",
+      "p": "n.",
+      "z": "景色；观点",
+      "e": "The view from here is amazing.",
+      "ez": "从这里看景色很棒。"
+    },
+    {
+      "w": "detail",
+      "i": "/ˈdiːteɪl/",
+      "p": "n.",
+      "z": "细节",
+      "e": "I need one more detail.",
+      "ez": "我还需要一个细节。"
+    },
+    {
+      "w": "industry",
+      "i": "/ˈɪndəstri/",
+      "p": "n.",
+      "z": "行业；工业",
+      "e": "He works in the travel industry.",
+      "ez": "他在旅游行业工作。"
+    },
+    {
+      "w": "method",
+      "i": "/ˈmeθəd/",
+      "p": "n.",
+      "z": "方法",
+      "e": "This method saves a lot of time.",
+      "ez": "这个方法省很多时间。"
+    },
+    {
+      "w": "period",
+      "i": "/ˈpɪriəd/",
+      "p": "n.",
+      "z": "时期；期间",
+      "e": "He lived there for a short period.",
+      "ez": "他在那儿住了一小段时间。"
+    },
+    {
+      "w": "project",
+      "i": "/ˈprɑːdʒekt/",
+      "p": "n.",
+      "z": "项目",
+      "e": "Our project ends in three weeks.",
+      "ez": "我们的项目三周后结束。"
+    },
+    {
+      "w": "quality",
+      "i": "/ˈkwɑːləti/",
+      "p": "n.",
+      "z": "质量",
+      "e": "The quality is better than I expected.",
+      "ez": "质量比我预期的好。"
+    },
+    {
+      "w": "standard",
+      "i": "/ˈstændərd/",
+      "p": "n.",
+      "z": "标准",
+      "e": "Their service meets a high standard.",
+      "ez": "他们的服务达到很高的标准。"
+    },
+    {
+      "w": "anxious",
+      "i": "/ˈæŋkʃəs/",
+      "p": "adj.",
+      "z": "焦虑的",
+      "e": "She feels anxious before every exam.",
+      "ez": "每次考试前她都很焦虑。"
+    },
+    {
+      "w": "average",
+      "i": "/ˈævərɪdʒ/",
+      "p": "adj.",
+      "z": "平均的；普通的",
+      "e": "His score is about the average.",
+      "ez": "他的分数大约在平均水平。"
+    },
+    {
+      "w": "aware",
+      "i": "/əˈwer/",
+      "p": "adj.",
+      "z": "意识到的",
+      "e": "Are you aware of the new rule?",
+      "ez": "你知道新规定吗？"
+    },
+    {
+      "w": "brief",
+      "i": "/briːf/",
+      "p": "adj.",
+      "z": "简短的",
+      "e": "Give me a brief answer, please.",
+      "ez": "请给我一个简短的答复。"
+    },
+    {
+      "w": "broad",
+      "i": "/brɔːd/",
+      "p": "adj.",
+      "z": "宽阔的",
+      "e": "The road here is very broad.",
+      "ez": "这里的路很宽。"
+    },
+    {
+      "w": "central",
+      "i": "/ˈsentrəl/",
+      "p": "adj.",
+      "z": "中心的；主要的",
+      "e": "The hotel is in a central area.",
+      "ez": "这家酒店位于中心地段。"
+    },
+    {
+      "w": "complex",
+      "i": "/kəmˈpleks/",
+      "p": "adj.",
+      "z": "复杂的",
+      "e": "The problem is more complex than it looks.",
+      "ez": "这问题比看起来复杂。"
+    },
+    {
+      "w": "confident",
+      "i": "/ˈkɑːnfɪdənt/",
+      "p": "adj.",
+      "z": "自信的",
+      "e": "She is confident about the interview.",
+      "ez": "她对面试很有信心。"
+    },
+    {
+      "w": "elderly",
+      "i": "/ˈeldərli/",
+      "p": "adj.",
+      "z": "年长的",
+      "e": "He helps elderly people cross the road.",
+      "ez": "他帮老人过马路。"
+    },
+    {
+      "w": "equal",
+      "i": "/ˈiːkwəl/",
+      "p": "adj.",
+      "z": "平等的；相等的",
+      "e": "Everyone gets an equal chance here.",
+      "ez": "在这里每个人都有平等的机会。"
+    },
+    {
+      "w": "exact",
+      "i": "/ɪɡˈzækt/",
+      "p": "adj.",
+      "z": "精确的",
+      "e": "Tell me the exact time, please.",
+      "ez": "请告诉我确切的时间。"
+    },
+    {
+      "w": "formal",
+      "i": "/ˈfɔːrml/",
+      "p": "adj.",
+      "z": "正式的",
+      "e": "Wear something formal for the meeting.",
+      "ez": "开会穿正式一点。"
+    },
+    {
+      "w": "independent",
+      "i": "/ˌɪndɪˈpendənt/",
+      "p": "adj.",
+      "z": "独立的",
+      "e": "She is independent since she moved out.",
+      "ez": "她搬出去后就独立了。"
+    },
+    {
+      "w": "international",
+      "i": "/ˌɪntərˈnæʃnəl/",
+      "p": "adj.",
+      "z": "国际的",
+      "e": "He works for an international company.",
+      "ez": "他在一家国际公司工作。"
+    },
+    {
+      "w": "obvious",
+      "i": "/ˈɑːbviəs/",
+      "p": "adj.",
+      "z": "明显的",
+      "e": "The answer seems obvious to me.",
+      "ez": "这答案在我看来很明显。"
+    },
+    {
+      "w": "official",
+      "i": "/əˈfɪʃl/",
+      "p": "adj.",
+      "z": "官方的；正式的",
+      "e": "Wait for the official result first.",
+      "ez": "先等官方结果。"
+    },
+    {
+      "w": "plain",
+      "i": "/pleɪn/",
+      "p": "adj.",
+      "z": "朴素的；清楚的",
+      "e": "Explain it in plain English, please.",
+      "ez": "请用简单明白的英语解释。"
+    },
+    {
+      "w": "pleasant",
+      "i": "/ˈpleznt/",
+      "p": "adj.",
+      "z": "愉快的",
+      "e": "We had a pleasant afternoon together.",
+      "ez": "我们一起度过了一个愉快的下午。"
+    },
+    {
+      "w": "recent",
+      "i": "/ˈriːsnt/",
+      "p": "adj.",
+      "z": "最近的",
+      "e": "His recent work is much better.",
+      "ez": "他最近的作品好多了。"
+    },
+    {
+      "w": "regular",
+      "i": "/ˈreɡjələr/",
+      "p": "adj.",
+      "z": "定期的；规律的",
+      "e": "Regular exercise helps you sleep.",
+      "ez": "规律运动有助于睡眠。"
+    },
+    {
+      "w": "responsible",
+      "i": "/rɪˈspɑːnsəbl/",
+      "p": "adj.",
+      "z": "负责的",
+      "e": "He is responsible for the team.",
+      "ez": "他负责这个团队。"
+    },
+    {
+      "w": "strict",
+      "i": "/strɪkt/",
+      "p": "adj.",
+      "z": "严格的",
+      "e": "My teacher is strict about time.",
+      "ez": "我们老师对时间很严格。"
+    },
+    {
+      "w": "absolutely",
+      "i": "/ˈæbsəluːtli/",
+      "p": "adv.",
+      "z": "绝对地；完全",
+      "e": "You're absolutely right about that.",
+      "ez": "那事你完全说得对。"
+    },
+    {
+      "w": "necessarily",
+      "i": "/ˌnesəˈserəli/",
+      "p": "adv.",
+      "z": "必然地",
+      "e": "Cheap doesn't necessarily mean bad.",
+      "ez": "便宜不一定就不好。"
+    },
+    {
+      "w": "otherwise",
+      "i": "/ˈʌðərwaɪz/",
+      "p": "adv.",
+      "z": "否则；否则就",
+      "e": "Leave now, otherwise you'll be late.",
+      "ez": "现在走，否则你会迟到。"
+    },
+    {
+      "w": "particularly",
+      "i": "/pərˈtɪkjələrli/",
+      "p": "adv.",
+      "z": "特别地",
+      "e": "I'm particularly interested in that part.",
+      "ez": "我对那部分特别感兴趣。"
+    },
+    {
+      "w": "practically",
+      "i": "/ˈpræktɪkli/",
+      "p": "adv.",
+      "z": "几乎；实际地",
+      "e": "The work is practically finished.",
+      "ez": "这活儿实际上已经完成了。"
+    },
+    {
+      "w": "properly",
+      "i": "/ˈprɑːpərli/",
+      "p": "adv.",
+      "z": "恰当地；好好地",
+      "e": "You need to sleep properly tonight.",
+      "ez": "你今晚得好好睡一觉。"
+    },
+    {
+      "w": "among",
+      "i": "/əˈmʌŋ/",
+      "p": "prep.",
+      "z": "在……之中",
+      "e": "She is popular among her classmates.",
+      "ez": "她在同学中很受欢迎。"
+    },
+    {
+      "w": "besides",
+      "i": "/bɪˈsaɪdz/",
+      "p": "prep.",
+      "z": "除……之外（还有）",
+      "e": "Besides English, she speaks French.",
+      "ez": "除了英语，她还会说法语。"
+    },
+    {
+      "w": "beyond",
+      "i": "/bɪˈjɑːnd/",
+      "p": "prep.",
+      "z": "超出；在那边",
+      "e": "The village is beyond those hills.",
+      "ez": "村子在那些山那边。"
+    },
+    {
+      "w": "despite",
+      "i": "/dɪˈspaɪt/",
+      "p": "prep.",
+      "z": "尽管",
+      "e": "Despite the rain, they went out.",
+      "ez": "尽管下雨，他们还是出去了。"
+    },
+    {
+      "w": "toward",
+      "i": "/təˈwɔːrd/",
+      "p": "prep.",
+      "z": "朝；向",
+      "e": "He walked toward the station slowly.",
+      "ez": "他慢慢朝车站走去。"
+    },
+    {
+      "w": "within",
+      "i": "/wɪˈðɪn/",
+      "p": "prep.",
+      "z": "在……之内",
+      "e": "Please reply within three days.",
+      "ez": "请在三天内回复。"
+    },
+    {
+      "w": "however",
+      "i": "/haʊˈevər/",
+      "p": "conj.",
+      "z": "然而",
+      "e": "However, the plan still has problems.",
+      "ez": "然而这个计划仍有问题。"
+    },
+    {
+      "w": "therefore",
+      "i": "/ˈðerfɔːr/",
+      "p": "conj.",
+      "z": "因此",
+      "e": "Therefore, we need more time.",
+      "ez": "因此我们需要更多时间。"
+    },
+    {
+      "w": "though",
+      "i": "/ðoʊ/",
+      "p": "conj.",
+      "z": "虽然",
+      "e": "Though it's late, I'll finish it.",
+      "ez": "虽然晚了，我还是要做完。"
+    },
+    {
+      "w": "whether",
+      "i": "/ˈweðər/",
+      "p": "conj.",
+      "z": "是否",
+      "e": "I don't know whether he'll come.",
+      "ez": "我不知道他是否会来。"
+    },
+    {
+      "w": "government",
+      "i": "",
+      "p": "n.",
+      "z": "政府",
+      "e": "The government announced a new policy.",
+      "ez": "政府宣布了一项新政策。"
+    },
+    {
+      "w": "report",
+      "i": "",
+      "p": "n./v.",
+      "z": "报告；报道",
+      "e": "The report was published this morning.",
+      "ez": "报告今天早上发布了。"
+    },
+    {
+      "w": "announce",
+      "i": "",
+      "p": "v.",
+      "z": "宣布",
+      "e": "They will announce the results today.",
+      "ez": "他们今天会宣布结果。"
+    },
+    {
+      "w": "end",
+      "i": "",
+      "p": "v./n.",
+      "z": "结束",
+      "e": "The meeting will end soon.",
+      "ez": "会议很快就要结束了。"
+    },
+    {
+      "w": "research",
+      "i": "",
+      "p": "n./v.",
+      "z": "研究",
+      "e": "We need more research on this.",
+      "ez": "这件事我们需要更多研究。"
+    },
+    {
+      "w": "national",
+      "i": "",
+      "p": "adj.",
+      "z": "全国的",
+      "e": "This is a national holiday.",
+      "ez": "这是一个全国性的节日。"
+    },
+    {
+      "w": "economy",
+      "i": "",
+      "p": "n.",
+      "z": "经济",
+      "e": "The economy is growing slowly.",
+      "ez": "经济正在缓慢增长。"
+    },
+    {
+      "w": "policy",
+      "i": "",
+      "p": "n.",
+      "z": "政策",
+      "e": "The policy starts next month.",
+      "ez": "这项政策下个月开始实施。"
+    }
+  ]
+}

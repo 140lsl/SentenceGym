@@ -1,0 +1,310 @@
+﻿<UserControl x:Class="SentenceGym.Views.SettingsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Background="{DynamicResource PaperBrush}"
+             Focusable="True"
+             PreviewKeyDown="View_PreviewKeyDown">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Padding="32,24,32,24">
+        <StackPanel MaxWidth="900" HorizontalAlignment="Left">
+
+            <!-- 外观 -->
+            <Border Style="{StaticResource CardFlat}" Margin="0,20,0,0">
+                <StackPanel>
+                    <TextBlock Text="外观" Style="{StaticResource SectionTitle}" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,12" TextWrapping="Wrap" MaxWidth="820"
+                               Text="日间、夜间、马里奥、Switch 掌机、毛玻璃、蓝白、一二布布、拿铁、抹茶、香芋、海盐。&#10;以及奶油极简、水感拟态、吉卜力、手绘纸片、日系留白、日出油画、日落油画、超现实梦境。&#10;共 19 套，切换后立即生效，不用重启。" />
+                    <WrapPanel x:Name="ThemePanel" />
+
+                    <TextBlock x:Name="CurrentThemeText" FontSize="12" Margin="2,0,0,4"
+                               Foreground="{DynamicResource MutedBrush}" />
+
+                    <TextBlock x:Name="WaterHint" Visibility="Collapsed" TextWrapping="Wrap"
+                               Text="水感主题：iOS 风格液态玻璃——半透明水膜、白边高光和底部水色厚度，像一块装水的玻璃；静态，不闪。"
+                               Style="{StaticResource Caption}" FontSize="12" Margin="0,2,0,6" />
+
+                    <!-- 油画主题专属：背景画与面板/按钮的透明度滑杆 -->
+                    <Border x:Name="PaintingControls" Visibility="Collapsed"
+                            Style="{StaticResource CardFlat}" Background="{DynamicResource SurfaceWarmBrush}"
+                            Padding="14" Margin="0,4,0,10">
+                        <StackPanel>
+                            <TextBlock Text="油画可见度" FontSize="13" FontWeight="Bold"
+                                       Foreground="{DynamicResource InkBrush}" />
+                            <TextBlock Text="背景画默认 100% 完整显示；面板和按钮越低，画越透，文字也会更吃背景。"
+                                       Style="{StaticResource Caption}" FontSize="12" Margin="0,3,0,10" />
+                            <Grid Margin="0,0,0,8">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="78" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="48" />
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Text="背景画" FontSize="12.5" FontWeight="Bold"
+                                           Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" />
+                                <Slider x:Name="PaintingBackgroundSlider" Grid.Column="1"
+                                        Style="{StaticResource SoftSlider}" Minimum="20" Maximum="100"
+                                        TickFrequency="1" IsSnapToTickEnabled="True"
+                                        SmallChange="1" LargeChange="10"
+                                        ValueChanged="PaintingSlider_Changed" />
+                                <TextBlock x:Name="PaintingBackgroundValue" Grid.Column="2" Text="100%"
+                                           FontSize="12" FontWeight="Bold" HorizontalAlignment="Right"
+                                           VerticalAlignment="Center" Foreground="{DynamicResource InkBrush}" />
+                            </Grid>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="78" />
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="48" />
+                                </Grid.ColumnDefinitions>
+                                <TextBlock Text="面板 / 按钮" FontSize="12.5" FontWeight="Bold"
+                                           Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" />
+                                <Slider x:Name="PaintingPanelSlider" Grid.Column="1"
+                                        Style="{StaticResource SoftSlider}" Minimum="35" Maximum="100"
+                                        TickFrequency="1" IsSnapToTickEnabled="True"
+                                        SmallChange="1" LargeChange="10"
+                                        ValueChanged="PaintingSlider_Changed" />
+                                <TextBlock x:Name="PaintingPanelValue" Grid.Column="2" Text="58%"
+                                           FontSize="12" FontWeight="Bold" HorizontalAlignment="Right"
+                                           VerticalAlignment="Center" Foreground="{DynamicResource InkBrush}" />
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- 一二布布主题的贴纸预览：只在布布主题下出现 -->
+                    <StackPanel x:Name="BubuGallery" Margin="2,10,0,2" Visibility="Collapsed">
+                        <TextBlock Text="原角色贴纸 · 12 张" FontSize="12" Foreground="{DynamicResource MutedBrush}" Margin="0,0,0,7" />
+                        <StackPanel Orientation="Horizontal">
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#FFF1F5"
+                                    BorderBrush="#F0D1DA" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu-pair.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#FFF7F0"
+                                    BorderBrush="#EFD8C6" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/bubu-hug.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#F5FAFF"
+                                    BorderBrush="#D5E7F5" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-tongue.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#FFF8F1"
+                                    BorderBrush="#EEDCCB" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-shy.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#F8F4FF"
+                                    BorderBrush="#E2D6F2" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-run.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#FFF4F0"
+                                    BorderBrush="#ECD5C7" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/bubu-bear.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#F4FAFF"
+                                    BorderBrush="#D2E6F4" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-study.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#F3FAF1"
+                                    BorderBrush="#D8E9D1" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-leaf.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#FFF7F0"
+                                    BorderBrush="#EFD8C6" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/bubu-carry.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#FFF4F4"
+                                    BorderBrush="#F0D2D2" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-angry.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#F4FAFF"
+                                    BorderBrush="#D2E6F4" BorderThickness="1" Margin="0,0,8,0">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-push.png" />
+                            </Border>
+                            <Border Width="62" Height="62" CornerRadius="12" Background="#F1F9FF"
+                                    BorderBrush="#CFE7F3" BorderThickness="1">
+                                <Image Margin="6" Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-juice.png" />
+                            </Border>
+                        </StackPanel>
+                    </StackPanel>
+
+                    <CheckBox x:Name="ChkClickSound" Margin="2,12,0,0" FontSize="14.5"
+                              Content="操作音效（点击 / 答对 / 答错 / 升级各不一样，都很轻）"
+                              Checked="ClickSound_Changed" Unchecked="ClickSound_Changed" />
+                </StackPanel>
+            </Border>
+
+            <!-- 统一学习方式 -->
+            <Border Style="{StaticResource CardFlat}" Margin="0,14,0,0">
+                <StackPanel>
+                    <Grid Margin="0,0,0,2">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="统一学习方式" Style="{StaticResource SectionTitle}" VerticalAlignment="Center" />
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right"
+                                    VerticalAlignment="Center">
+                            <TextBlock Text="课程入口" FontSize="12.5" FontWeight="Bold" VerticalAlignment="Center"
+                                       Foreground="{DynamicResource MutedBrush}" Margin="0,0,8,0" />
+                            <WrapPanel x:Name="LessonFlowPanel" />
+                        </StackPanel>
+                    </Grid>
+                    <TextBlock x:Name="LessonFlowHint" Style="{StaticResource Caption}" Margin="2,0,0,8"
+                               Text="默认「看完就练」：不管学没学过，每次进课都先过一遍词卡，最后一张点「看完就练」直接进练习。" />
+                    <Grid Margin="0,4,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="默认题型" FontSize="12.5" FontWeight="Bold" VerticalAlignment="Center"
+                                   Foreground="{DynamicResource MutedBrush}" Margin="2,0,10,8" />
+                        <WrapPanel x:Name="DefaultKindPanel" Grid.Column="1" />
+                    </Grid>
+                    <Grid Margin="0,0,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="默认难度" FontSize="12.5" FontWeight="Bold" VerticalAlignment="Center"
+                                   Foreground="{DynamicResource MutedBrush}" Margin="2,0,10,8" />
+                        <WrapPanel x:Name="DefaultDifficultyPanel" Grid.Column="1" />
+                    </Grid>
+                    <Grid Margin="0,0,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <TextBlock Text="朗读音量" FontSize="12.5" FontWeight="Bold" VerticalAlignment="Center"
+                                   Foreground="{DynamicResource MutedBrush}" Margin="2,0,10,8" />
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                            <WrapPanel x:Name="SpeechVolumePanel" />
+                            <TextBlock Text="速度" FontSize="12.5" FontWeight="Bold" VerticalAlignment="Center"
+                                       Foreground="{DynamicResource MutedBrush}" Margin="4,0,8,0" />
+                            <WrapPanel x:Name="SpeechRatePanel" />
+                            <Button Content="试听当前档" Style="{StaticResource LinkButton}" FontSize="12.5"
+                                    Margin="8,0,0,0" VerticalAlignment="Center"
+                                    ToolTip="用当前音量与速度读一句，马上听差别"
+                                    Click="SpeechVolumePreview_Click" />
+                        </StackPanel>
+                    </Grid>
+                    <TextBlock Style="{StaticResource Caption}" Margin="2,0,0,0"
+                               Text="词卡、例句、听写和自动朗读共用这一套音量与速度。优先用系统英文语音（如 Zira）；默认「大声 · 正常」，仍嫌小就选「最大」，或再调高 Windows 音量。" />
+                </StackPanel>
+            </Border>
+
+            <!-- 答题反馈 -->
+            <Border Style="{StaticResource CardFlat}" Margin="0,14,0,0">
+                <StackPanel>
+                    <TextBlock Text="连错几次给答案" Style="{StaticResource SectionTitle}" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,12"
+                               Text="连着拼错这么多次后自动翻到答案页。0 = 永不给答案，只有自己按答案键才看得到。" />
+                    <WrapPanel x:Name="RevealPanel" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,2,0,0"
+                               Text="复习间隔会按作答速度与连错次数自动微调：答得快更久后见，答错当天回炉。" />
+                </StackPanel>
+            </Border>
+
+            <!-- 每日目标 -->
+            <Border Style="{StaticResource CardFlat}" Margin="0,14,0,0">
+                <StackPanel>
+                    <TextBlock Text="每日目标" Style="{StaticResource SectionTitle}" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,12"
+                               Text="目标越具体越容易执行。连续记录每周自动允许 1 天休息，不会因此清零。" />
+                    <WrapPanel x:Name="GoalPanel" />
+                    <WrapPanel Margin="0,4,0,0">
+                        <TextBlock Text="自定义" FontSize="14" Foreground="{DynamicResource MutedBrush}"
+                                   VerticalAlignment="Center" Margin="2,0,8,4" />
+                        <TextBox x:Name="GoalCustomBox" Width="58" Height="34" MaxLength="3"
+                                 FontSize="14" Padding="7,4" VerticalContentAlignment="Center"
+                                 KeyDown="GoalCustom_KeyDown"
+                                 ToolTip="输入 1–200 之间的整数，按回车或点“应用”" />
+                        <TextBlock Text="句" FontSize="14" Foreground="{DynamicResource MutedBrush}"
+                                   VerticalAlignment="Center" Margin="6,0,10,4" />
+                        <Button x:Name="ApplyGoalButton" Content="应用"
+                                Style="{StaticResource SmallGhostButton}"
+                                MinWidth="58" Padding="12,5" Margin="0,0,0,4"
+                                Click="ApplyGoal_Click" />
+                    </WrapPanel>
+                    <TextBlock x:Name="GoalCustomHint" FontSize="13" Foreground="{DynamicResource CoralBrush}"
+                               Margin="2,2,0,0" Visibility="Collapsed" />
+                </StackPanel>
+            </Border>
+
+            <!-- 展示 -->
+            <Border Style="{StaticResource CardFlat}" Margin="0,14,0,0">
+                <StackPanel>
+                    <TextBlock Text="答题页展示" Style="{StaticResource SectionTitle}" />
+                    <CheckBox x:Name="ChkSentence" Tag="sentence" Margin="0,14,0,0" FontSize="14.5"
+                              Content="把整句语境放在题目上方（句学词的核心）"
+                              Checked="Toggle_Changed" Unchecked="Toggle_Changed" />
+                    <CheckBox x:Name="ChkPhonetic" Tag="phonetic" Margin="0,10,0,0" FontSize="14.5"
+                              Content="题目上方显示音标（关掉就只能靠语境和中文回想）"
+                              Checked="Toggle_Changed" Unchecked="Toggle_Changed" />
+                    <CheckBox x:Name="ChkAutoSpeak" Tag="autospeak" Margin="0,10,0,0" FontSize="14.5"
+                              Content="进入词题和词卡时自动朗读"
+                              Checked="Toggle_Changed" Unchecked="Toggle_Changed" />
+                </StackPanel>
+            </Border>
+
+            <!-- 快捷键 -->
+            <Border Style="{StaticResource CardFlat}" Margin="0,14,0,0">
+                <StackPanel>
+                    <Grid>
+                        <StackPanel>
+                            <TextBlock Text="快捷键" Style="{StaticResource SectionTitle}" />
+                            <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,0"
+                                       Text="点右边的键位，然后按下想用的组合键。Esc 取消。" />
+                        </StackPanel>
+                        <Button Content="全部恢复默认" Style="{StaticResource SmallGhostButton}"
+                                HorizontalAlignment="Right" VerticalAlignment="Top" Click="ResetKeys_Click" />
+                    </Grid>
+                    <TextBlock x:Name="CaptureHint" FontSize="12" Foreground="{DynamicResource CoralBrush}"
+                               Margin="0,10,0,0" Visibility="Collapsed" />
+                    <StackPanel x:Name="KeyListPanel" Margin="0,12,0,0" />
+                </StackPanel>
+            </Border>
+
+            <!-- 数据位置 -->
+            <Border Style="{StaticResource CardFlat}" Margin="0,14,0,0">
+                <StackPanel>
+                    <TextBlock Text="数据位置" Style="{StaticResource SectionTitle}" />
+                    <TextBlock x:Name="DataModeText" Style="{StaticResource Caption}" Margin="0,4,0,10" />
+                    <Border Background="{DynamicResource PaperBrush}" CornerRadius="8" Padding="12,9"
+                            BorderBrush="{DynamicResource LineBrush}" BorderThickness="1">
+                        <TextBlock x:Name="DataPathText" FontSize="12.5" TextWrapping="Wrap"
+                                   Foreground="{DynamicResource InkBrush}" />
+                    </Border>
+                    <WrapPanel Margin="0,10,0,0">
+                        <Button Content="打开 data 文件夹" Style="{StaticResource SmallGhostButton}"
+                                MinWidth="118" Padding="12,5" Margin="0,0,8,0"
+                                Click="OpenDataFolder_Click" />
+                        <Button Content="复制路径" Style="{StaticResource SmallGhostButton}"
+                                MinWidth="82" Padding="12,5" Margin="0,0,8,0"
+                                Click="CopyDataPath_Click" />
+                        <Button Content="导出学习数据" Style="{StaticResource SmallGhostButton}"
+                                MinWidth="118" Padding="12,5" Margin="0,0,8,0"
+                                Click="ExportData_Click" />
+                        <Button Content="导入学习数据" Style="{StaticResource SmallGhostButton}"
+                                MinWidth="118" Padding="12,5" Margin="0,0,8,0"
+                                Click="ImportData_Click" />
+                    </WrapPanel>
+                    <TextBlock x:Name="DataHint" Style="{StaticResource Caption}" Margin="0,8,0,0" TextWrapping="Wrap" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,0"
+                               Text="便携版：整个文件夹可以拷走，学习数据在 data 里跟着走。不要把用过的 data 直接发给别人，里面可能有登录状态和 API Key。" />
+                </StackPanel>
+            </Border>
+
+            <!-- 内容来源与许可 -->
+            <Border Style="{StaticResource CardFlat}" Margin="0,14,0,0">
+                <StackPanel>
+                    <TextBlock Text="内容来源与许可" Style="{StaticResource SectionTitle}" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,6,0,0" TextWrapping="Wrap"
+                               Text="课程句与词卡：Tatoeba 中英句对（CC-BY 2.0 FR）、OPUS 语料；词表参考 ECDICT 与有道四级词书。" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,0" TextWrapping="Wrap"
+                               Text="每日新闻：NASA / ScienceDaily / NPR 的公开 RSS，版权归原作者；正文只缓存在本机，用于个人阅读与练习。" />
+                    <TextBlock Style="{StaticResource Caption}" Margin="0,4,0,0" TextWrapping="Wrap"
+                               Text="解析评测：UD English EWT / ESL（CC BY-SA 4.0），只用于解析器评测，不混入课程句库。" />
+                </StackPanel>
+            </Border>
+
+            <TextBlock x:Name="FooterText" Style="{StaticResource Caption}" Margin="0,16,0,0" />
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

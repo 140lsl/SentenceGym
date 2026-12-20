@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>句场 · 拆句工作台</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700&family=Noto+Serif+SC:wght@600;700&display=swap">
+<style>
+:root{--paper:#f5f2ea;--card:#fffdf8;--ink:#1f2328;--muted:#6b6a66;--line:#e3ddd0;
+ --who:#c9822b;--verb:#2f6fa8;--obj:#3f8f5a;--manner:#8a5fa8;--place:#2b8a86;--time:#b8557a;--comp:#7a7f87}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.6;margin:0;padding:28px 20px 64px}
+.wrap{max-width:1180px;margin:0 auto}
+header h1{font-family:"Noto Serif SC",serif;font-size:28px;margin:0 0 4px}
+header p{margin:0;color:var(--muted);font-size:13px}
+.bar{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 0;font-size:12.5px;color:var(--muted)}
+.bar b{color:var(--ink);font-weight:500}
+.legend{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 0}
+.legend span{font-size:11.5px;padding:3px 9px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--muted)}
+.tabs{display:flex;gap:5px;margin:20px 0 16px;background:#efeadf;padding:5px;border-radius:12px;width:fit-content;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:13px;padding:7px 15px;border:none;border-radius:9px;background:transparent;color:var(--muted);cursor:pointer}
+.tabs button.on{background:#fff;color:var(--ink);box-shadow:0 2px 6px rgba(90,70,40,.08)}
+.tab{display:none}.tab.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 10px 28px rgba(80,64,40,.06)}
+/* 拆句页 */
+.split{display:grid;grid-template-columns:270px 1fr;gap:16px}
+.side{padding:14px 12px;max-height:78vh;overflow:auto}
+.side select,.side input{width:100%;font:inherit;font-size:12.5px;padding:7px 9px;border-radius:8px;border:1px solid var(--line);background:#fff;outline:none;margin-bottom:8px}
+.side .item{font-size:12.5px;padding:7px 8px;border-radius:7px;cursor:pointer;color:var(--muted);border-bottom:1px solid #f0ece2}
+.side .item:hover{background:#f9f6ef;color:var(--ink)}
+.side .item.on{background:var(--ink);color:#fff}
+.side .item .tag{font-size:10.5px;opacity:.7;margin-left:4px}
+.main{padding:22px 24px 18px}
+.zh{font-family:"Noto Serif SC",serif;font-size:21px;margin-bottom:2px}
+.zh small{display:block;font-family:"Noto Sans SC",sans-serif;font-size:11.5px;color:var(--muted);letter-spacing:.5px;margin-top:4px}
+.blocks{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 8px;min-height:52px}
+.block{position:relative;padding:9px 13px 21px;border-radius:11px;background:#fff;border:1px solid var(--line);border-bottom-width:3px;font-size:16px}
+.block .role{position:absolute;left:11px;bottom:3px;font-size:10px;letter-spacing:1px;color:var(--muted)}
+.block.blank{color:#c9c3b7;font-style:italic}
+.block.r-who{border-bottom-color:var(--who)}.block.r-who .role{color:var(--who)}
+.block.r-verb{border-bottom-color:var(--verb)}.block.r-verb .role{color:var(--verb)}
+.block.r-obj{border-bottom-color:var(--obj)}.block.r-obj .role{color:var(--obj)}
+.block.r-comp{border-bottom-color:var(--comp)}.block.r-comp .role{color:var(--comp)}
+.block.r-manner{border-bottom-color:var(--manner)}.block.r-manner .role{color:var(--manner)}
+.block.r-place{border-bottom-color:var(--place)}.block.r-place .role{color:var(--place)}
+.block.r-time{border-bottom-color:var(--time)}.block.r-time .role{color:var(--time)}
+.sk{font-size:12.5px;color:var(--muted);background:#f9f6ef;border:1px dashed var(--line);border-radius:10px;padding:9px 12px}
+.dict{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
+.cell{flex:1;min-width:110px}
+.cell label{display:block;font-size:11px;color:var(--muted);margin-bottom:3px}
+.cell input{width:100%;font:inherit;font-size:14.5px;padding:8px 9px;border-radius:8px;border:1px solid var(--line);background:#fff;outline:none}
+.cell input:focus{border-color:var(--verb);box-shadow:0 0 0 3px rgba(47,111,168,.12)}
+.cell input.ok{border-color:#3f8f5a;background:#f2f9f3}
+.cell input.bad{border-color:#c0553f;background:#fdf3f1}
+.whole{display:flex;gap:9px;flex-wrap:wrap;margin-top:6px}
+.whole input{flex:1;min-width:240px;font:inherit;font-size:15px;padding:10px 12px;border-radius:9px;border:1px solid var(--line);background:#fff;outline:none}
+.whole input:focus{border-color:var(--verb);box-shadow:0 0 0 3px rgba(47,111,168,.12)}
+.whole input.ok{border-color:#3f8f5a;background:#f2f9f3}
+.whole input.bad{border-color:#c0553f;background:#fdf3f1}
+button.act{font:inherit;font-size:12.5px;padding:8px 14px;border-radius:8px;border:1px solid var(--ink);background:var(--ink);color:#fff;cursor:pointer}
+button.act.ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.step{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+h3{font-size:13.5px;margin:0 0 8px;font-weight:500;display:flex;gap:8px;align-items:center}
+h3 span.no{width:20px;height:20px;border-radius:50%;background:var(--ink);color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center}
+.msg{font-size:12.5px;margin-top:8px;color:#c0553f;min-height:18px}
+.msg.ok{color:#3f8f5a}
+.sib{display:flex;flex-direction:column;gap:5px;margin-top:6px}
+.sib a{font-size:13px;color:var(--verb);cursor:pointer;text-decoration:none;border-bottom:1px dotted #cfdbe8;width:fit-content}
+.sib a span{color:var(--muted);font-size:11.5px;margin-left:6px}
+/* 仓库 */
+.libbar{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.libbar button{font:inherit;font-size:12px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.libbar button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.libbar input{font:inherit;font-size:12.5px;padding:6px 10px;border-radius:8px;border:1px solid var(--line);background:#fff;outline:none;min-width:180px}
+.libgrp{margin-bottom:16px}
+.libgrp h4{font-size:12.5px;margin:0 0 7px;font-weight:500;letter-spacing:.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;padding:5px 10px;border-radius:8px;background:#fff;border:1px solid var(--line);cursor:pointer;position:relative}
+.chip:hover{border-color:#c8bfae}
+.chip .n{font-size:10px;color:var(--muted);margin-left:5px}
+/* 造句 */
+.pad{padding:24px}
+.sklist{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:16px}
+.sklist button{font:inherit;font-size:12px;padding:7px 12px;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--muted);cursor:pointer}
+.sklist button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.slots{display:flex;flex-direction:column;gap:10px}
+.slot{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.slot .name{font-size:12px;width:52px;color:var(--muted);flex:0 0 auto}
+.slot select,.slot input{font:inherit;font-size:14px;padding:7px 9px;border-radius:8px;border:1px solid var(--line);background:#fff;min-width:170px;outline:none}
+.preview{margin-top:18px;padding:15px 17px;border-radius:11px;background:#f9f6ef;border:1px dashed var(--line);font-family:"Noto Serif SC",serif;font-size:18px;min-height:54px}
+.preview.empty{color:#bdb6a7;font-family:"Noto Sans SC",sans-serif;font-size:13px}
+footer{margin-top:22px;color:var(--muted);font-size:12px;text-align:center}
+@media (max-width:900px){.split{grid-template-columns:1fr}.side{max-height:220px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>句场 · 拆句工作台</h1>
+  <p>同一条规则跑完 13 门课：简单句切「主语 · 谓语 · 宾语/补语 · 方式 · 地点 · 时间」，疑问句切「助动词 · 主语 · 谓语 · 其余」，带从句的整句练。</p>
+  <div class="bar" id="stats"></div>
+  <div class="legend">
+    <span style="color:var(--who)">主语</span><span style="color:var(--verb)">谓语</span><span style="color:var(--obj)">宾语</span><span style="color:var(--comp)">补语</span><span style="color:var(--manner)">方式</span><span style="color:var(--place)">地点</span><span style="color:var(--time)">时间</span>
+  </div>
+</header>
+
+<div class="tabs">
+  <button data-tab="split" class="on">① 拆句练习</button>
+  <button data-tab="lib">② 积木仓库</button>
+  <button data-tab="build">③ 换块造句</button>
+</div>
+
+<!-- ① 拆句 -->
+<section class="tab on" id="tab-split">
+  <div class="split">
+    <aside class="card side">
+      <select id="deckSel"></select>
+      <input id="search" placeholder="搜英文或中文…">
+      <input id="onlyStruct" type="checkbox" style="width:auto;margin:2px 6px 8px 0;vertical-align:-2px"><span style="font-size:12px;color:var(--muted)">只看已切块</span>
+      <div id="list"></div>
+    </aside>
+    <div class="card main">
+      <div class="zh" id="zh"></div>
+      <div class="blocks" id="blocks"></div>
+      <div class="sk" id="skRow"></div>
+
+      <div class="step" id="stepDict">
+        <h3><span class="no">2</span>块默写 <em style="font-style:normal;font-size:11.5px;color:var(--muted)" id="dictHint"></em></h3>
+        <div class="dict" id="dict"></div>
+        <div style="margin-top:10px;display:flex;gap:7px;flex-wrap:wrap">
+          <button class="act" id="checkChunks">检查积木</button>
+          <button class="act ghost" id="toggleReveal">隐藏积木</button>
+        </div>
+      </div>
+
+      <div class="step">
+        <h3><span class="no">3</span>整句回填</h3>
+        <div class="whole">
+          <input id="wholeInput" placeholder="输入完整英文句子…" autocomplete="off" spellcheck="false">
+          <button class="act" id="checkWhole">检查</button>
+        </div>
+        <div class="msg" id="wholeMsg"></div>
+      </div>
+
+      <div class="step">
+        <h3><span class="no">4</span>同骨架真实例句</h3>
+        <div class="sib" id="sib"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ② 仓库 -->
+<section class="tab" id="tab-lib">
+  <div class="card pad">
+    <div class="libbar" id="libFilter"></div>
+    <div id="libBody"></div>
+    <p style="font-size:12px;color:var(--muted);margin:14px 0 0">数字＝该块在全部 759 句里出现的次数；右侧小数＝跨了几门课。跨课次数越高，越是通用积木。</p>
+  </div>
+</section>
+
+<!-- ③ 造句 -->
+<section class="tab" id="tab-build">
+  <div class="card pad">
+    <h3><span class="no">1</span>选骨架（按全库句数排序）</h3>
+    <div class="sklist" id="skList"></div>
+    <h3 style="margin-top:16px"><span class="no">2</span>往槽里换块</h3>
+    <div class="slots" id="slots"></div>
+    <div class="preview empty" id="preview">选完每个槽，这里生成整句</div>
+    <div class="msg" id="buildMsg"></div>
+    <div style="margin-top:12px;display:flex;gap:7px;flex-wrap:wrap">
+      <button class="act" id="randomize">随机换一批</button>
+      <button class="act ghost" id="resetBuild">清空</button>
+    </div>
+  </div>
+</section>
+
+<footer>语料来自 Tatoeba / opus-100（CC-BY）等开源来源；切块、骨架均由同一条规则自动生成。</footer>
+</div>
+
+<script>
+const DATA = __DATA__;
+const ROLE_CN = {who:"主语",verb:"谓语",obj:"宾语",comp:"补语",manner:"方式",place:"地点",time:"时间"};
+const ROLE_ORDER = ["who","verb","obj","comp","manner","place","time"];
+const $ = id => document.getElementById(id);
+const norm = s => (s||"").toLowerCase().replace(/[’‘]/g,"'").replace(/[.,!?;:"“”]/g,"").replace(/\s+/g," ").trim();
+
+// 统计条
+$("stats").innerHTML = `共 <b>${DATA.stats.total}</b> 句 · 已切块 <b>${DATA.stats.structured}</b> 句 · 整句练 <b>${DATA.stats.complex}</b> 句 · 骨架 <b>${DATA.stats.skeletons}</b> 类 · 积木 <b>${DATA.stats.blocks}</b> 块`;
+
+// 视图切换
+document.querySelector(".tabs").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelector(".tabs").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));
+  document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("on",t.id==="tab-"+b.dataset.tab));
+}));
+
+// ===== 数据索引 =====
+const bySk = {};
+DATA.sentences.forEach(s=>{ if(s.sk!=="complex"){ (bySk[s.sk]=bySk[s.sk]||[]).push(s); } });
+const decks = DATA.decks;
+
+// ===== ① 拆句 =====
+const st = { deck:"all", q:"", only:false, i:0, revealed:true, mark:{}, whole:null, cur:null };
+
+function filtered(){
+  return DATA.sentences.filter(s =>
+    (st.deck==="all" || s.deck===st.deck) &&
+    (!st.only || s.sk!=="complex") &&
+    (!st.q || (s.en+" "+s.zh).toLowerCase().includes(st.q.toLowerCase())));
+}
+
+function renderSide(){
+  $("deckSel").innerHTML = `<option value="all">全部课程（${DATA.sentences.length} 句）</option>` +
+    decks.map(d=>`<option value="${d.id}" ${st.deck===d.id?"selected":""}>${d.title}（${d.n}）</option>`).join("");
+  const items = filtered();
+  $("list").innerHTML = items.map((s,i)=>
+    `<div class="item ${st.cur===s?'on':''}" data-i="${i}"><span>${s.en}</span><span class="tag">${s.sk==="complex"?"整句":"块"}</span></div>`).join("") ||
+    `<div style="font-size:12px;color:var(--muted);padding:10px">没有匹配的句子</div>`;
+  $("list").querySelectorAll(".item").forEach(el=>el.addEventListener("click",()=>select(items[+el.dataset.i])));
+}
+
+function select(s){
+  st.cur = s; st.revealed = true; st.mark = {}; st.whole = null;
+  renderSide(); renderMain();
+}
+
+function renderMain(){
+  const s = st.cur;
+  if(!s){ $("zh").textContent=""; $("blocks").innerHTML=""; return; }
+  $("zh").innerHTML = `${s.zh}<small>${s.deckTitle} · ${s.en}</small>`;
+  const hasChunks = s.sk!=="complex" && s.chunks.length>=2;
+  $("blocks").innerHTML = hasChunks ? s.chunks.map(c=>{
+    const txt = st.revealed ? c.en : "▢ ▢";
+    return `<div class="block r-${c.role} ${st.revealed?"":"blank"}">${txt}<span class="role">${ROLE_CN[c.role]}</span></div>`;
+  }).join("") : `<div style="font-size:13px;color:var(--muted)">这句带从句/并列结构，按整句练，不切块。</div>`;
+  $("skRow").innerHTML = hasChunks ? `骨架：${s.chunks.map(c=>ROLE_CN[c.role]).filter((v,i,a)=>a.indexOf(v)===i).join(" · ")}` : "骨架：复合句（整句）";
+
+  $("stepDict").style.display = hasChunks ? "" : "none";
+  if(hasChunks){
+    $("dict").innerHTML = s.chunks.map((c,i)=>{
+      const m = st.mark[i];
+      const cls = m===true?"ok":(m===false?"bad":"");
+      const hint = `${ROLE_CN[c.role]} · ${c.en.split(" ").length} 词 · ${c.en[0]}…`;
+      return `<div class="cell"><label>${hint}</label><input data-i="${i}" class="${cls}" autocomplete="off" spellcheck="false" placeholder="写这一块"></div>`;
+    }).join("");
+    $("dict").querySelectorAll("input").forEach(inp=>{
+      const i=+inp.dataset.i;
+      if(st.mark[i]===true) inp.value = s.chunks[i].en;
+      inp.addEventListener("keydown",e=>{ if(e.key==="Enter") checkChunks(); });
+    });
+    $("dictHint").textContent = st.revealed ? "先看一眼积木，再隐藏默写" : "只按角色和词数回忆";
+    $("toggleReveal").textContent = st.revealed ? "隐藏积木" : "显示积木";
+  }
+
+  $("wholeInput").value = ""; $("wholeInput").className = "";
+  const wm = $("wholeMsg"); wm.className="msg";
+  wm.textContent = st.whole===true ? "✓ 正确" : (st.whole===false ? "再看一眼骨架顺序，再写一遍" : "");
+
+  // 同骨架真实例句
+  const sib = (bySk[s.sk]||[]).filter(x=>x!==s).slice(0,4);
+  $("sib").innerHTML = sib.length ? sib.map((x,i)=>
+    `<a data-i="${i}">${x.en}<span>${x.zh}</span></a>`).join("") :
+    `<div style="font-size:12.5px;color:var(--muted)">这句是复合句，没有同骨架拆分例句。</div>`;
+  $("sib").querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>select(sib[+a.dataset.i])));
+}
+
+function checkChunks(){
+  const s = st.cur; if(!s) return;
+  $("dict").querySelectorAll("input").forEach(inp=>{
+    const i=+inp.dataset.i;
+    const ok = norm(inp.value)===norm(s.chunks[i].en);
+    st.mark[i]=ok; inp.className = ok?"ok":"bad";
+  });
+  $("dictHint").textContent = s.chunks.every((c,i)=>st.mark[i]) ? "✓ 积木全对，进入整句回填" : "再试一次";
+}
+function checkWhole(){
+  const s = st.cur; if(!s) return;
+  const ok = norm($("wholeInput").value)===norm(s.en);
+  st.whole = ok;
+  $("wholeInput").className = ok?"ok":"bad";
+  const wm=$("wholeMsg"); wm.className = ok?"msg ok":"msg";
+  wm.textContent = ok ? "✓ 整句正确："+s.en : "还差一点。对照骨架："+s.chunks.map(c=>ROLE_CN[c.role]).join(" · ");
+}
+
+$("deckSel").addEventListener("change",e=>{ st.deck=e.target.value; st.cur=filtered()[0]; renderSide(); renderMain(); });
+$("search").addEventListener("input",e=>{ st.q=e.target.value; const f=filtered(); st.cur=f[0]||null; renderSide(); renderMain(); });
+$("onlyStruct").addEventListener("change",e=>{ st.only=e.target.checked; const f=filtered(); st.cur=f[0]||null; renderSide(); renderMain(); });
+$("checkChunks").addEventListener("click",checkChunks);
+$("checkWhole").addEventListener("click",checkWhole);
+$("wholeInput").addEventListener("keydown",e=>{ if(e.key==="Enter") checkWhole(); });
+$("toggleReveal").addEventListener("click",()=>{ st.revealed=!st.revealed; st.mark={}; renderMain(); });
+
+// ===== ② 仓库 =====
+const lib = { role:"all", q:"" };
+function renderLib(){
+  $("libFilter").innerHTML = ["all",...ROLE_ORDER].map(r=>
+    `<button data-r="${r}" class="${lib.role===r?"on":""}">${r==="all"?"全部":ROLE_CN[r]}</button>`).join("") +
+    `<input id="libQ" placeholder="搜积木…" value="${lib.q}">`;
+  $("libFilter").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{ lib.role=b.dataset.r; renderLib(); }));
+  $("libQ").addEventListener("input",e=>{ lib.q=e.target.value; renderBody(); });
+  renderBody();
+}
+function renderBody(){
+  const roles = lib.role==="all" ? ROLE_ORDER : [lib.role];
+  const q = lib.q.toLowerCase();
+  $("libBody").innerHTML = roles.map(r=>{
+    const items = DATA.blocks.filter(b=>b.role===r && (!q || b.en.toLowerCase().includes(q)));
+    if(!items.length) return "";
+    return `<div class="libgrp"><h4 style="color:var(--${r})">${ROLE_CN[r]} · ${items.length} 块</h4>
+      <div class="chips">${items.map(b=>`<span class="chip" data-en="${b.en}" data-role="${b.role}">${b.en}<span class="n">${b.n}·${b.decks}课</span></span>`).join("")}</div></div>`;
+  }).join("");
+  $("libBody").querySelectorAll(".chip").forEach(c=>c.addEventListener("click",()=>{
+    const sk = build.sk;
+    const slots = sk.split(" · ").filter(x=>x!=="疑问");
+    const idx = slots.findIndex(name=>name===ROLE_CN[c.dataset.role]);
+    if(idx>=0){ build.picks[idx]=c.dataset.en; renderBuild(); }
+  }));
+}
+
+// ===== ③ 造句 =====
+const build = { sk: DATA.skeletons[0] ? DATA.skeletons[0].sk : null, picks:{} };
+
+function skSlots(sk){ return sk.split(" · "); }
+
+function renderSkList(){
+  const list = DATA.skeletons.slice(0,16);
+  $("skList").innerHTML = list.map(s=>
+    `<button data-sk="${s.sk}" class="${build.sk===s.sk?"on":""}">${s.name} · ${s.count}</button>`).join("");
+  $("skList").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{
+    build.sk=b.dataset.sk; build.picks={}; renderBuild();
+  }));
+}
+
+function renderBuild(){
+  renderSkList();
+  if(!build.sk) return;
+  const names = skSlots(build.sk);
+  const roles = names.map(n=>ROLE_ORDER.find(r=>ROLE_CN[r]===n)).filter(Boolean);
+  $("slots").innerHTML = names.map((n,i)=>{
+    const role = roles[i];
+    const val = build.picks[i]||"";
+    const opts = DATA.blocks.filter(b=>b.role===role).slice(0,24);
+    return `<div class="slot"><span class="name">${n}</span>
+      <select data-i="${i}"><option value="">— 选一块 —</option>
+      ${opts.map(o=>`<option value="${o.en}" ${o.en===val?"selected":""}>${o.en}</option>`).join("")}</select>
+      <input data-i="${i}" placeholder="或自己写…" value="${val && !opts.some(o=>o.en===val)?val:""}"></div>`;
+  }).join("");
+  $("slots").querySelectorAll("select").forEach(sel=>sel.addEventListener("change",()=>{
+    build.picks[+sel.dataset.i]=sel.value; renderBuild();
+  }));
+  $("slots").querySelectorAll("input").forEach(inp=>inp.addEventListener("change",()=>{
+    build.picks[+inp.dataset.i]=inp.value.trim(); renderBuild();
+  }));
+  const parts = names.map((n,i)=>build.picks[i]||"");
+  const filled = parts.filter(Boolean).length;
+  const pv=$("preview");
+  if(!filled){ pv.textContent="选完每个槽，这里生成整句"; pv.className="preview empty"; }
+  else {
+    let s = parts.filter(Boolean).join(" ");
+    s = s.charAt(0).toUpperCase()+s.slice(1);
+    pv.textContent = s + (build.sk.startsWith("q:")?"?":".");
+    pv.className="preview";
+  }
+  const missing = names.filter((n,i)=>!build.picks[i]);
+  const bm=$("buildMsg");
+  if(filled===names.length){
+    bm.className="msg ok";
+    bm.textContent="✓ 槽位齐了。把它换成另外三个人称、再换一次时态，这句才算会。";
+  } else { bm.className="msg"; bm.textContent = missing.length ? "还缺："+missing.join("、") : ""; }
+}
+
+function randomize(){
+  if(!build.sk) return;
+  const names = skSlots(build.sk);
+  const roles = names.map(n=>ROLE_ORDER.find(r=>ROLE_CN[r]===n)).filter(Boolean);
+  build.picks={};
+  roles.forEach((role,i)=>{
+    const opts = DATA.blocks.filter(b=>b.role===role);
+    if(opts.length) build.picks[i] = opts[Math.floor(Math.random()*Math.min(opts.length,12))].en;
+  });
+  renderBuild();
+}
+$("randomize").addEventListener("click",randomize);
+$("resetBuild").addEventListener("click",()=>{ build.picks={}; renderBuild(); });
+
+// 启动
+st.cur = filtered()[0] || null;
+renderSide(); renderMain(); renderLib(); renderBuild();
+</script>
+</body>
+</html>

@@ -1,0 +1,1540 @@
+{
+  "lessons": [
+    {
+      "id": "g01",
+      "number": 1,
+      "title": "先找主语和谓语：一句话的骨架",
+      "focus": "主谓宾",
+      "group": "句子骨架",
+      "intro": "长句先别怕，先把“谁 + 做什么”找出来。",
+      "rule": "先找主语（谁 / 什么），再找谓语动词（做什么 / 是什么），剩下的宾语、地点、时间再归位。",
+      "tip": "一个简单句通常只有一个谓语动词；看到两个动词，先想想是不是从句或非谓语。",
+      "examples": [
+        {
+          "english": "The old man reads the newspaper every morning.",
+          "chinese": "那位老人每天早上看报纸。",
+          "note": "every morning 是时间状语，不抢主谓宾。",
+          "parts": [
+            {
+              "text": "The old man",
+              "role": "主语"
+            },
+            {
+              "text": "reads",
+              "role": "谓语"
+            },
+            {
+              "text": "the newspaper",
+              "role": "宾语"
+            },
+            {
+              "text": "every morning",
+              "role": "时间状语"
+            }
+          ]
+        },
+        {
+          "english": "My sister bought a new laptop yesterday.",
+          "chinese": "我姐姐昨天买了一台新笔记本电脑。",
+          "note": "先把 bought 找出来，再看它前面谁买、后面买了什么。",
+          "parts": [
+            {
+              "text": "My sister",
+              "role": "主语"
+            },
+            {
+              "text": "bought",
+              "role": "谓语"
+            },
+            {
+              "text": "a new laptop",
+              "role": "宾语"
+            },
+            {
+              "text": "yesterday",
+              "role": "时间状语"
+            }
+          ]
+        },
+        {
+          "english": "The students cleaned the classroom after class.",
+          "chinese": "学生们下课后打扫了教室。",
+          "note": "先找 cleaned，再看谁扫、扫什么；after class 是时间状语。",
+          "parts": [
+            {
+              "text": "The students",
+              "role": "主语"
+            },
+            {
+              "text": "cleaned",
+              "role": "谓语"
+            },
+            {
+              "text": "the classroom",
+              "role": "宾语"
+            },
+            {
+              "text": "after class",
+              "role": "时间状语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "The old man reads the newspaper every morning. 哪一部分是谓语？",
+          "options": [
+            "The old man",
+            "reads",
+            "the newspaper"
+          ],
+          "answerIndex": 1,
+          "explain": "reads 是主语 the old man 发出的动作，所以是谓语。"
+        },
+        {
+          "prompt": "every morning 在句中作什么？",
+          "options": [
+            "主语",
+            "宾语",
+            "时间状语"
+          ],
+          "answerIndex": 2,
+          "explain": "它说明动作发生的时间，是时间状语。"
+        },
+        {
+          "prompt": "下面哪一句只有一套主谓宾？",
+          "options": [
+            "She likes music.",
+            "She likes music and goes to concerts.",
+            "She is liking music."
+          ],
+          "answerIndex": 0,
+          "explain": "第一句只有 likes 一个谓语；第二句 likes 和 goes 是两套谓语；like 通常不用进行时。"
+        }
+      ],
+      "hook": "先看这句：The old man reads the newspaper every morning. 词都认识，但你能在 3 秒内找出“谁、做什么、做什么”吗？",
+      "outcome": "能在一句话里先抓住主语和谓语，不被时间、地点带跑。",
+      "steps": [
+        {
+          "label": "先找动词",
+          "text": "先问：这句话在做什么？reads、bought 这类动作词就是谓语。"
+        },
+        {
+          "label": "再问是谁",
+          "text": "动词前面，谁发出这个动作？The old man、My sister 就是主语。"
+        },
+        {
+          "label": "最后归位",
+          "text": "动词后面接受动作的是宾语；时间、地点是状语，不抢主干。"
+        }
+      ],
+      "mnemonic": "先找动词，再问是谁；时间地点，统统靠后站。",
+      "contrast": {
+        "wrong": "The old man every morning reads the newspaper.",
+        "right": "The old man reads the newspaper every morning.",
+        "why": "时间状语插在主语和谓语之间会打断句子；英语里通常放句末，或放句首并用逗号隔开。"
+      },
+      "drillPrompt": "把“我妈妈每天晚上看书”说成一句英文。",
+      "drillModel": "My mother reads a book every evening."
+    },
+    {
+      "id": "g02",
+      "number": 2,
+      "title": "主系表：be 动词后面接什么",
+      "focus": "主系表",
+      "group": "句子骨架",
+      "intro": "不是所有动词都在“做动作”，有些只是在说明状态。",
+      "rule": "主语 + 系动词 + 表语。be 动词、look、feel、smell、become 等后面说明主语的身份、状态或特征。",
+      "tip": "系动词后面的成分叫表语，不是宾语；它回答“主语怎么样 / 是什么”。",
+      "examples": [
+        {
+          "english": "The soup smells delicious.",
+          "chinese": "这汤闻起来很香。",
+          "note": "smell 在这里是系动词，不是在“闻”东西。",
+          "parts": [
+            {
+              "text": "The soup",
+              "role": "主语"
+            },
+            {
+              "text": "smells",
+              "role": "系动词"
+            },
+            {
+              "text": "delicious",
+              "role": "表语"
+            }
+          ]
+        },
+        {
+          "english": "His office is on the second floor.",
+          "chinese": "他的办公室在二楼。",
+          "note": "on the second floor 说明位置，作表语。",
+          "parts": [
+            {
+              "text": "His office",
+              "role": "主语"
+            },
+            {
+              "text": "is",
+              "role": "系动词"
+            },
+            {
+              "text": "on the second floor",
+              "role": "表语"
+            }
+          ]
+        },
+        {
+          "english": "She became a teacher last year.",
+          "chinese": "她去年成了一名老师。",
+          "note": "became 是系动词，a teacher 说明主语身份，是表语。",
+          "parts": [
+            {
+              "text": "She",
+              "role": "主语"
+            },
+            {
+              "text": "became",
+              "role": "系动词"
+            },
+            {
+              "text": "a teacher",
+              "role": "表语"
+            },
+            {
+              "text": "last year",
+              "role": "时间状语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "The soup smells delicious. 中 delicious 作什么？",
+          "options": [
+            "宾语",
+            "表语",
+            "状语"
+          ],
+          "answerIndex": 1,
+          "explain": "smell 是系动词，delicious 说明主语的状态，是表语。"
+        },
+        {
+          "prompt": "哪一句是主系表结构？",
+          "options": [
+            "She opened the window.",
+            "She became a teacher.",
+            "She teaches English."
+          ],
+          "answerIndex": 1,
+          "explain": "became 是系动词，a teacher 说明主语身份，是表语。"
+        },
+        {
+          "prompt": "be 动词后面的名词，通常在句子里作什么？",
+          "options": [
+            "表语",
+            "谓语",
+            "定语"
+          ],
+          "answerIndex": 0,
+          "explain": "be 动词是系动词，后面的名词说明主语身份，作表语。"
+        }
+      ],
+      "hook": "再看这句：The soup smells delicious. 这里的 smell 不是在“闻”，它到底在做什么？",
+      "outcome": "分清动作动词和系动词，知道 be / look / feel 后面接表语。",
+      "steps": [
+        {
+          "label": "先认系动词",
+          "text": "be 动词，以及 look、feel、smell、sound、become 这类说明状态的词。"
+        },
+        {
+          "label": "后面不是动作对象",
+          "text": "系动词后面不接“被做的对象”，而是说明主语怎么样、是什么。"
+        },
+        {
+          "label": "看表语长什么样",
+          "text": "可以是形容词、名词或地点：delicious / a teacher / on the second floor。"
+        }
+      ],
+      "mnemonic": "系动词，不做事；后面跟着“怎么样”。",
+      "contrast": {
+        "wrong": "The soup smells deliciously.",
+        "right": "The soup smells delicious.",
+        "why": "deliciously 是副词，修饰动作；这里说明汤的状态，要用形容词 delicious。"
+      },
+      "drillPrompt": "把“这首歌听起来很棒”说成一句英文。",
+      "drillModel": "This song sounds great."
+    },
+    {
+      "id": "g03",
+      "number": 3,
+      "title": "修饰语放哪里：定语和状语",
+      "focus": "定语 / 状语",
+      "group": "句子骨架",
+      "intro": "骨架搭好后，再把颜色、地点、时间挂到正确的位置。",
+      "rule": "定语修饰名词，常放名词前；短语修饰名词时常后置。状语修饰动词或整句，时间、地点通常放句末。",
+      "tip": "先圈出被修饰的名词，再看修饰语是“什么样的”还是“什么时候 / 哪里 / 怎么”。",
+      "examples": [
+        {
+          "english": "The girl in the blue coat is waiting for the bus.",
+          "chinese": "穿蓝外套的女孩在等公交车。",
+          "note": "in the blue coat 放在 girl 后面，是后置定语。",
+          "parts": [
+            {
+              "text": "The girl in the blue coat",
+              "role": "主语（含后置定语）"
+            },
+            {
+              "text": "is waiting for",
+              "role": "谓语"
+            },
+            {
+              "text": "the bus",
+              "role": "宾语"
+            }
+          ]
+        },
+        {
+          "english": "After dinner, we watched a movie at home.",
+          "chinese": "晚饭后，我们在家看了一部电影。",
+          "note": "After dinner 和 at home 都是状语，位置比较灵活。",
+          "parts": [
+            {
+              "text": "After dinner",
+              "role": "时间状语"
+            },
+            {
+              "text": "we",
+              "role": "主语"
+            },
+            {
+              "text": "watched",
+              "role": "谓语"
+            },
+            {
+              "text": "a movie",
+              "role": "宾语"
+            },
+            {
+              "text": "at home",
+              "role": "地点状语"
+            }
+          ]
+        },
+        {
+          "english": "The book on the desk is mine.",
+          "chinese": "桌上的那本书是我的。",
+          "note": "on the desk 修饰 book，是后置定语；mine 是表语。",
+          "parts": [
+            {
+              "text": "The book on the desk",
+              "role": "主语（含后置定语）"
+            },
+            {
+              "text": "is",
+              "role": "系动词"
+            },
+            {
+              "text": "mine",
+              "role": "表语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "The girl in the blue coat is waiting for the bus. 中 in the blue coat 修饰谁？",
+          "options": [
+            "the girl",
+            "the bus",
+            "is waiting"
+          ],
+          "answerIndex": 0,
+          "explain": "它说明女孩穿什么，修饰 the girl，是后置定语。"
+        },
+        {
+          "prompt": "After dinner 在句中作什么？",
+          "options": [
+            "定语",
+            "时间状语",
+            "宾语"
+          ],
+          "answerIndex": 1,
+          "explain": "它说明看电影的时间，作时间状语。"
+        },
+        {
+          "prompt": "哪一句的修饰语位置最自然？",
+          "options": [
+            "I every day read the news.",
+            "I read the news every day.",
+            "I read every day the news."
+          ],
+          "answerIndex": 1,
+          "explain": "时间状语 every day 通常放在句末，读起来最自然。"
+        }
+      ],
+      "hook": "The girl in the blue coat is waiting for the bus. 如果把 in the blue coat 挪到 girl 前面，句子还自然吗？",
+      "outcome": "知道修饰语该挂哪：定语贴名词，状语说明时间、地点、方式。",
+      "steps": [
+        {
+          "label": "先找被修饰的名词",
+          "text": "问：这个修饰语在说谁 / 什么？"
+        },
+        {
+          "label": "什么样的 → 定语",
+          "text": "定语修饰名词，短形容词常放前面，介词短语常放后面。"
+        },
+        {
+          "label": "什么时候 / 哪里 / 怎么 → 状语",
+          "text": "状语修饰动作或整句，位置比较灵活，常放句末。"
+        }
+      ],
+      "mnemonic": "定语贴名词，状语管动作；先问修饰谁，再决定放哪。",
+      "contrast": {
+        "wrong": "The in the blue coat girl is waiting for the bus.",
+        "right": "The girl in the blue coat is waiting for the bus.",
+        "why": "介词短语作定语通常后置，不能直接塞到名词前面；单个形容词才可以前置，如 the tall girl。"
+      },
+      "drillPrompt": "把“穿红裙子的女孩是我妹妹”说成一句英文。",
+      "drillModel": "The girl in the red dress is my sister."
+    },
+    {
+      "id": "g04",
+      "number": 4,
+      "title": "一般现在 vs 现在进行",
+      "focus": "习惯 / 此刻",
+      "group": "时态",
+      "intro": "同样说“现在”，一个讲习惯，一个讲正在发生。",
+      "rule": "一般现在讲习惯、事实、时间表；现在进行讲此刻正在发生，结构是 be + doing。",
+      "tip": "看到 usually、every day 多半用一般现在；看到 now、today、at the moment 要留意现在进行。",
+      "examples": [
+        {
+          "english": "I usually walk to school, but today I am taking the bus.",
+          "chinese": "我通常走路去学校，但今天我在坐公交车。",
+          "note": "前半句是习惯，后半句是今天此刻的安排。",
+          "parts": [
+            {
+              "text": "I usually walk to school",
+              "role": "一般现在（习惯）"
+            },
+            {
+              "text": "but",
+              "role": "转折"
+            },
+            {
+              "text": "today I am taking the bus",
+              "role": "现在进行（此刻）"
+            }
+          ]
+        },
+        {
+          "english": "The train leaves at 7:10 every morning.",
+          "chinese": "这趟火车每天早上 7:10 出发。",
+          "note": "交通工具按时刻表运行，用一般现在。",
+          "parts": [
+            {
+              "text": "The train",
+              "role": "主语"
+            },
+            {
+              "text": "leaves",
+              "role": "谓语（一般现在）"
+            },
+            {
+              "text": "at 7:10 every morning",
+              "role": "时间状语"
+            }
+          ]
+        },
+        {
+          "english": "She is working from home this week.",
+          "chinese": "她这周在家办公。",
+          "note": "this week 是临时的当前安排，用现在进行。",
+          "parts": [
+            {
+              "text": "She",
+              "role": "主语"
+            },
+            {
+              "text": "is working",
+              "role": "谓语"
+            },
+            {
+              "text": "from home",
+              "role": "地点状语"
+            },
+            {
+              "text": "this week",
+              "role": "时间状语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Look! The cat ___ on the sofa.",
+          "options": [
+            "sleeps",
+            "is sleeping",
+            "slept"
+          ],
+          "answerIndex": 1,
+          "explain": "Look 提示此刻正在发生，用现在进行 is sleeping。"
+        },
+        {
+          "prompt": "She ___ to work by bike every day.",
+          "options": [
+            "goes",
+            "is going",
+            "went"
+          ],
+          "answerIndex": 0,
+          "explain": "every day 是习惯，用一般现在；主语 she 后面动词加 -es。"
+        },
+        {
+          "prompt": "哪一句最可能是“此刻正在做”？",
+          "options": [
+            "I teach English.",
+            "I am teaching an online class.",
+            "I taught English last year."
+          ],
+          "answerIndex": 1,
+          "explain": "be + doing 表示此刻正在进行。"
+        }
+      ],
+      "hook": "I usually walk to school, but today I am taking the bus. 同一张嘴，为什么前后两个动作长得不一样？",
+      "outcome": "看到 usually / every day 用一般现在；看到 now / Look 用现在进行。",
+      "steps": [
+        {
+          "label": "先找时间信号",
+          "text": "usually、every day、sometimes 指向习惯；now、today、Look 指向此刻。"
+        },
+        {
+          "label": "习惯、事实、时刻表 → 一般现在",
+          "text": "动词用原形；第三人称单数加 -s / -es。"
+        },
+        {
+          "label": "此刻、临时安排 → be + doing",
+          "text": "结构是 am / is / are + 动词 -ing。"
+        }
+      ],
+      "mnemonic": "习惯用一般，正在用进行；看信号词，别只看“现在”。",
+      "contrast": {
+        "wrong": "Look! The cat sleeps on the sofa.",
+        "right": "Look! The cat is sleeping on the sofa.",
+        "why": "Look 提示此刻正在发生，要用现在进行；一般现在说的是习惯，不是这一秒。"
+      },
+      "drillPrompt": "把“我通常七点起床，但今天七点半才起”说成一句英文。",
+      "drillModel": "I usually get up at seven, but today I am getting up at seven thirty."
+    },
+    {
+      "id": "g05",
+      "number": 5,
+      "title": "一般过去 vs 现在完成",
+      "focus": "过去 / 对现在的影响",
+      "group": "时态",
+      "intro": "都有“过去”，但一个只看过去，一个还要看现在。",
+      "rule": "一般过去强调过去某个时间点；现在完成强调过去动作对现在的影响，常与 already、just、yet、since、for 连用。",
+      "tip": "有明确的过去时间（yesterday、last week、in 2020）通常用一般过去，不用现在完成。",
+      "examples": [
+        {
+          "english": "I lost my key yesterday.",
+          "chinese": "我昨天丢了钥匙。",
+          "note": "yesterday 是明确过去时间，只陈述过去发生的事。",
+          "parts": [
+            {
+              "text": "I",
+              "role": "主语"
+            },
+            {
+              "text": "lost",
+              "role": "谓语（一般过去）"
+            },
+            {
+              "text": "my key",
+              "role": "宾语"
+            },
+            {
+              "text": "yesterday",
+              "role": "时间状语"
+            }
+          ]
+        },
+        {
+          "english": "I have lost my key, so I can't get in.",
+          "chinese": "我把钥匙丢了，所以进不去。",
+          "note": "钥匙现在还没找到，强调对现在的影响。",
+          "parts": [
+            {
+              "text": "I",
+              "role": "主语"
+            },
+            {
+              "text": "have lost",
+              "role": "谓语（现在完成）"
+            },
+            {
+              "text": "my key",
+              "role": "宾语"
+            },
+            {
+              "text": "so I can't get in",
+              "role": "结果"
+            }
+          ]
+        },
+        {
+          "english": "She has lived here since 2020.",
+          "chinese": "她从 2020 年起就住在这里。",
+          "note": "since 2020 表示从过去持续到现在，用现在完成。",
+          "parts": [
+            {
+              "text": "She",
+              "role": "主语"
+            },
+            {
+              "text": "has lived",
+              "role": "谓语"
+            },
+            {
+              "text": "here",
+              "role": "地点状语"
+            },
+            {
+              "text": "since 2020",
+              "role": "时间状语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "We ___ that movie last night.",
+          "options": [
+            "have watched",
+            "watched",
+            "watch"
+          ],
+          "answerIndex": 1,
+          "explain": "last night 是明确过去时间，用一般过去 watched。"
+        },
+        {
+          "prompt": "I ___ already finished my homework.",
+          "options": [
+            "have",
+            "has",
+            "had"
+          ],
+          "answerIndex": 0,
+          "explain": "主语 I 用 have；already 常与现在完成连用。"
+        },
+        {
+          "prompt": "哪句强调“过去的事对现在还有影响”？",
+          "options": [
+            "She left at six.",
+            "She has left, so she isn't here.",
+            "She was leaving at six."
+          ],
+          "answerIndex": 1,
+          "explain": "现在完成说明她现在已经不在，强调对现在的影响。"
+        }
+      ],
+      "hook": "I lost my key yesterday. / I have lost my key, so I can't get in. 都丢了钥匙，为什么第二句让人更着急？",
+      "outcome": "看到 yesterday / last night 用一般过去；看到 already / just / yet / since / for 用现在完成。",
+      "steps": [
+        {
+          "label": "有没有明确过去时间",
+          "text": "yesterday、last week、in 2020 是明确的过去时间点。"
+        },
+        {
+          "label": "只讲过去 → 一般过去",
+          "text": "用动词过去式，不强调和现在的联系。"
+        },
+        {
+          "label": "讲对现在的影响 → have / has + done",
+          "text": "钥匙现在还没找到，所以进不去。"
+        }
+      ],
+      "mnemonic": "有过去时间，走一般过去；没时间、看影响，走现在完成。",
+      "contrast": {
+        "wrong": "I have lost my key yesterday.",
+        "right": "I lost my key yesterday.",
+        "why": "yesterday 是明确过去时间，不能和现在完成连用；现在完成不能搭配具体的过去时间。"
+      },
+      "drillPrompt": "把“我昨天看完那部电影了”说成一句英文。",
+      "drillModel": "I watched that movie yesterday."
+    },
+    {
+      "id": "g06",
+      "number": 6,
+      "title": "将来：will / be going to / 现在进行",
+      "focus": "临时 / 计划 / 安排",
+      "group": "时态",
+      "intro": "都是“将来”，差别在于决定得多早、安排得多确定。",
+      "rule": "临时决定、预测常用 will；已有计划用 be going to；已经安排好的行程可以用现在进行。",
+      "tip": "说话那一刻才决定，用 will；早就想好了，用 be going to 更自然。",
+      "examples": [
+        {
+          "english": "Don't worry — I will help you.",
+          "chinese": "别担心，我来帮你。",
+          "note": "说话时临时决定要帮忙。",
+          "parts": [
+            {
+              "text": "I",
+              "role": "主语"
+            },
+            {
+              "text": "will help",
+              "role": "谓语（临时决定）"
+            },
+            {
+              "text": "you",
+              "role": "宾语"
+            }
+          ]
+        },
+        {
+          "english": "We are going to move to Chengdu next month.",
+          "chinese": "我们下个月打算搬到成都。",
+          "note": "已经计划好，不是临时起意。",
+          "parts": [
+            {
+              "text": "We",
+              "role": "主语"
+            },
+            {
+              "text": "are going to move",
+              "role": "谓语（已有计划）"
+            },
+            {
+              "text": "to Chengdu",
+              "role": "地点状语"
+            },
+            {
+              "text": "next month",
+              "role": "时间状语"
+            }
+          ]
+        },
+        {
+          "english": "I am meeting my teacher at 3 tomorrow.",
+          "chinese": "我明天三点约了老师。",
+          "note": "已经约好时间，用现在进行表示确定安排。",
+          "parts": [
+            {
+              "text": "I",
+              "role": "主语"
+            },
+            {
+              "text": "am meeting",
+              "role": "谓语"
+            },
+            {
+              "text": "my teacher",
+              "role": "宾语"
+            },
+            {
+              "text": "at 3 tomorrow",
+              "role": "时间状语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "The phone is ringing. I ___ answer it.",
+          "options": [
+            "will",
+            "am going to",
+            "answered"
+          ],
+          "answerIndex": 0,
+          "explain": "电话刚响，说话时临时决定，用 will 最自然。"
+        },
+        {
+          "prompt": "We ___ visit my grandparents this weekend; we already booked the tickets.",
+          "options": [
+            "will",
+            "are going to",
+            "would"
+          ],
+          "answerIndex": 1,
+          "explain": "已经订票，说明早有安排，用 be going to。"
+        },
+        {
+          "prompt": "哪一句最像“已经安排好的行程”？",
+          "options": [
+            "I will see the doctor.",
+            "I am seeing the doctor at 3 p.m.",
+            "I might see the doctor."
+          ],
+          "answerIndex": 1,
+          "explain": "现在进行可以表示已经安排好的将来行程。"
+        }
+      ],
+      "hook": "The phone is ringing. I will answer it. 为什么这里更自然的是 will，而不是 be going to？",
+      "outcome": "分清临时决定、已有计划、确定安排三种将来。",
+      "steps": [
+        {
+          "label": "说话时才决定 → will",
+          "text": "电话刚响，你当场决定去接。"
+        },
+        {
+          "label": "早就计划好 → be going to",
+          "text": "已经想好搬家、旅行，不是临时起意。"
+        },
+        {
+          "label": "已经安排好 → 现在进行",
+          "text": "订好票、约好时间，用 am / is / are + doing 表示确定行程。"
+        }
+      ],
+      "mnemonic": "临时 will，计划 going to，安排用进行。",
+      "contrast": {
+        "wrong": "I will to help you.",
+        "right": "I will help you.",
+        "why": "will 后面直接接动词原形，不加 to；to 只用在不定式里。"
+      },
+      "drillPrompt": "把“电话响了，我去接”说成一句英文。",
+      "drillModel": "The phone is ringing. I'll get it."
+    },
+    {
+      "id": "g07",
+      "number": 7,
+      "title": "宾语从句：语序和时态",
+      "focus": "陈述语序",
+      "group": "从句",
+      "intro": "把一个问题装进句子，里面要“站直”，不能再倒装。",
+      "rule": "宾语从句用陈述语序：连接词 + 主语 + 谓语；主句是过去时，从句通常相应后退一个时态。",
+      "tip": "从句里不要再出现 do / does / did 的疑问倒装，除非它本来就是从句内部的一部分。",
+      "examples": [
+        {
+          "english": "I wonder where he lives.",
+          "chinese": "我想知道他住在哪里。",
+          "note": "不是 where does he live，从句要用陈述语序。",
+          "parts": [
+            {
+              "text": "I wonder",
+              "role": "主句"
+            },
+            {
+              "text": "where he lives",
+              "role": "宾语从句"
+            }
+          ]
+        },
+        {
+          "english": "She said that she was busy.",
+          "chinese": "她说她很忙。",
+          "note": "主句 said 是过去时，从句 be 动词相应变成 was。",
+          "parts": [
+            {
+              "text": "She said",
+              "role": "主句"
+            },
+            {
+              "text": "that she was busy",
+              "role": "宾语从句"
+            }
+          ]
+        },
+        {
+          "english": "Do you know when the meeting starts?",
+          "chinese": "你知道会议什么时候开始吗？",
+          "note": "when the meeting starts 是陈述语序，不是 when does the meeting start。",
+          "parts": [
+            {
+              "text": "Do you know",
+              "role": "主句"
+            },
+            {
+              "text": "when the meeting starts",
+              "role": "宾语从句"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "Could you tell me where ___?",
+          "options": [
+            "is the station",
+            "the station is",
+            "does the station"
+          ],
+          "answerIndex": 1,
+          "explain": "宾语从句用陈述语序：where the station is。"
+        },
+        {
+          "prompt": "He asked me what I ___ doing.",
+          "options": [
+            "am",
+            "was",
+            "be"
+          ],
+          "answerIndex": 1,
+          "explain": "主句 asked 是过去时，从句通常后退为 was。"
+        },
+        {
+          "prompt": "哪一句的宾语从句语序正确？",
+          "options": [
+            "I don't know what does he want.",
+            "I don't know what he wants.",
+            "I don't know what wants he."
+          ],
+          "answerIndex": 1,
+          "explain": "what he wants 是陈述语序，不需要 does。"
+        }
+      ],
+      "hook": "Could you tell me where the station is? 为什么不是 where is the station？",
+      "outcome": "把疑问句装进句子时，保持陈述语序，并会随时态后退。",
+      "steps": [
+        {
+          "label": "先找连接词",
+          "text": "where、what、when、if、that 把从句接进主句。"
+        },
+        {
+          "label": "连接词后面站直",
+          "text": "用“主语 + 谓语”的陈述语序，不要疑问倒装。"
+        },
+        {
+          "label": "主句过去，从句后退",
+          "text": "主句 said / asked 是过去时，从句通常把 is 变 was、will 变 would。"
+        }
+      ],
+      "mnemonic": "从句进门要站直：连接词 + 主语 + 谓语。",
+      "contrast": {
+        "wrong": "Could you tell me where is the station?",
+        "right": "Could you tell me where the station is?",
+        "why": "宾语从句要用陈述语序；where 后面先主语 the station，再谓语 is。"
+      },
+      "drillPrompt": "把“你知道他为什么迟到吗”说成一句英文。",
+      "drillModel": "Do you know why he was late?"
+    },
+    {
+      "id": "g08",
+      "number": 8,
+      "title": "定语从句：who / which / that",
+      "focus": "修饰名词",
+      "group": "从句",
+      "intro": "用一个短句给名词补充身份，让它不再只是一个“人”或“东西”。",
+      "rule": "修饰人常用 who / that；修饰物常用 which / that；从句紧跟在被修饰名词后面。",
+      "tip": "先找被修饰的名词，再看它在从句里是“人”还是“物”。",
+      "examples": [
+        {
+          "english": "The man who lives next door is a doctor.",
+          "chinese": "住在隔壁的那个男人是一名医生。",
+          "note": "who lives next door 修饰 the man。",
+          "parts": [
+            {
+              "text": "The man who lives next door",
+              "role": "主语（含定语从句）"
+            },
+            {
+              "text": "is",
+              "role": "系动词"
+            },
+            {
+              "text": "a doctor",
+              "role": "表语"
+            }
+          ]
+        },
+        {
+          "english": "This is the book that I told you about.",
+          "chinese": "这就是我跟你说过的那本书。",
+          "note": "that 指 book，在从句里作 about 的宾语。",
+          "parts": [
+            {
+              "text": "This",
+              "role": "主语"
+            },
+            {
+              "text": "is",
+              "role": "系动词"
+            },
+            {
+              "text": "the book that I told you about",
+              "role": "表语（含定语从句）"
+            }
+          ]
+        },
+        {
+          "english": "The cake that she made was delicious.",
+          "chinese": "她做的蛋糕很好吃。",
+          "note": "that she made 修饰 the cake；that 在从句里作 made 的宾语。",
+          "parts": [
+            {
+              "text": "The cake that she made",
+              "role": "主语（含定语从句）"
+            },
+            {
+              "text": "was",
+              "role": "系动词"
+            },
+            {
+              "text": "delicious",
+              "role": "表语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "The girl ___ won the race is my cousin.",
+          "options": [
+            "which",
+            "who",
+            "where"
+          ],
+          "answerIndex": 1,
+          "explain": "先行词 the girl 是人，用 who。"
+        },
+        {
+          "prompt": "This is the camera ___ I bought last week.",
+          "options": [
+            "who",
+            "which",
+            "where"
+          ],
+          "answerIndex": 1,
+          "explain": "先行词 the camera 是物，用 which 或 that。"
+        },
+        {
+          "prompt": "定语从句通常紧跟在什么后面？",
+          "options": [
+            "被修饰的名词",
+            "谓语动词",
+            "句首"
+          ],
+          "answerIndex": 0,
+          "explain": "定语从句紧跟在先行词，也就是被修饰的名词后面。"
+        }
+      ],
+      "hook": "The man who lives next door is a doctor. 如果没有 who lives next door，你怎么知道是哪个 man？",
+      "outcome": "用 who / which / that 给名词加身份，知道从句紧跟先行词。",
+      "steps": [
+        {
+          "label": "先找先行词",
+          "text": "被修饰的名词：the man、the book。"
+        },
+        {
+          "label": "看是人还是物",
+          "text": "人用 who / that；物用 which / that。"
+        },
+        {
+          "label": "从句紧跟先行词",
+          "text": "关系词引导的从句要贴在名词后面，不能跑到句尾。"
+        }
+      ],
+      "mnemonic": "人 who，物 which，that 两边都能用；从句紧跟先行词。",
+      "contrast": {
+        "wrong": "The man lives next door is a doctor.",
+        "right": "The man who lives next door is a doctor.",
+        "why": "lives 和 is 两个谓语之间缺少关系词；加 who，把 lives next door 变成修饰 the man 的从句。"
+      },
+      "drillPrompt": "把“这就是帮我修电脑的那个人”说成一句英文。",
+      "drillModel": "This is the man who fixed my computer."
+    },
+    {
+      "id": "g09",
+      "number": 9,
+      "title": "不定式 vs 动名词：to do 还是 doing",
+      "focus": "to do / doing",
+      "group": "非谓语",
+      "intro": "一个动词后面接另一个动作，形式选错，意思可能完全变。",
+      "rule": "to do 常表示目的、将来或一次具体动作；doing 常表示习惯、享受或正在进行的活动。要看前面的动词怎么搭配。",
+      "tip": "stop to do 是“停下来去做另一件事”；stop doing 是“停止正在做的这件事”。",
+      "examples": [
+        {
+          "english": "I stopped to buy some milk.",
+          "chinese": "我停下来去买牛奶。",
+          "note": "先停下，再去买；to buy 表目的。",
+          "parts": [
+            {
+              "text": "I",
+              "role": "主语"
+            },
+            {
+              "text": "stopped",
+              "role": "谓语"
+            },
+            {
+              "text": "to buy some milk",
+              "role": "目的状语（不定式）"
+            }
+          ]
+        },
+        {
+          "english": "She enjoys reading before bed.",
+          "chinese": "她喜欢睡前阅读。",
+          "note": "enjoy 后面固定接 doing。",
+          "parts": [
+            {
+              "text": "She",
+              "role": "主语"
+            },
+            {
+              "text": "enjoys",
+              "role": "谓语"
+            },
+            {
+              "text": "reading before bed",
+              "role": "宾语（动名词）"
+            }
+          ]
+        },
+        {
+          "english": "He decided to study harder.",
+          "chinese": "他决定更努力学习。",
+          "note": "decide 后面接不定式 to do，表示决定去做。",
+          "parts": [
+            {
+              "text": "He",
+              "role": "主语"
+            },
+            {
+              "text": "decided",
+              "role": "谓语"
+            },
+            {
+              "text": "to study",
+              "role": "宾语（to do）"
+            },
+            {
+              "text": "harder",
+              "role": "程度状语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "I want ___ a new language.",
+          "options": [
+            "learn",
+            "to learn",
+            "learning"
+          ],
+          "answerIndex": 1,
+          "explain": "want 后面接不定式 to do。"
+        },
+        {
+          "prompt": "He stopped ___ because he was tired.",
+          "options": [
+            "to run",
+            "running",
+            "run"
+          ],
+          "answerIndex": 1,
+          "explain": "stop doing 表示停止正在做的动作。"
+        },
+        {
+          "prompt": "哪一句表示“停下来去做另一件事”？",
+          "options": [
+            "She stopped talking.",
+            "She stopped to talk.",
+            "She stops talk."
+          ],
+          "answerIndex": 1,
+          "explain": "stop to do 是停下来，然后去做另一件事。"
+        }
+      ],
+      "hook": "I stopped to buy milk. / I stopped buying milk. 只差一个 to，意思完全相反。",
+      "outcome": "看懂 stop to do 和 stop doing，并记住 want / enjoy 后接什么。",
+      "steps": [
+        {
+          "label": "先看前面的动词",
+          "text": "want、decide、hope 常接 to do；enjoy、finish、mind 常接 doing。"
+        },
+        {
+          "label": "目的、将来、一次 → to do",
+          "text": "停下来是为了去做另一件事。"
+        },
+        {
+          "label": "习惯、享受、正在进行 → doing",
+          "text": "停止的是正在做的那件事。"
+        }
+      ],
+      "mnemonic": "stop to do 是停下去做；stop doing 是停止正在做。",
+      "contrast": {
+        "wrong": "She enjoys to read before bed.",
+        "right": "She enjoys reading before bed.",
+        "why": "enjoy 后面固定接 doing，不接 to do；这类搭配要整块记。"
+      },
+      "drillPrompt": "把“我停下来休息一下”说成一句英文。",
+      "drillModel": "I stopped to take a break."
+    },
+    {
+      "id": "g10",
+      "number": 10,
+      "title": "分词：-ing 还是 -ed",
+      "focus": "主动 / 被动",
+      "group": "非谓语",
+      "intro": "同样的形容词，-ing 让人什么感觉，-ed 是人自己有什么感觉。",
+      "rule": "-ing 表示主动、令人……；-ed 表示被动、感到……。修饰名词时，看名词是“发出”还是“承受”这个动作。",
+      "tip": "事物常让人产生感觉，用 -ing；人常接收感觉，用 -ed。",
+      "examples": [
+        {
+          "english": "The news is surprising.",
+          "chinese": "这个消息令人惊讶。",
+          "note": "消息让人惊讶，是主动发出感觉。",
+          "parts": [
+            {
+              "text": "The news",
+              "role": "主语"
+            },
+            {
+              "text": "is",
+              "role": "系动词"
+            },
+            {
+              "text": "surprising",
+              "role": "表语（-ing）"
+            }
+          ]
+        },
+        {
+          "english": "We are surprised by the news.",
+          "chinese": "我们被这个消息惊到了。",
+          "note": "人接收感觉，用 -ed。",
+          "parts": [
+            {
+              "text": "We",
+              "role": "主语"
+            },
+            {
+              "text": "are",
+              "role": "系动词"
+            },
+            {
+              "text": "surprised",
+              "role": "表语（-ed）"
+            },
+            {
+              "text": "by the news",
+              "role": "原因状语"
+            }
+          ]
+        },
+        {
+          "english": "The excited children ran to the door.",
+          "chinese": "兴奋的孩子们跑向门口。",
+          "note": "excited 说明孩子们自己感到兴奋，是 -ed 分词作定语。",
+          "parts": [
+            {
+              "text": "The excited children",
+              "role": "主语（含过去分词定语）"
+            },
+            {
+              "text": "ran",
+              "role": "谓语"
+            },
+            {
+              "text": "to the door",
+              "role": "地点状语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "The movie was really ___.",
+          "options": [
+            "bored",
+            "boring",
+            "bore"
+          ],
+          "answerIndex": 1,
+          "explain": "电影让人无聊，用 -ing：boring。"
+        },
+        {
+          "prompt": "I felt ___ after the long trip.",
+          "options": [
+            "tiring",
+            "tired",
+            "tire"
+          ],
+          "answerIndex": 1,
+          "explain": "人感到累，用 -ed：tired。"
+        },
+        {
+          "prompt": "The ___ window was replaced.",
+          "options": [
+            "breaking",
+            "broken",
+            "break"
+          ],
+          "answerIndex": 1,
+          "explain": "窗户被打破，用过去分词 broken 作定语。"
+        }
+      ],
+      "hook": "The news is surprising. / We are surprised by the news. 同一个消息，为什么一个用 -ing，一个用 -ed？",
+      "outcome": "分清 -ing 令人… / -ed 感到…，并看懂 broken 这类过去分词定语。",
+      "steps": [
+        {
+          "label": "先找被修饰的名词",
+          "text": "是事物让人有感觉，还是人自己感到？"
+        },
+        {
+          "label": "事物让人… → -ing",
+          "text": "surprising news、boring movie，主动发出感觉。"
+        },
+        {
+          "label": "人感到… → -ed",
+          "text": "surprised people、tired students，接收感觉。"
+        }
+      ],
+      "mnemonic": "物让人 -ing，人感到 -ed；谁发谁受，看名词。",
+      "contrast": {
+        "wrong": "I am boring in this class.",
+        "right": "I am bored in this class.",
+        "why": "人感到无聊用 bored；boring 是“令人无聊”，说事物。"
+      },
+      "drillPrompt": "把“这个游戏很无聊，我玩得无聊”说成一句英文。",
+      "drillModel": "The game is boring, and I am bored."
+    },
+    {
+      "id": "g11",
+      "number": 11,
+      "title": "冠词：a / an / the / 零冠词",
+      "focus": "泛指 / 特指",
+      "group": "冠词与介词",
+      "intro": "冠词虽小，却决定了听者能不能锁定你说的那个东西。",
+      "rule": "泛指单数可数名词用 a/an；双方都知道或上文提过用 the；复数泛指、不可数泛指、专有名词常用零冠词。",
+      "tip": "第一次提到用 a/an，第二次再提到通常用 the。",
+      "examples": [
+        {
+          "english": "I saw a dog in the park. The dog was very friendly.",
+          "chinese": "我在公园里看到一只狗。那只狗很友好。",
+          "note": "第一次用 a dog，再提用 the dog。",
+          "parts": [
+            {
+              "text": "I saw a dog",
+              "role": "第一次提到（a）"
+            },
+            {
+              "text": "The dog was very friendly",
+              "role": "再提（the）"
+            }
+          ]
+        },
+        {
+          "english": "Water is important for life.",
+          "chinese": "水对生命很重要。",
+          "note": "water 是不可数名词，泛指时零冠词。",
+          "parts": [
+            {
+              "text": "Water",
+              "role": "主语（零冠词）"
+            },
+            {
+              "text": "is",
+              "role": "系动词"
+            },
+            {
+              "text": "important for life",
+              "role": "表语"
+            }
+          ]
+        },
+        {
+          "english": "An hour is enough.",
+          "chinese": "一个小时足够了。",
+          "note": "hour 的 h 不发音，开头是元音音素，所以用 an。",
+          "parts": [
+            {
+              "text": "An hour",
+              "role": "主语"
+            },
+            {
+              "text": "is",
+              "role": "系动词"
+            },
+            {
+              "text": "enough",
+              "role": "表语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "She is ___ honest person.",
+          "options": [
+            "a",
+            "an",
+            "the"
+          ],
+          "answerIndex": 1,
+          "explain": "honest 以元音音素开头，用 an。"
+        },
+        {
+          "prompt": "I bought a book. ___ book is about grammar.",
+          "options": [
+            "A",
+            "An",
+            "The"
+          ],
+          "answerIndex": 2,
+          "explain": "第二次提到同一本书，用 the。"
+        },
+        {
+          "prompt": "哪一句表示“泛指水”？",
+          "options": [
+            "The water in this glass is cold.",
+            "Water is important for life.",
+            "A water is important."
+          ],
+          "answerIndex": 1,
+          "explain": "不可数名词泛指用零冠词，water 不加 a/an/the。"
+        }
+      ],
+      "hook": "I saw a dog in the park. The dog was very friendly. 为什么第一次用 a，第二次用 the？",
+      "outcome": "第一次提到用 a/an，双方知道用 the，泛指复数 / 不可数用零冠词。",
+      "steps": [
+        {
+          "label": "先问：听者知道是哪一个吗？",
+          "text": "不知道、第一次提到，用 a / an。"
+        },
+        {
+          "label": "再提、双方都知道 → the",
+          "text": "上文出现过，或语境里只有一个，用 the。"
+        },
+        {
+          "label": "复数泛指、不可数泛指 → 零冠词",
+          "text": "dogs、water 泛指时前面不加 a/an/the。"
+        }
+      ],
+      "mnemonic": "第一次 a/an，再提 the；泛指复数、不可数，干脆不用冠词。",
+      "contrast": {
+        "wrong": "I saw dog in park.",
+        "right": "I saw a dog in the park.",
+        "why": "dog 是可数名词单数，不能光着；第一次提到用 a dog，park 双方都知道用 the park。"
+      },
+      "drillPrompt": "把“我买了一个苹果。苹果很甜”说成两句英文。",
+      "drillModel": "I bought an apple. The apple is sweet."
+    },
+    {
+      "id": "g12",
+      "number": 12,
+      "title": "介词：in / on / at 与常见搭配",
+      "focus": "时间 / 地点 / 固定搭配",
+      "group": "冠词与介词",
+      "intro": "介词不是小词，它决定的是“在哪、什么时候、和谁搭配”。",
+      "rule": "in 用于大地点、月份、季节、年份；on 用于具体日期、星期、表面；at 用于具体时刻、小地点、点状位置。",
+      "tip": "固定搭配要整块记：be good at、be interested in、arrive at / in、depend on。",
+      "examples": [
+        {
+          "english": "We will meet at 7:30 on Friday in March.",
+          "chinese": "我们将在三月的一个星期五 7:30 见面。",
+          "note": "时刻用 at，具体日期用 on，月份用 in。",
+          "parts": [
+            {
+              "text": "at 7:30",
+              "role": "具体时刻"
+            },
+            {
+              "text": "on Friday",
+              "role": "具体日期"
+            },
+            {
+              "text": "in March",
+              "role": "月份"
+            }
+          ]
+        },
+        {
+          "english": "She is good at drawing, and she is interested in design.",
+          "chinese": "她擅长画画，也对设计感兴趣。",
+          "note": "be good at 和 be interested in 都是固定搭配。",
+          "parts": [
+            {
+              "text": "good at drawing",
+              "role": "固定搭配（at）"
+            },
+            {
+              "text": "interested in design",
+              "role": "固定搭配（in）"
+            }
+          ]
+        },
+        {
+          "english": "The keys are on the table.",
+          "chinese": "钥匙在桌上。",
+          "note": "on 表示接触表面；table 是平面。",
+          "parts": [
+            {
+              "text": "The keys",
+              "role": "主语"
+            },
+            {
+              "text": "are",
+              "role": "系动词"
+            },
+            {
+              "text": "on the table",
+              "role": "表语"
+            }
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "prompt": "The meeting starts ___ 9 a.m.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answerIndex": 2,
+          "explain": "具体时刻用 at：at 9 a.m.。"
+        },
+        {
+          "prompt": "My birthday is ___ May 12th.",
+          "options": [
+            "in",
+            "on",
+            "at"
+          ],
+          "answerIndex": 1,
+          "explain": "具体日期用 on：on May 12th。"
+        },
+        {
+          "prompt": "She is interested ___ photography.",
+          "options": [
+            "at",
+            "in",
+            "on"
+          ],
+          "answerIndex": 1,
+          "explain": "be interested in 是固定搭配。"
+        }
+      ],
+      "hook": "We will meet at 7:30 on Friday in March. 三个小词，为什么不能都换成 in？",
+      "outcome": "分清 at / on / in 的时间地点用法，并记住 4 个高频固定搭配。",
+      "steps": [
+        {
+          "label": "时间：点、天、月",
+          "text": "时刻 at，具体日期 / 星期 on，月份 / 年份 / 季节 in。"
+        },
+        {
+          "label": "地点：点、面、范围",
+          "text": "小地点 at，表面 on，大地点 in。"
+        },
+        {
+          "label": "固定搭配整块记",
+          "text": "be good at、be interested in、arrive at / in、depend on。"
+        }
+      ],
+      "mnemonic": "时刻 at，日期 on，月份 in；小点 at，表面 on，大范围 in。",
+      "contrast": {
+        "wrong": "We will meet in Friday at March 7:30.",
+        "right": "We will meet at 7:30 on Friday in March.",
+        "why": "时刻用 at，具体日期用 on，月份用 in；三个介词各管一层时间。"
+      },
+      "drillPrompt": "把“会议在五月十二日上午九点开始”说成一句英文。",
+      "drillModel": "The meeting starts at 9 a.m. on May 12th."
+    }
+  ]
+}

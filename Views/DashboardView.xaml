@@ -1,0 +1,561 @@
+<UserControl x:Class="SentenceGym.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Padding="0,0,8,0">
+        <StackPanel>
+
+            <!-- 只留两句：连续了几天、今天裸说了几句 -->
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="14" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <ContentControl Grid.Column="0" Style="{StaticResource CardShadow}" Padding="16">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Border Width="46" Height="46" CornerRadius="12" Background="{DynamicResource LimeFillBrush}"
+                                BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2">
+                            <TextBlock Text="连" FontSize="17" FontWeight="Bold" Foreground="{DynamicResource OnAccentBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <StackPanel Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
+                            <TextBlock Text="连续学习" Style="{StaticResource Caption}" />
+                            <TextBlock x:Name="StatStreakText" Text="0 天" FontSize="23" FontWeight="Bold" Margin="0,2,0,0" />
+                        </StackPanel>
+                        <Image x:Name="BubuStatRun" Grid.ColumnSpan="2" Width="52" Height="50"
+                               HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,-4,0"
+                               Visibility="Collapsed" IsHitTestVisible="False" Stretch="Uniform"
+                               Source="pack://application:,,,/Assets/bubu/panda-run.png" />
+                    </Grid>
+                </ContentControl>
+
+                <ContentControl Grid.Column="2" Style="{StaticResource CardShadow}" Padding="16">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                        </Grid.ColumnDefinitions>
+                        <Border Width="46" Height="46" CornerRadius="12" Background="{DynamicResource CoralFillBrush}"
+                                BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2">
+                            <TextBlock Text="练" FontSize="17" FontWeight="Bold" Foreground="{DynamicResource OnAccentBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <StackPanel Grid.Column="1" Margin="12,0,0,0" VerticalAlignment="Center">
+                            <TextBlock Text="今天裸说" Style="{StaticResource Caption}" />
+                            <TextBlock x:Name="StatTodayText" Text="0 / 10" FontSize="23" FontWeight="Bold" Margin="0,2,0,0" />
+                            <TextBlock x:Name="StatTodaySubText" Text="已练 0 句 · 不看提示一次说对"
+                                       FontSize="10.5" Foreground="{DynamicResource MutedBrush}"
+                                       Margin="0,2,0,0" TextTrimming="CharacterEllipsis" />
+                        </StackPanel>
+                        <Image x:Name="BubuStatPush" Grid.ColumnSpan="2" Width="54" Height="50"
+                               HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,-4,0"
+                               Visibility="Collapsed" IsHitTestVisible="False" Stretch="Uniform"
+                               Source="pack://application:,,,/Assets/bubu/panda-push.png" />
+                    </Grid>
+                </ContentControl>
+            </Grid>
+
+            <!-- 今日只推一件：其余的桶都缩成右边的数字，别让人先做选择题 -->
+            <ContentControl x:Name="TodayPlanCard" Style="{StaticResource CardShadow}" Padding="22"
+                            Margin="0,16,0,0">
+                <StackPanel>
+                    <Grid>
+                        <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                            <Border Style="{StaticResource Pill}" Background="{DynamicResource LimeFillBrush}" Padding="10,4">
+                                <TextBlock Text="今天先做这个" FontSize="10.5" FontWeight="Bold"
+                                           Foreground="{DynamicResource OnAccentBrush}" />
+                            </Border>
+                            <TextBlock x:Name="TodayPlanSummaryText" Text="四桶都空了 · 今天可以轻复习或休息"
+                                       Style="{StaticResource Caption}" FontSize="12" Margin="10,0,0,0"
+                                       VerticalAlignment="Center" />
+                        </StackPanel>
+                        <TextBlock x:Name="TodayNextMeta" Text="" HorizontalAlignment="Right" VerticalAlignment="Center"
+                                   Style="{StaticResource Caption}" FontSize="11.5" />
+                    </Grid>
+
+                    <Grid Margin="0,14,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock x:Name="TodayNextTitle" Text="到期 15 句" FontSize="30" FontWeight="Bold"
+                                       TextWrapping="Wrap" />
+                            <TextBlock x:Name="TodayNextHint" Text="在快忘记的时候再见一面；先挑最容易混的。"
+                                       Style="{StaticResource Caption}" FontSize="12.5" Margin="0,6,0,0"
+                                       TextWrapping="Wrap" MaxWidth="560" HorizontalAlignment="Left" />
+                            <StackPanel Orientation="Horizontal" Margin="0,14,0,0">
+                                <Button x:Name="TodayNextButton" Content="开始 15 句" Tag="due"
+                                        Style="{StaticResource ChunkyButton}" MinWidth="160" Padding="18,8"
+                                        HorizontalAlignment="Left"
+                                        Click="TodayBucket_Click" />
+                                <Button x:Name="TenMinuteButton" Content="今天 10 分钟" Tag="ten"
+                                        Style="{StaticResource GhostButton}" MinWidth="130" Margin="10,0,0,0"
+                                        Padding="16,8" Click="TodayBucket_Click"
+                                        ToolTip="不用挑：到期 5 句 → 错题 2 句 → 裸说 2 句，一口气走完；哪段没货就自动跳过" />
+                            </StackPanel>
+                        </StackPanel>
+
+                        <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="24,0,0,0">
+                            <Button x:Name="PlanNewButton" Content="新学 0" Tag="new"
+                                    Style="{StaticResource SmallGhostButton}" MinWidth="86" MinHeight="36"
+                                    Padding="10,4" FontSize="11.5" Margin="0,0,8,0"
+                                    Click="TodayBucket_Click" />
+                            <Button x:Name="PlanDueButton" Content="到期 0" Tag="due"
+                                    Style="{StaticResource SmallGhostButton}" MinWidth="86" MinHeight="36"
+                                    Padding="10,4" FontSize="11.5" Margin="0,0,8,0"
+                                    Click="TodayBucket_Click" />
+                            <Button x:Name="PlanMistakeButton" Content="错题 0" Tag="mistake"
+                                    Style="{StaticResource SmallGhostButton}" MinWidth="86" MinHeight="36"
+                                    Padding="10,4" FontSize="11.5" Margin="0,0,8,0"
+                                    Click="TodayBucket_Click" />
+                            <Button x:Name="PlanKeepButton" Content="巩固 0" Tag="keep"
+                                    Style="{StaticResource SmallGhostButton}" MinWidth="86" MinHeight="36"
+                                    Padding="10,4" FontSize="11.5"
+                                    Click="TodayBucket_Click" />
+                        </StackPanel>
+                    </Grid>
+                </StackPanel>
+            </ContentControl>
+
+            <!-- 60 秒快练：不等计划、不挑入口，点开就是第一题 -->
+            <ContentControl x:Name="QuickDrillCard" Style="{StaticResource CardShadow}" Padding="20"
+                            Margin="0,16,0,0">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <StackPanel VerticalAlignment="Center">
+                        <StackPanel Orientation="Horizontal">
+                            <Border Background="{DynamicResource CoralFillBrush}" CornerRadius="6" Padding="9,3">
+                                <TextBlock Text="打开即玩" FontSize="11" FontWeight="Bold"
+                                           Foreground="{DynamicResource OnAccentBrush}" />
+                            </Border>
+                            <TextBlock Text="60 秒快练" FontSize="20" FontWeight="Bold" Margin="10,0,0,0"
+                                       VerticalAlignment="Center" />
+                        </StackPanel>
+                        <TextBlock Text="一屏一道题，5 题一局；1-4 选答、Enter 提交、Esc 随时走（任何页面按 F2 也能直接开）。"
+                                   Style="{StaticResource Caption}" Margin="0,7,0,0" TextWrapping="Wrap" />
+                        <TextBlock x:Name="QuickDrillHint" Text="按今天的账自动配题：到期 → 错题 → 巩固 → 新词"
+                                   FontSize="11.5" FontWeight="SemiBold" Foreground="{DynamicResource MutedBrush}"
+                                   Margin="0,6,0,0" />
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center" Margin="18,0,0,0">
+                        <Button x:Name="QuickDrillButton" Content="开始快练" Click="QuickDrill_Click"
+                                MinWidth="140" />
+                        <Button x:Name="QuickMixButton" Content="混合巩固" Style="{StaticResource GhostButton}"
+                                MinWidth="110" Margin="10,0,0,0" Click="QuickMix_Click"
+                                ToolTip="已掌握到期的词句各来一点，句词混在一局里" />
+                        <Button x:Name="DialogueButton" Content="三轮对话" Style="{StaticResource GhostButton}"
+                                MinWidth="110" Margin="10,0,0,0" Click="Dialogue_Click"
+                                ToolTip="对方一句、你接一句；三问三答走完一段完整对话" />
+                    </StackPanel>
+                </Grid>
+            </ContentControl>
+
+            <!-- 主推课程 + 右栏 -->
+            <Grid Margin="0,16,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2.05*" />
+                    <ColumnDefinition Width="16" />
+                    <ColumnDefinition Width="1*" />
+                </Grid.ColumnDefinitions>
+
+                <ContentControl Grid.Column="0" Style="{StaticResource CardShadow}" Background="{DynamicResource LimeFillBrush}" Padding="26">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+
+                        <StackPanel VerticalAlignment="Center">
+                            <Border Style="{StaticResource Pill}" HorizontalAlignment="Left" Padding="10,4">
+                                <TextBlock x:Name="HeroTagText" Text="今日句练 · A1" FontSize="11" FontWeight="Bold" Foreground="{DynamicResource InkBrush}" />
+                            </Border>
+                            <TextBlock x:Name="HeroDeckTitle" Text="日常开口" FontSize="28" FontWeight="Bold" Margin="0,12,0,0" Foreground="{DynamicResource OnAccentBrush}"
+                                       TextWrapping="Wrap" />
+                            <TextBlock x:Name="HeroDeckSubtitle" Text="10 句高频生活表达，开口不再卡壳"
+                                       Style="{StaticResource Caption}" Foreground="{DynamicResource OnAccentBrush}" Opacity="0.72" FontSize="13" Margin="0,7,0,0" />
+                            <Grid Margin="0,18,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <ProgressBar x:Name="HeroProgress" Style="{StaticResource ChunkyProgress}"
+                                             HorizontalAlignment="Stretch" Value="0" VerticalAlignment="Center" />
+                                <TextBlock x:Name="HeroProgressText" Grid.Column="1" Text="0 / 10" Foreground="{DynamicResource OnAccentBrush}"
+                                           FontSize="11.5" FontWeight="Bold" VerticalAlignment="Center" Margin="10,0,0,0" />
+                            </Grid>
+                            <StackPanel Orientation="Horizontal" Margin="0,18,0,0">
+                                <Button x:Name="HeroActionButton" Content="开始练习" Click="StartHero_Click" />
+                                <Button x:Name="HeroSecondaryButton" Content="查看全部课程" Style="{StaticResource GhostButton}" Margin="10,0,0,0"
+                                        Click="Courses_Click" />
+                            </StackPanel>
+                        </StackPanel>
+
+                        <!-- 装饰词卡 -->
+                        <Grid x:Name="HeroBubbles" Grid.Column="1" Width="210" Height="170" Margin="18,0,0,0">
+                            <Border Width="150" Height="52" Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource OutlineBrush}"
+                                    BorderThickness="2" CornerRadius="10" Padding="12,0"
+                                    HorizontalAlignment="Left" VerticalAlignment="Top" Margin="0,18,0,0"
+                                    RenderTransformOrigin="0.5,0.5">
+                                <Border.RenderTransform>
+                                    <RotateTransform Angle="-8" />
+                                </Border.RenderTransform>
+                                <TextBlock Text="Speak it" FontFamily="Segoe UI" FontSize="17" FontWeight="SemiBold" Foreground="{DynamicResource InkBrush}"
+                                           VerticalAlignment="Center" />
+                            </Border>
+                            <Border Width="150" Height="52" Background="{DynamicResource CoralFillBrush}" BorderBrush="{DynamicResource OutlineBrush}"
+                                    BorderThickness="2" CornerRadius="10" Padding="12,0"
+                                    HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,24,0,0"
+                                    RenderTransformOrigin="0.5,0.5">
+                                <Border.RenderTransform>
+                                    <RotateTransform Angle="6" />
+                                </Border.RenderTransform>
+                                <TextBlock Text="out loud." FontFamily="Segoe UI" FontSize="17" FontWeight="SemiBold" Foreground="{DynamicResource OnAccentBrush}"
+                                           VerticalAlignment="Center" />
+                            </Border>
+                            <Border Width="108" Height="48" Background="{DynamicResource SkyFillBrush}" BorderBrush="{DynamicResource OutlineBrush}"
+                                    BorderThickness="2" CornerRadius="10" Padding="12,0"
+                                    HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="34,0,0,0"
+                                    RenderTransformOrigin="0.5,0.5">
+                                <Border.RenderTransform>
+                                    <RotateTransform Angle="10" />
+                                </Border.RenderTransform>
+                                <TextBlock Text="daily." FontFamily="Segoe UI" FontSize="17" FontWeight="SemiBold" Foreground="{DynamicResource OnAccentBrush}"
+                                           VerticalAlignment="Center" />
+                            </Border>
+                        </Grid>
+
+                        <!-- 布布主题：用角色贴纸替换右侧装饰词卡，避免叠在一起 -->
+                        <Grid x:Name="BubuHeroStage" Grid.Column="1" Width="210" Height="200" Margin="18,0,0,0"
+                              Visibility="Collapsed" IsHitTestVisible="False">
+                            <Image Width="190" Height="126" VerticalAlignment="Top" Stretch="Uniform"
+                                   Source="pack://application:,,,/Assets/bubu-pair.png" />
+                            <Image x:Name="BubuHeroAngry" Width="66" Height="70"
+                                   HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="-2,0,0,-2"
+                                   Visibility="Collapsed" IsHitTestVisible="False" Stretch="Uniform"
+                                   Source="pack://application:,,,/Assets/bubu/panda-angry.png" />
+                            <Image x:Name="BubuHeroCarry" Width="74" Height="68"
+                                   HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,-2,-2"
+                                   Visibility="Collapsed" IsHitTestVisible="False" Stretch="Uniform"
+                                   Source="pack://application:,,,/Assets/bubu/bubu-carry.png" />
+                        </Grid>
+                    </Grid>
+                </ContentControl>
+
+                <StackPanel Grid.Column="2">
+                    <ContentControl Style="{StaticResource CardShadow}" Padding="16" MinHeight="168"
+                                    VerticalAlignment="Top">
+                        <StackPanel>
+                            <Grid>
+                                <TextBlock Text="本周节奏" Style="{StaticResource SectionTitle}" FontSize="15" />
+                                <Border Style="{StaticResource Pill}" HorizontalAlignment="Right" Padding="8,3">
+                                    <TextBlock Text="近 7 天" FontSize="10.5" />
+                                </Border>
+                            </Grid>
+                            <ItemsControl x:Name="WeekBars" Margin="0,10,0,0" HorizontalAlignment="Center">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <StackPanel Orientation="Horizontal" />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid Width="32" Margin="0,0,2,0">
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="13" />
+                                                <RowDefinition Height="88" />
+                                                <RowDefinition Height="16" />
+                                            </Grid.RowDefinitions>
+                                            <TextBlock Grid.Row="0" Text="{Binding Count}" FontSize="10" FontWeight="SemiBold" HorizontalAlignment="Center"
+                                                       VerticalAlignment="Center" Foreground="{DynamicResource NavSelectedTextBrush}" />
+                                            <Border Grid.Row="1" Height="{Binding BarHeight}" Width="17" CornerRadius="4"
+                                                    Background="{Binding BarBrush}" BorderBrush="{DynamicResource OutlineBrush}"
+                                                    BorderThickness="1.5" MinHeight="3" HorizontalAlignment="Center"
+                                                    VerticalAlignment="Bottom" />
+                                            <TextBlock Grid.Row="2" Text="{Binding DayLabel}" FontSize="10" FontWeight="SemiBold" HorizontalAlignment="Center"
+                                                       VerticalAlignment="Center" Foreground="{DynamicResource NavSelectedTextBrush}" />
+                                        </Grid>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                        </StackPanel>
+                    </ContentControl>
+
+                    <ContentControl Style="{StaticResource CardShadow}" Padding="16" Margin="0,9,0,0">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel>
+                                <TextBlock Text="复习提醒" Style="{StaticResource SectionTitle}" FontSize="15" />
+                                <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                                    <TextBlock x:Name="DueCountText" Text="0" FontFamily="Bahnschrift, Microsoft YaHei UI"
+                                               FontSize="32" FontWeight="Bold" Foreground="{DynamicResource CoralBrush}" />
+                                    <TextBlock Text="句到期" FontSize="11.5" VerticalAlignment="Bottom" Margin="4,0,0,6" />
+                                </StackPanel>
+                                <TextBlock x:Name="DueHintText" Text="今天没有到期内容。" Style="{StaticResource Caption}"
+                                           Margin="0,2,0,0" />
+                            </StackPanel>
+                            <Button x:Name="ReviewButton" Grid.Column="1" Content="查看计划"
+                                    Style="{StaticResource GhostButton}" VerticalAlignment="Bottom"
+                                    MinHeight="36" Padding="12,6" FontSize="12" Click="Review_Click" />
+                            <Image x:Name="BubuReviewShy" Grid.Column="1" Width="50" Height="54"
+                                   HorizontalAlignment="Right" VerticalAlignment="Top" Margin="0,0,0,2"
+                                   Visibility="Collapsed" IsHitTestVisible="False" Stretch="Uniform"
+                                   Source="pack://application:,,,/Assets/bubu/panda-shy.png" />
+                        </Grid>
+                    </ContentControl>
+                </StackPanel>
+            </Grid>
+
+            <!-- 1000 词主线优先推荐：先把最高频的 1000 词刷熟，再回场景句课 -->
+            <ContentControl x:Name="PriorityCourseCard" Style="{StaticResource CardShadow}"
+                            Background="{DynamicResource YellowFillBrush}" Padding="22,18" Margin="0,16,0,0">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+
+                    <Border Width="64" Height="64" CornerRadius="16" Background="{DynamicResource CardBrush}"
+                            BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2"
+                            VerticalAlignment="Center">
+                        <StackPanel VerticalAlignment="Center">
+                            <TextBlock Text="1000" FontFamily="Bahnschrift, Microsoft YaHei UI" FontSize="22"
+                                       FontWeight="Bold" HorizontalAlignment="Center" />
+                            <TextBlock Text="词" FontSize="11" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,-2,0,0" />
+                        </StackPanel>
+                    </Border>
+
+                    <StackPanel Grid.Column="1" Margin="16,0,18,0" VerticalAlignment="Center">
+                        <StackPanel Orientation="Horizontal">
+                            <Border Style="{StaticResource Pill}" Background="{DynamicResource CardBrush}" Padding="8,3">
+                                <TextBlock Text="优先推荐" FontSize="10.5" FontWeight="Bold" />
+                            </Border>
+                            <TextBlock x:Name="PriorityCourseTitle" Text="入门 1000 词 · 先把高频词刷熟"
+                                       FontSize="22" FontWeight="Bold" Margin="9,0,0,0" VerticalAlignment="Center" />
+                        </StackPanel>
+                        <TextBlock Text="按最高频的 1000 词分 100 课，每天 10 词；先把这条主线走完，再回场景课。"
+                                   Style="{StaticResource Caption}" Margin="0,6,0,0" TextWrapping="Wrap" />
+                        <Grid Margin="0,10,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <ProgressBar x:Name="PriorityCourseProgress" Style="{StaticResource ChunkyProgress}"
+                                         Height="10" VerticalAlignment="Center" Value="0" />
+                            <TextBlock x:Name="PriorityCourseProgressText" Grid.Column="1" Text="0 / 100 课 · 0 / 1000 词"
+                                       FontSize="11" FontWeight="Bold" Foreground="{DynamicResource MutedBrush}"
+                                       VerticalAlignment="Center" Margin="10,0,0,0" />
+                        </Grid>
+                    </StackPanel>
+
+                    <StackPanel Grid.Column="2" VerticalAlignment="Center">
+                        <Button x:Name="PriorityCourseButton" Content="去学 1000 词"
+                                Click="StartPriorityCourse_Click" MinWidth="122" />
+                        <TextBlock x:Name="PriorityCourseHint" Text="建议先完成这条主线" FontSize="10.5"
+                                   Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Center" Margin="0,6,0,0" />
+                    </StackPanel>
+                </Grid>
+            </ContentControl>
+
+            <!-- 专项短课：发音和语法并排，两个入口都能直接进 -->
+            <Grid Margin="0,10,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="10" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <ContentControl Style="{StaticResource CardShadow}" Background="{DynamicResource SkyFillBrush}"
+                                Padding="16,13">
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Border Width="40" Height="40" CornerRadius="11" Background="{DynamicResource CardBrush}"
+                                    BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2"
+                                    VerticalAlignment="Center">
+                                <TextBlock Text="音" FontSize="17" FontWeight="Bold" HorizontalAlignment="Center"
+                                           VerticalAlignment="Center" />
+                            </Border>
+                            <StackPanel Margin="10,0,0,0" VerticalAlignment="Center">
+                                <Border Style="{StaticResource Pill}" Background="{DynamicResource CardBrush}" Padding="7,2"
+                                        HorizontalAlignment="Left">
+                                    <TextBlock Text="发音专项" FontSize="10" FontWeight="Bold" />
+                                </Border>
+                                <TextBlock Text="先听清，再读顺" FontSize="18" FontWeight="Bold" Margin="0,2,0,0" />
+                            </StackPanel>
+                        </StackPanel>
+                        <TextBlock Text="20 节短课，从最小对立对到重音、连读和语调。"
+                                   Style="{StaticResource Caption}" Margin="0,7,0,0" TextWrapping="Wrap" />
+                        <Grid Margin="0,8,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel VerticalAlignment="Center">
+                                <ProgressBar x:Name="PronProgress" Style="{StaticResource ChunkyProgress}"
+                                             Height="8" VerticalAlignment="Center" Value="0"
+                                             Foreground="{DynamicResource CoralBrush}" />
+                                <Grid Margin="0,4,0,0">
+                                    <TextBlock x:Name="PronHint" Text="建议每天 1 节" FontSize="10"
+                                               Foreground="{DynamicResource MutedBrush}" />
+                                    <TextBlock x:Name="PronProgressText" Text="0 / 20 节" FontSize="10"
+                                               FontWeight="Bold" Foreground="{DynamicResource MutedBrush}"
+                                               HorizontalAlignment="Right" />
+                                </Grid>
+                            </StackPanel>
+                            <Button x:Name="PronButton" Grid.Column="1" Content="去练发音"
+                                    Click="Pronunciation_Click" MinWidth="82" Margin="12,0,0,0" />
+                        </Grid>
+                    </StackPanel>
+                </ContentControl>
+
+                <ContentControl Grid.Column="2" Style="{StaticResource CardShadow}" Background="{DynamicResource YellowFillBrush}"
+                                Padding="16,13">
+                    <StackPanel>
+                        <StackPanel Orientation="Horizontal">
+                            <Border Width="40" Height="40" CornerRadius="11" Background="{DynamicResource CardBrush}"
+                                    BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2"
+                                    VerticalAlignment="Center">
+                                <TextBlock Text="法" FontSize="17" FontWeight="Bold" HorizontalAlignment="Center"
+                                           VerticalAlignment="Center" />
+                            </Border>
+                            <StackPanel Margin="10,0,0,0" VerticalAlignment="Center">
+                                <Border Style="{StaticResource Pill}" Background="{DynamicResource CardBrush}" Padding="7,2"
+                                        HorizontalAlignment="Left">
+                                    <TextBlock Text="语法微课" FontSize="10" FontWeight="Bold" />
+                                </Border>
+                                <TextBlock Text="一句话，一个规则" FontSize="18" FontWeight="Bold" Margin="0,2,0,0" />
+                            </StackPanel>
+                        </StackPanel>
+                        <TextBlock Text="12 节短课，拆两个例句，做三道即时检查。"
+                                   Style="{StaticResource Caption}" Margin="0,7,0,0" TextWrapping="Wrap" />
+                        <Grid Margin="0,8,0,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*" />
+                                <ColumnDefinition Width="Auto" />
+                            </Grid.ColumnDefinitions>
+                            <StackPanel VerticalAlignment="Center">
+                                <ProgressBar x:Name="GrammarProgress" Style="{StaticResource ChunkyProgress}"
+                                             Height="8" VerticalAlignment="Center" Value="0"
+                                             Foreground="{DynamicResource CoralBrush}" />
+                                <Grid Margin="0,4,0,0">
+                                    <TextBlock x:Name="GrammarHint" Text="建议每天 1 节" FontSize="10"
+                                               Foreground="{DynamicResource MutedBrush}" />
+                                    <TextBlock x:Name="GrammarProgressText" Text="0 / 12 节" FontSize="10"
+                                               FontWeight="Bold" Foreground="{DynamicResource MutedBrush}"
+                                               HorizontalAlignment="Right" />
+                                </Grid>
+                            </StackPanel>
+                            <Button x:Name="GrammarButton" Grid.Column="1" Content="去上微课"
+                                    Click="Grammar_Click" MinWidth="82" Margin="12,0,0,0" />
+                        </Grid>
+                    </StackPanel>
+                </ContentControl>
+            </Grid>
+
+            <!-- 精选课程 -->
+            <Grid Margin="0,22,0,10">
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="精选课程" Style="{StaticResource SectionTitle}" Foreground="{DynamicResource InkBrush}" />
+                        <Image x:Name="BubuSectionLeaf" Width="36" Height="31" Margin="7,0,0,0"
+                               VerticalAlignment="Center" Visibility="Collapsed" IsHitTestVisible="False"
+                               Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-leaf.png" />
+                    </StackPanel>
+                    <TextBlock Text="从 A0 短句起步，先易后难；每次 8 句，慢慢刷完整门课。"
+                               Style="{StaticResource Caption}" Margin="0,2,0,0" />
+                </StackPanel>
+                <Button Content="查看全部 →" Style="{StaticResource LinkButton}" Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Right"
+                        VerticalAlignment="Center" Click="Courses_Click" />
+            </Grid>
+
+            <ItemsControl x:Name="RecommendedCourses">
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <UniformGrid Columns="4" />
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <ContentControl Style="{StaticResource CardShadow}" Padding="18" Margin="0,0,12,16"
+                                        HorizontalContentAlignment="Stretch">
+                            <StackPanel>
+                                <Grid>
+                                    <Border Style="{StaticResource Tag}" Background="{Binding AccentBrush}" HorizontalAlignment="Left">
+                                        <TextBlock Text="{Binding Deck.Level}" FontSize="10.5" FontWeight="Bold" />
+                                    </Border>
+                                    <TextBlock Text="{Binding TypeLabel}" FontSize="10.5" Foreground="{DynamicResource MutedBrush}"
+                                               HorizontalAlignment="Right" VerticalAlignment="Center" />
+                                </Grid>
+                                <TextBlock Text="{Binding Deck.Title}" FontSize="20" FontWeight="Bold" Margin="0,10,0,0" />
+                                <TextBlock Text="{Binding Deck.Subtitle}" Style="{StaticResource Caption}" Height="34"
+                                           TextTrimming="CharacterEllipsis" Margin="0,4,0,0" />
+                                <ProgressBar Value="{Binding Percent}" Style="{StaticResource ChunkyProgress}" Height="10" Margin="0,10,0,0" />
+                                <Grid Margin="0,8,0,0">
+                                    <TextBlock Text="{Binding ProgressText}" FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                               VerticalAlignment="Center" />
+                                    <Button Content="开始练习" Tag="{Binding Deck}" Style="{StaticResource SmallGhostButton}"
+                                            HorizontalAlignment="Right" Click="DeckCard_Click" />
+                                </Grid>
+                            </StackPanel>
+                        </ContentControl>
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+            </ItemsControl>
+
+            <!-- 每日一句 -->
+            <ContentControl Style="{StaticResource CardShadow}" Padding="20" Margin="0,4,0,0">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <Border Width="42" Height="42" CornerRadius="11" Background="{DynamicResource YellowFillBrush}"
+                            BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="2">
+                        <TextBlock Text="句" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                    </Border>
+                    <StackPanel Grid.Column="1" Margin="14,0,0,0" VerticalAlignment="Center">
+                        <ContentControl x:Name="QuoteEnglish" HorizontalContentAlignment="Left" />
+                        <TextBlock x:Name="QuoteChinese" Text="每天迈出一小步。" FontSize="18"
+                                   Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" Margin="0,5,0,0" />
+                        <TextBlock x:Name="QuoteSpeakHint" FontSize="13" Foreground="{DynamicResource CoralBrush}"
+                                   TextWrapping="Wrap" Margin="0,3,0,0" Visibility="Collapsed" />
+                    </StackPanel>
+                    <StackPanel Grid.Column="2" Orientation="Horizontal" VerticalAlignment="Center">
+                        <Image x:Name="BubuQuoteSticker" Width="46" Height="42" Margin="0,0,8,0"
+                               VerticalAlignment="Center" Visibility="Collapsed" IsHitTestVisible="False"
+                               Stretch="Uniform" Source="pack://application:,,,/Assets/bubu/panda-study.png" />
+                        <Button x:Name="QuoteSpeakButton" Content="朗读" Style="{StaticResource SmallGhostButton}"
+                                MinWidth="92" VerticalAlignment="Center" Click="SpeakQuote_Click" />
+                    </StackPanel>
+                </Grid>
+            </ContentControl>
+
+            <Grid Margin="2,16,0,0">
+                <TextBlock Text="练法建议：先拼句理解结构，再默写检验记忆，隔天复习巩固。"
+                           Style="{StaticResource Caption}" />
+                <Image x:Name="BubuFooterHug" Width="56" Height="50" HorizontalAlignment="Right"
+                       VerticalAlignment="Center" Margin="0,-8,0,-6"
+                       Visibility="Collapsed" IsHitTestVisible="False" Stretch="Uniform"
+                       Source="pack://application:,,,/Assets/bubu/bubu-hug.png" />
+            </Grid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

@@ -1,0 +1,1015 @@
+<UserControl x:Class="SentenceGym.Views.GrammarView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d">
+    <UserControl.Resources>
+        <Style x:Key="GrammarFilterChip" TargetType="RadioButton">
+            <Setter Property="Foreground" Value="{DynamicResource MutedBrush}" />
+            <Setter Property="FontSize" Value="12.5" />
+            <Setter Property="FontWeight" Value="Bold" />
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="FocusVisualStyle" Value="{x:Null}" />
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="RadioButton">
+                        <Border x:Name="Bd" Background="{DynamicResource SurfaceWarmBrush}"
+                                BorderBrush="{DynamicResource SoftBrush}" BorderThickness="1.2"
+                                CornerRadius="13" Padding="10,4" Margin="0,0,6,0">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#F3EDDF" />
+                            </Trigger>
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="{DynamicResource YellowBrush}" />
+                                <Setter TargetName="Bd" Property="BorderBrush" Value="{DynamicResource InkBrush}" />
+                                <Setter Property="Foreground" Value="{DynamicResource InkBrush}" />
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <DataTemplate x:Key="GrammarCardTemplate">
+            <ContentControl Style="{StaticResource CardShadow}" MinWidth="220" Padding="18" Margin="0,0,12,16">
+                <StackPanel>
+                    <Grid>
+                        <Border Style="{StaticResource Tag}" Background="{Binding AccentBrush}" HorizontalAlignment="Left">
+                            <TextBlock Text="{Binding NumberText}" FontSize="10.5" FontWeight="Bold" />
+                        </Border>
+                        <TextBlock Text="{Binding Group}" FontSize="10.5" Foreground="{DynamicResource MutedBrush}"
+                                   HorizontalAlignment="Right" VerticalAlignment="Center" />
+                    </Grid>
+                    <TextBlock Text="{Binding Lesson.Title}" FontSize="17" FontWeight="Bold" Margin="0,11,0,0"
+                               Height="46" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"
+                               ToolTip="{Binding Lesson.Title}" />
+                    <TextBlock Text="{Binding Lesson.Focus}" FontFamily="Segoe UI" FontSize="17" FontWeight="SemiBold"
+                               Foreground="{DynamicResource CoralBrush}" Margin="0,4,0,0"
+                               TextWrapping="Wrap" TextTrimming="CharacterEllipsis" />
+                    <TextBlock Text="{Binding OutcomeText}" FontSize="11.5" Foreground="{DynamicResource MutedBrush}"
+                               Height="34" TextWrapping="Wrap" TextTrimming="CharacterEllipsis"
+                               Margin="0,7,0,0" ToolTip="{Binding OutcomeText}" />
+                    <TextBlock Text="{Binding MetaText}" Style="{StaticResource Caption}" FontSize="11"
+                               Margin="0,4,0,0" />
+                    <Border Height="1" Background="{DynamicResource SoftBrush}" Margin="0,9,0,8" />
+                    <ProgressBar Value="{Binding Percent, Mode=OneWay}" Style="{StaticResource ChunkyProgress}" Height="10" />
+                    <Grid Margin="0,7,0,0">
+                        <TextBlock Text="{Binding ProgressText}" FontSize="11" Foreground="{DynamicResource MutedBrush}" />
+                        <TextBlock Text="{Binding ActionText}" FontSize="11" FontWeight="Bold"
+                                   Foreground="{DynamicResource CoralBrush}" HorizontalAlignment="Right" />
+                    </Grid>
+                    <Button Content="{Binding ButtonText}" Tag="{Binding Lesson}" Margin="0,12,0,0"
+                            Click="LessonCard_Click" />
+                </StackPanel>
+            </ContentControl>
+        </DataTemplate>
+
+        <DataTemplate x:Key="GrammarStepTemplate">
+            <Border Background="{DynamicResource CardBrush}" BorderBrush="{DynamicResource SoftBrush}"
+                    BorderThickness="1" CornerRadius="10" Padding="12,11" Margin="0,0,8,0">
+                <StackPanel>
+                    <StackPanel Orientation="Horizontal">
+                        <Border Width="26" Height="26" CornerRadius="13" Background="{Binding AccentBrush}">
+                            <TextBlock Text="{Binding NumberText}" FontSize="11" FontWeight="Bold"
+                                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+                        </Border>
+                        <TextBlock Text="{Binding Step.Label}" FontSize="13" FontWeight="Bold"
+                                   VerticalAlignment="Center" Margin="8,0,0,0" TextWrapping="Wrap" />
+                    </StackPanel>
+                    <TextBlock Text="{Binding Step.Text}" FontSize="12" Foreground="{DynamicResource MutedBrush}"
+                               LineHeight="19" TextWrapping="Wrap" Margin="0,7,0,0" />
+                </StackPanel>
+            </Border>
+        </DataTemplate>
+
+        <DataTemplate x:Key="GrammarExampleTemplate">
+            <Border Style="{StaticResource CardFlat}" Background="{DynamicResource CardBrush}"
+                    Padding="18,16" Margin="0,0,0,10">
+                <StackPanel>
+                    <Grid>
+                        <Border Style="{StaticResource Tag}" Background="{Binding AccentBrush}" HorizontalAlignment="Left">
+                            <TextBlock Text="{Binding NumberText}" FontSize="10" FontWeight="Bold" />
+                        </Border>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                            <Button Content="🔊 听这句" Style="{StaticResource SmallGhostButton}"
+                                    Tag="{Binding}" Click="ExamplePlay_Click" />
+                            <Button Content="🐢 慢速" Style="{StaticResource SmallGhostButton}"
+                                    Tag="{Binding}" Margin="8,0,0,0" Click="ExampleSlow_Click" />
+                        </StackPanel>
+                    </Grid>
+                    <TextBlock Text="{Binding Example.English}" FontFamily="Segoe UI" FontSize="21" FontWeight="Bold"
+                               TextWrapping="Wrap" LineHeight="28" Margin="0,9,0,0" />
+                    <TextBlock Text="{Binding Example.Chinese}" FontSize="13" Foreground="{DynamicResource MutedBrush}"
+                               Margin="0,4,0,0" TextWrapping="Wrap" />
+                    <ItemsControl ItemsSource="{Binding Parts}" Margin="0,9,0,0">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate>
+                                <WrapPanel />
+                            </ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Border Background="{Binding RoleBrush}" BorderBrush="{DynamicResource OutlineBrush}"
+                                        BorderThickness="1" CornerRadius="7" Padding="7,4" Margin="0,0,6,6"
+                                        MaxWidth="300">
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding Role}" FontSize="9.5" FontWeight="Bold"
+                                                   Foreground="{DynamicResource MutedBrush}" />
+                                        <TextBlock Text="{Binding Text}" FontSize="12" FontWeight="SemiBold"
+                                                   TextWrapping="Wrap" Margin="0,1,0,0" />
+                                    </StackPanel>
+                                </Border>
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <TextBlock Text="{Binding Example.Note}" FontSize="12" Foreground="{DynamicResource BlueTextBrush}"
+                               Background="{DynamicResource SkySoftBrush}" Padding="9,6" TextWrapping="Wrap"
+                               Margin="0,3,0,0" />
+                </StackPanel>
+            </Border>
+        </DataTemplate>
+    </UserControl.Resources>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled" Padding="0,0,8,0">
+        <StackPanel Margin="0,0,0,124">
+            <StackPanel x:Name="BrowserPanel">
+                <Border Style="{StaticResource CardFlat}" Padding="24" Background="{DynamicResource SurfaceWarmBrush}">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="语法微课" FontSize="26" FontWeight="Bold" />
+                                <Border Style="{StaticResource Tag}" Background="{DynamicResource YellowFillBrush}" Margin="12,2,0,0">
+                                    <TextBlock Text="今日路线 · 无伤通关" FontSize="10.5" FontWeight="Bold" />
+                                </Border>
+                            </StackPanel>
+                            <TextBlock Text="今天不用全学：看一课 → 刷 5 题 → 写 1 句。错了不扣分，自动回炉。"
+                                       Style="{StaticResource Caption}" Margin="0,7,0,0" MaxWidth="700" TextWrapping="Wrap" />
+                            <TextBlock x:Name="HeroNextText" Text="今天这一课：第 01 节 · 先找主语和谓语"
+                                       FontSize="13" FontWeight="SemiBold" Foreground="{DynamicResource CoralBrush}"
+                                       Margin="0,10,0,0" TextWrapping="Wrap" />
+                            <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                                <Border x:Name="RunStep1" Background="{DynamicResource CardBrush}"
+                                        BorderBrush="{DynamicResource SoftBrush}" BorderThickness="1"
+                                        CornerRadius="12" Padding="10,8">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Border Width="26" Height="26" CornerRadius="13"
+                                                Background="{DynamicResource SurfaceWarmBrush}">
+                                            <TextBlock x:Name="RunStep1Mark" Text="1" FontSize="11" FontWeight="Bold"
+                                                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                        </Border>
+                                        <StackPanel Margin="8,0,0,0" VerticalAlignment="Center">
+                                            <TextBlock Text="看一课" FontSize="11" FontWeight="Bold" />
+                                            <TextBlock x:Name="RunStep1Detail" Text="第 01 节" FontSize="9.5"
+                                                       Foreground="{DynamicResource MutedBrush}"
+                                                       MaxWidth="126" TextTrimming="CharacterEllipsis" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                </Border>
+                                <TextBlock Text="→" FontSize="14" Foreground="{DynamicResource MutedBrush}"
+                                           VerticalAlignment="Center" Margin="7,0" />
+                                <Border x:Name="RunStep2" Background="{DynamicResource CardBrush}"
+                                        BorderBrush="{DynamicResource SoftBrush}" BorderThickness="1"
+                                        CornerRadius="12" Padding="10,8">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Border Width="26" Height="26" CornerRadius="13"
+                                                Background="{DynamicResource SurfaceWarmBrush}">
+                                            <TextBlock x:Name="RunStep2Mark" Text="2" FontSize="11" FontWeight="Bold"
+                                                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                        </Border>
+                                        <StackPanel Margin="8,0,0,0" VerticalAlignment="Center">
+                                            <TextBlock Text="刷 5 题" FontSize="11" FontWeight="Bold" />
+                                            <TextBlock x:Name="RunStep2Detail" Text="0 / 5 题" FontSize="9.5"
+                                                       Foreground="{DynamicResource MutedBrush}" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                </Border>
+                                <TextBlock Text="→" FontSize="14" Foreground="{DynamicResource MutedBrush}"
+                                           VerticalAlignment="Center" Margin="7,0" />
+                                <Border x:Name="RunStep3" Background="{DynamicResource CardBrush}"
+                                        BorderBrush="{DynamicResource SoftBrush}" BorderThickness="1"
+                                        CornerRadius="12" Padding="10,8">
+                                    <StackPanel Orientation="Horizontal">
+                                        <Border Width="26" Height="26" CornerRadius="13"
+                                                Background="{DynamicResource SurfaceWarmBrush}">
+                                            <TextBlock x:Name="RunStep3Mark" Text="3" FontSize="11" FontWeight="Bold"
+                                                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                        </Border>
+                                        <StackPanel Margin="8,0,0,0" VerticalAlignment="Center">
+                                            <TextBlock Text="写 1 句" FontSize="11" FontWeight="Bold" />
+                                            <TextBlock x:Name="RunStep3Detail" Text="还差 1 句" FontSize="9.5"
+                                                       Foreground="{DynamicResource MutedBrush}" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                </Border>
+                            </StackPanel>
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" Width="250" VerticalAlignment="Center">
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                                <TextBlock x:Name="HeroCompletedText" Text="0" FontFamily="Bahnschrift, Microsoft YaHei UI"
+                                           FontSize="42" FontWeight="Bold" Foreground="{DynamicResource CoralBrush}" />
+                                <TextBlock Text=" / 3 步" FontSize="13" Foreground="{DynamicResource MutedBrush}"
+                                           VerticalAlignment="Bottom" Margin="4,0,0,5" />
+                            </StackPanel>
+                            <ProgressBar x:Name="HeroProgressBar" Style="{StaticResource ChunkyProgress}"
+                                         Height="11" Maximum="3" Value="0" Margin="0,7,0,0"
+                                         Foreground="{DynamicResource CoralBrush}" />
+                            <TextBlock x:Name="HeroProgressText" Text="今天只走三步，做完就收工"
+                                       FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                       HorizontalAlignment="Right" Margin="0,5,0,0" />
+                            <TextBlock x:Name="HeroRunText" Text="今天 0/3 步 · 全程不扣分"
+                                       FontSize="10.5" Foreground="{DynamicResource MutedBrush}"
+                                       HorizontalAlignment="Right" Margin="0,4,0,0" />
+                            <Button x:Name="HeroStartButton" Content="开始上课"
+                                    Style="{StaticResource ChunkyButton}" Margin="0,10,0,0"
+                                    Click="HeroRun_Click" />
+                        </StackPanel>
+                    </Grid>
+                </Border>
+
+                <Border x:Name="WeakPanel" Style="{StaticResource CardFlat}"
+                        Background="{DynamicResource SurfaceWarmBrush}" Padding="18,13"
+                        Margin="0,14,0,0" Visibility="Collapsed">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock x:Name="WeakTitleText" Text="今天先补" FontSize="16" FontWeight="Bold" VerticalAlignment="Center" />
+                                <Border Style="{StaticResource Tag}" Background="{DynamicResource SkySoftBrush}" Margin="10,0,0,0">
+                                    <TextBlock x:Name="WeakBadgeText" Text="只挑最该补的，不扣分" FontSize="10" FontWeight="Bold"
+                                               Foreground="{DynamicResource BlueTextBrush}" />
+                                </Border>
+                            </StackPanel>
+                            <TextBlock x:Name="WeakInlineText" Text="正在整理你的弱点…"
+                                       FontSize="12.5" Foreground="{DynamicResource MutedBrush}"
+                                       TextWrapping="Wrap" Margin="0,6,0,0" />
+                        </StackPanel>
+                        <Button x:Name="WeakStartButton" Grid.Column="1" Content="先补最弱的一课"
+                                Style="{StaticResource SmallGhostButton}"
+                                VerticalAlignment="Center" Margin="16,0,0,0"
+                                Click="WeakStart_Click" />
+                    </Grid>
+                </Border>
+
+                <Grid Margin="0,22,0,10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="课程表" Style="{StaticResource SectionTitle}" FontSize="18" VerticalAlignment="Center" />
+                        <Border Style="{StaticResource Tag}" Background="{DynamicResource SurfaceWarmBrush}" Margin="10,0,0,0">
+                            <TextBlock Text="每节约 6 分钟" FontSize="10.5" FontWeight="Bold"
+                                       Foreground="{DynamicResource MutedBrush}" />
+                        </Border>
+                    </StackPanel>
+                    <StackPanel Grid.Column="1" Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center">
+                        <TextBlock x:Name="CourseHintText" Text="先看今天这 3 节，剩下的按顺序"
+                                   FontSize="11.5" Foreground="{DynamicResource MutedBrush}"
+                                   VerticalAlignment="Center" TextTrimming="CharacterEllipsis" />
+                        <Button x:Name="ShowAllLessonsButton" Content="展开全部 12 节 →"
+                                Style="{StaticResource LinkButton}" FontWeight="SemiBold"
+                                Margin="10,0,0,0" Click="ShowAllLessons_Click" />
+                    </StackPanel>
+                </Grid>
+
+                <StackPanel x:Name="FilterRow" Orientation="Horizontal" Margin="0,0,0,14">
+                    <TextBlock Text="筛选" FontSize="13" FontWeight="SemiBold" VerticalAlignment="Center" Margin="0,0,8,0" />
+                    <RadioButton x:Name="FilterAll" Content="全部 12" Tag="all" IsChecked="True"
+                                 GroupName="GrammarFilter" Style="{StaticResource GrammarFilterChip}"
+                                 Click="Filter_Click" />
+                    <RadioButton x:Name="FilterBone" Content="句子骨架 3" Tag="句子骨架"
+                                 GroupName="GrammarFilter" Style="{StaticResource GrammarFilterChip}"
+                                 Click="Filter_Click" />
+                    <RadioButton x:Name="FilterTense" Content="时态 3" Tag="时态"
+                                 GroupName="GrammarFilter" Style="{StaticResource GrammarFilterChip}"
+                                 Click="Filter_Click" />
+                    <RadioButton x:Name="FilterClause" Content="从句 2" Tag="从句"
+                                 GroupName="GrammarFilter" Style="{StaticResource GrammarFilterChip}"
+                                 Click="Filter_Click" />
+                    <RadioButton x:Name="FilterNonFinite" Content="非谓语 2" Tag="非谓语"
+                                 GroupName="GrammarFilter" Style="{StaticResource GrammarFilterChip}"
+                                 Click="Filter_Click" />
+                    <RadioButton x:Name="FilterArticle" Content="冠词与介词 2" Tag="冠词与介词"
+                                 GroupName="GrammarFilter" Style="{StaticResource GrammarFilterChip}"
+                                 Click="Filter_Click" />
+                </StackPanel>
+
+                <ItemsControl x:Name="LessonList" ItemTemplate="{StaticResource GrammarCardTemplate}">
+                    <ItemsControl.ItemsPanel>
+                        <ItemsPanelTemplate>
+                            <UniformGrid Columns="3" />
+                        </ItemsPanelTemplate>
+                    </ItemsControl.ItemsPanel>
+                </ItemsControl>
+
+                <TextBlock x:Name="EmptyText" Text="这一类暂时没有微课，换个筛选试试。"
+                           Style="{StaticResource Caption}" Visibility="Collapsed" Margin="2,8,0,8" />
+
+                <Grid Margin="0,26,0,10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                    </Grid.ColumnDefinitions>
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="上完课，再刷 5 题" Style="{StaticResource SectionTitle}" FontSize="17"
+                                   VerticalAlignment="Center" />
+                        <Border Style="{StaticResource Tag}" Background="{DynamicResource SurfaceWarmBrush}" Margin="10,0,0,0">
+                            <TextBlock Text="304 个核心判断" FontSize="10" FontWeight="Bold"
+                                       Foreground="{DynamicResource MutedBrush}" />
+                        </Border>
+                    </StackPanel>
+                    <TextBlock Grid.Column="1" Text="判断用来复习刚学的规则，不是主课。" FontSize="11.5"
+                               Foreground="{DynamicResource MutedBrush}"
+                               HorizontalAlignment="Right" VerticalAlignment="Center"
+                               TextTrimming="CharacterEllipsis" />
+                </Grid>
+
+                <Border Style="{StaticResource CardFlat}" Padding="20,17" Margin="0,0,0,4"
+                        Background="{DynamicResource LimeFillBrush}">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <TextBlock Text="语法刷题" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" />
+                                <Border Style="{StaticResource Tag}" Background="{DynamicResource SurfaceBrush}" Margin="10,0,0,0">
+                                    <TextBlock Text="大量出奇迹" FontSize="10" FontWeight="Bold" />
+                                </Border>
+                            </StackPanel>
+                            <TextBlock Text="上完课，用 5 道判断把刚才的规则变成条件反射。错了不加负担，自动进回炉队列。"
+                                       Style="{StaticResource Caption}" Margin="0,5,0,0" MaxWidth="540" TextWrapping="Wrap" />
+                            <TextBlock x:Name="GymStatsText" Text="已刷 0 题 · 连对 0 · 最佳 0"
+                                       FontSize="11.5" FontWeight="SemiBold" Margin="0,9,0,0"
+                                       Foreground="{DynamicResource InkBrush}" />
+                            <StackPanel Orientation="Horizontal" Margin="0,7,0,0">
+                                <ProgressBar x:Name="GymGoalProgress" Style="{StaticResource ChunkyProgress}"
+                                             Width="190" Height="7" VerticalAlignment="Center"
+                                             Foreground="{DynamicResource CoralBrush}" />
+                                <TextBlock x:Name="GymGoalText" Text="每日 30 题 · 还没开始"
+                                           FontSize="10.5" Foreground="{DynamicResource MutedBrush}"
+                                           VerticalAlignment="Center" Margin="9,0,0,0" />
+                            </StackPanel>
+                            <TextBlock x:Name="GymSpeakText" Text="口语 0 句 · 说顺 0"
+                                       FontSize="10.5" Foreground="{DynamicResource MutedBrush}"
+                                       Margin="0,5,0,0" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" VerticalAlignment="Center">
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                                <Button x:Name="GymGentleButton" Content="无痛 5 题" Tag="gentle"
+                                        Style="{StaticResource ChunkyButton}" Click="StartGym_Click" />
+                                <Button x:Name="GymMildButton" Content="微痛 10 题" Tag="mild"
+                                        Style="{StaticResource SmallGhostButton}" Margin="7,0,0,0" Click="StartGym_Click" />
+                                <Button x:Name="GymNormalButton" Content="正常 20 题" Tag="normal"
+                                        Style="{StaticResource SmallGhostButton}" Margin="7,0,0,0" Click="StartGym_Click" />
+                            </StackPanel>
+                            <TextBlock x:Name="GymBankText" Text="正在准备题库…"
+                                       FontSize="10.5" Foreground="{DynamicResource MutedBrush}"
+                                       HorizontalAlignment="Right" Margin="0,6,0,0" />
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,3,0,0">
+                                <Button x:Name="GymSpeakButton" Content="开口 3 句"
+                                        Style="{StaticResource SmallGhostButton}"
+                                        Background="{DynamicResource SkyFillBrush}"
+                                        Foreground="{DynamicResource InkBrush}" FontWeight="SemiBold"
+                                        Click="StartSpeak_Click" />
+                                <Button x:Name="GymReviewButton" Content="错题回炉" Tag="review"
+                                        Style="{StaticResource LinkButton}"
+                                        Foreground="{DynamicResource CoralBrush}" FontWeight="SemiBold"
+                                        Margin="14,0,0,0" Visibility="Collapsed" Click="StartGym_Click" />
+                            </StackPanel>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+            </StackPanel>
+
+            <Border x:Name="LessonPanel" Style="{StaticResource CardFlat}" Padding="24" Visibility="Collapsed"
+                    VerticalAlignment="Top">
+                <StackPanel MaxWidth="1040" HorizontalAlignment="Center">
+                    <Grid>
+                        <Button Content="← 返回语法微课" Style="{StaticResource LinkButton}"
+                                Click="BackToBrowser_Click" HorizontalAlignment="Left" VerticalAlignment="Center" />
+                        <StackPanel HorizontalAlignment="Center">
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                                <TextBlock x:Name="LessonNumber" Text="01" FontFamily="Bahnschrift, Microsoft YaHei UI"
+                                           FontSize="13" FontWeight="Bold" Foreground="{DynamicResource CoralBrush}" />
+                                <TextBlock x:Name="LessonTitle" Text="语法微课" FontSize="17" FontWeight="Bold"
+                                           Margin="9,0,0,0" />
+                            </StackPanel>
+                            <TextBlock x:Name="LessonGroup" Text="句子骨架" FontSize="12"
+                                       Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Center"
+                                       Margin="0,2,0,0" />
+                        </StackPanel>
+                        <Border Style="{StaticResource Tag}" Background="{DynamicResource SurfaceWarmBrush}"
+                                HorizontalAlignment="Right" VerticalAlignment="Center">
+                            <TextBlock Text="约 6 分钟" FontSize="10.5" FontWeight="Bold"
+                                       Foreground="{DynamicResource MutedBrush}" />
+                        </Border>
+                    </Grid>
+
+                    <Border x:Name="LessonRunPanel" Background="{DynamicResource SurfaceWarmBrush}"
+                            BorderBrush="{DynamicResource SoftBrush}" BorderThickness="1"
+                            CornerRadius="12" Padding="12,9" Margin="0,12,0,0">
+                        <Grid>
+                            <StackPanel Orientation="Horizontal">
+                                <Border x:Name="LessonStep1" CornerRadius="9" Padding="9,4"
+                                        Background="{DynamicResource LimeFillBrush}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock x:Name="LessonStep1Mark" Text="✓" FontSize="11" FontWeight="Bold"
+                                                   VerticalAlignment="Center" Margin="0,0,6,0" />
+                                        <TextBlock Text="看规则" FontSize="11" FontWeight="SemiBold" />
+                                    </StackPanel>
+                                </Border>
+                                <TextBlock Text="→" FontSize="12" Foreground="{DynamicResource MutedBrush}"
+                                           VerticalAlignment="Center" Margin="8,0" />
+                                <Border x:Name="LessonStep2" CornerRadius="9" Padding="9,4"
+                                        Background="{DynamicResource YellowFillBrush}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock x:Name="LessonStep2Mark" Text="2" FontSize="11" FontWeight="Bold"
+                                                   VerticalAlignment="Center" Margin="0,0,6,0" />
+                                        <TextBlock Text="过 3 道检查" FontSize="11" FontWeight="SemiBold" />
+                                    </StackPanel>
+                                </Border>
+                                <TextBlock Text="→" FontSize="12" Foreground="{DynamicResource MutedBrush}"
+                                           VerticalAlignment="Center" Margin="8,0" />
+                                <Border x:Name="LessonStep3" CornerRadius="9" Padding="9,4"
+                                        Background="{DynamicResource CardBrush}">
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock x:Name="LessonStep3Mark" Text="3" FontSize="11" FontWeight="Bold"
+                                                   VerticalAlignment="Center" Margin="0,0,6,0" />
+                                        <TextBlock Text="留 1 句" FontSize="11" FontWeight="SemiBold" />
+                                    </StackPanel>
+                                </Border>
+                            </StackPanel>
+                            <TextBlock x:Name="LessonRunText" Text="第 2 步 · 检查 1 / 3"
+                                       FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                       HorizontalAlignment="Right" VerticalAlignment="Center" />
+                        </Grid>
+                    </Border>
+
+                    <Border x:Name="HookPanel" Style="{StaticResource CardFlat}" Background="{DynamicResource SurfaceWarmBrush}"
+                            Padding="20,18" Margin="0,14,0,0">
+                        <Grid>
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="Auto" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+                            <Border x:Name="HookAccent" Width="5" CornerRadius="3"
+                                    Background="{DynamicResource CoralFillBrush}" Margin="0,2,16,2" />
+                            <StackPanel Grid.Column="1">
+                                <StackPanel Orientation="Horizontal">
+                                    <Border Style="{StaticResource Tag}" Background="{DynamicResource YellowFillBrush}">
+                                        <TextBlock Text="先看这个场景" FontSize="10.5" FontWeight="Bold" />
+                                    </Border>
+                                    <TextBlock x:Name="LessonFocus" Text="主谓宾" FontSize="11.5"
+                                               Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center"
+                                               Margin="9,0,0,0" />
+                                </StackPanel>
+                                <TextBlock x:Name="HookText" Text="先看这句……"
+                                           FontSize="20" FontWeight="Bold" LineHeight="30"
+                                           TextWrapping="Wrap" Margin="0,10,0,0" />
+                                <TextBlock x:Name="OutcomeText" Text="学完你能：……"
+                                           FontSize="12.5" Foreground="{DynamicResource BlueTextBrush}"
+                                           TextWrapping="Wrap" Margin="0,9,0,0" />
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+
+                    <Border Style="{StaticResource CardFlat}" Background="{DynamicResource CardBrush}"
+                            Padding="22,20" Margin="0,14,0,0">
+                        <StackPanel>
+                            <Grid>
+                                <Border Style="{StaticResource Tag}" Background="{DynamicResource YellowFillBrush}"
+                                        HorizontalAlignment="Left">
+                                    <TextBlock Text="这条规则" FontSize="10.5" FontWeight="Bold" />
+                                </Border>
+                                <TextBlock Text="先懂，再记，不硬背" FontSize="11.5"
+                                           Foreground="{DynamicResource MutedBrush}"
+                                           HorizontalAlignment="Right" VerticalAlignment="Center" />
+                            </Grid>
+                            <TextBlock x:Name="RuleText" Text="先找主语，再找谓语。"
+                                       FontSize="21" FontWeight="Bold" LineHeight="31" Margin="0,11,0,0"
+                                       TextWrapping="Wrap" />
+                            <ItemsControl x:Name="StepsList" ItemTemplate="{StaticResource GrammarStepTemplate}"
+                                          Margin="0,15,0,0">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <UniformGrid Columns="3" />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                            </ItemsControl>
+                            <Border Background="{DynamicResource SurfaceWarmBrush}" BorderBrush="{DynamicResource YellowBrush}"
+                                    BorderThickness="0,0,0,3" CornerRadius="9" Padding="12,10" Margin="0,13,0,0">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto" />
+                                        <ColumnDefinition Width="*" />
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Text="记住这句" FontSize="10.5" FontWeight="Bold"
+                                               Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" />
+                                    <TextBlock x:Name="MnemonicText" Grid.Column="1" Text="先找动词，再问是谁。"
+                                               FontSize="14" FontWeight="Bold" TextWrapping="Wrap"
+                                               Margin="12,0,0,0" />
+                                </Grid>
+                            </Border>
+                            <TextBlock x:Name="TipText" Text=""
+                                       FontSize="12.5" Foreground="{DynamicResource BlueTextBrush}"
+                                       Background="{DynamicResource SkySoftBrush}" Padding="10,7"
+                                       TextWrapping="Wrap" Margin="0,10,0,0" />
+                            <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                                <Button Content="🔊 连听三句" Style="{StaticResource SmallGhostButton}"
+                                        Click="ListenExamples_Click" />
+                                <Button Content="开始检查 →" Style="{StaticResource SmallGhostButton}"
+                                        Margin="8,0,0,0" Click="JumpToChecks_Click" />
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+
+                    <Grid Margin="0,18,0,8">
+                        <TextBlock Text="句子解剖" Style="{StaticResource SectionTitle}" FontSize="15" />
+                        <TextBlock Text="3 个例句，先看骨架，再听一遍" FontSize="11.5"
+                                   Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Right"
+                                   VerticalAlignment="Center" />
+                    </Grid>
+                    <ItemsControl x:Name="ExampleList" ItemTemplate="{StaticResource GrammarExampleTemplate}" />
+
+                    <Border x:Name="ContrastPanel" Style="{StaticResource CardFlat}" Background="{DynamicResource SurfaceWarmBrush}"
+                            Padding="20,17" Margin="0,5,0,0">
+                        <StackPanel>
+                            <Grid>
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="最容易错" Style="{StaticResource SectionTitle}" FontSize="15" />
+                                    <Border Style="{StaticResource Tag}" Background="{DynamicResource DangerSoftBrush}"
+                                            Margin="10,0,0,0">
+                                        <TextBlock Text="先别急着背" FontSize="10" FontWeight="Bold" />
+                                    </Border>
+                                </StackPanel>
+                                <TextBlock Text="读懂差别，比背十条规则有用" FontSize="11.5"
+                                           Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Right"
+                                           VerticalAlignment="Center" />
+                            </Grid>
+                            <Grid Margin="0,11,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="10" />
+                                    <ColumnDefinition Width="*" />
+                                </Grid.ColumnDefinitions>
+                                <Border Background="{DynamicResource DangerSoftBrush}" CornerRadius="9" Padding="12,10">
+                                    <StackPanel>
+                                        <TextBlock Text="✗ 很多人会这样说" FontSize="10.5" FontWeight="Bold"
+                                                   Foreground="{DynamicResource DangerBrush}" />
+                                        <TextBlock x:Name="ContrastWrong" Text="……" FontSize="17" FontWeight="SemiBold"
+                                                   TextWrapping="Wrap" Margin="0,5,0,0" />
+                                    </StackPanel>
+                                </Border>
+                                <Border Grid.Column="2" Background="{DynamicResource SuccessSoftBrush}" CornerRadius="9" Padding="12,10">
+                                    <StackPanel>
+                                        <TextBlock Text="✓ 更自然" FontSize="10.5" FontWeight="Bold"
+                                                   Foreground="{DynamicResource SuccessBrush}" />
+                                        <TextBlock x:Name="ContrastRight" Text="……" FontSize="17" FontWeight="SemiBold"
+                                                   TextWrapping="Wrap" Margin="0,5,0,0" />
+                                    </StackPanel>
+                                </Border>
+                            </Grid>
+                            <TextBlock x:Name="ContrastWhy" Text="……" FontSize="12.5" Foreground="{DynamicResource MutedBrush}"
+                                       TextWrapping="Wrap" Margin="0,9,0,0" />
+                        </StackPanel>
+                    </Border>
+
+                    <Border Style="{StaticResource CardFlat}" Background="{DynamicResource CardBrush}"
+                            Padding="22,20" Margin="0,18,0,0">
+                        <Grid>
+                            <StackPanel x:Name="CheckPanel">
+                                <Grid>
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="马上检查" Style="{StaticResource SectionTitle}" FontSize="15" />
+                                        <Border Style="{StaticResource Tag}" Background="{DynamicResource YellowFillBrush}"
+                                                Margin="10,0,0,0">
+                                            <TextBlock Text="不扣分" FontSize="10" FontWeight="Bold" />
+                                        </Border>
+                                    </StackPanel>
+                                    <TextBlock x:Name="CheckStepText" Text="检查 1 / 3"
+                                               FontSize="11.5" Foreground="{DynamicResource MutedBrush}"
+                                               HorizontalAlignment="Right" VerticalAlignment="Center" />
+                                </Grid>
+                                <TextBlock Text="不追求全对；选错时看解释，再回到规则。" Style="{StaticResource Caption}"
+                                           Margin="0,3,0,8" />
+                                <ProgressBar x:Name="CheckProgress" Style="{StaticResource ChunkyProgress}"
+                                             Height="8" Value="0" Margin="0,0,0,14"
+                                             Foreground="{DynamicResource CoralBrush}" />
+                                <TextBlock x:Name="CheckPrompt" Text="哪一部分是谓语？"
+                                           FontSize="18" FontWeight="Bold" LineHeight="27" TextWrapping="Wrap" />
+                                <ItemsControl x:Name="CheckOptions" Margin="0,13,0,0">
+                                    <ItemsControl.ItemsPanel>
+                                        <ItemsPanelTemplate>
+                                            <UniformGrid Columns="3" />
+                                        </ItemsPanelTemplate>
+                                    </ItemsControl.ItemsPanel>
+                                    <ItemsControl.ItemTemplate>
+                                        <DataTemplate>
+                                            <Button Style="{StaticResource GhostButton}" Tag="{Binding}"
+                                                    HorizontalContentAlignment="Stretch" MinHeight="64"
+                                                    Margin="0,0,8,0" Padding="12,9"
+                                                    Background="{Binding BackgroundBrush}"
+                                                    Click="CheckOption_Click">
+                                                <StackPanel>
+                                                    <StackPanel Orientation="Horizontal">
+                                                        <Border Width="24" Height="24" CornerRadius="6"
+                                                                Background="{DynamicResource SoftBrush}"
+                                                                VerticalAlignment="Center">
+                                                            <TextBlock Text="{Binding Label}" FontSize="10.5"
+                                                                       FontWeight="Bold" HorizontalAlignment="Center"
+                                                                       VerticalAlignment="Center" />
+                                                        </Border>
+                                                        <TextBlock Text="{Binding Text}" FontSize="13"
+                                                                   FontWeight="SemiBold" VerticalAlignment="Center"
+                                                                   Margin="8,0,0,0" TextWrapping="Wrap" MaxWidth="250" />
+                                                    </StackPanel>
+                                                </StackPanel>
+                                            </Button>
+                                        </DataTemplate>
+                                    </ItemsControl.ItemTemplate>
+                                </ItemsControl>
+                                <Grid Margin="0,10,0,0">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*" />
+                                        <ColumnDefinition Width="Auto" />
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock x:Name="CheckFeedback" Text="" FontSize="13" FontWeight="SemiBold"
+                                               LineHeight="21" TextWrapping="Wrap" VerticalAlignment="Center" />
+                                    <Button x:Name="CheckNextButton" Grid.Column="1" Content="下一题 →"
+                                            Style="{StaticResource ChunkyButton}" VerticalAlignment="Center"
+                                            Margin="14,0,0,0" Visibility="Collapsed"
+                                            Click="CheckNext_Click" />
+                                </Grid>
+                            </StackPanel>
+
+                            <StackPanel x:Name="FinishPanel" Visibility="Collapsed">
+                                <StackPanel Orientation="Horizontal">
+                                    <TextBlock Text="这一关通关了" FontSize="12" FontWeight="Bold"
+                                               Foreground="{DynamicResource SuccessBrush}" VerticalAlignment="Center" />
+                                    <Border Style="{StaticResource Tag}" Background="{DynamicResource SuccessSoftBrush}"
+                                            Margin="9,0,0,0">
+                                        <TextBlock Text="无伤通关 · 不扣分" FontSize="9.5" FontWeight="Bold"
+                                                   Foreground="{DynamicResource SuccessBrush}" />
+                                    </Border>
+                                </StackPanel>
+                                <TextBlock x:Name="FinishTitle" Text="主谓宾" FontSize="28" FontWeight="Bold"
+                                           Margin="0,6,0,0" TextWrapping="Wrap" />
+                                <TextBlock x:Name="FinishSummary" Text="检查 3 / 3，读完 3 个例句。"
+                                           FontSize="14" Foreground="{DynamicResource MutedBrush}"
+                                           Margin="0,7,0,0" TextWrapping="Wrap" />
+                                <Border Background="{DynamicResource SurfaceWarmBrush}" BorderBrush="{DynamicResource YellowBrush}"
+                                        BorderThickness="0,0,0,3" CornerRadius="9" Padding="12,10" Margin="0,14,0,0">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto" />
+                                            <ColumnDefinition Width="*" />
+                                        </Grid.ColumnDefinitions>
+                                        <TextBlock Text="带走一句" FontSize="10.5" FontWeight="Bold"
+                                                   Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center" />
+                                        <TextBlock x:Name="FinishMnemonic" Grid.Column="1" Text="……"
+                                                   FontSize="14" FontWeight="Bold" TextWrapping="Wrap" Margin="12,0,0,0" />
+                                    </Grid>
+                                </Border>
+                                <Border Style="{StaticResource CardFlat}" Background="{DynamicResource SurfaceWarmBrush}"
+                                        Padding="16,14" Margin="0,14,0,0">
+                                    <StackPanel>
+                                        <StackPanel Orientation="Horizontal">
+                                            <Border Style="{StaticResource Tag}" Background="{DynamicResource SkyFillBrush}">
+                                                <TextBlock Text="最后一步 · 留一句" FontSize="10" FontWeight="Bold" />
+                                            </Border>
+                                            <TextBlock Text="把规则用进你的生活" FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                                       VerticalAlignment="Center" Margin="9,0,0,0" />
+                                        </StackPanel>
+                                        <TextBlock x:Name="FinishDrillPrompt" Text="……" FontSize="16" FontWeight="Bold"
+                                                   TextWrapping="Wrap" Margin="0,9,0,0" />
+                                        <TextBlock Text="先别看示范，用今天这条规则自己写一句；写完再对照。"
+                                                   FontSize="11.5" Foreground="{DynamicResource MutedBrush}"
+                                                   Margin="0,7,0,0" TextWrapping="Wrap" />
+                                        <TextBox x:Name="FinishDrillInput" Height="58" Margin="0,7,0,0"
+                                                 Padding="10,8" Background="{DynamicResource CardBrush}"
+                                                 BorderBrush="{DynamicResource OutlineBrush}" BorderThickness="1.2"
+                                                 FontFamily="Segoe UI" FontSize="13" TextWrapping="Wrap"
+                                                 AcceptsReturn="True" VerticalScrollBarVisibility="Auto"
+                                                 TextChanged="FinishDrillInput_TextChanged" />
+                                        <TextBlock x:Name="FinishDrillHint" Text="先自己写一句；写完再点对照。"
+                                                   FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                                   Margin="0,5,0,0" TextWrapping="Wrap" />
+                                        <Button x:Name="FinishDrillButton" Content="我写好了，对照示范 →"
+                                                Style="{StaticResource SmallGhostButton}"
+                                                HorizontalAlignment="Left" Margin="0,8,0,0" Click="ShowDrillModel_Click" />
+                                        <StackPanel x:Name="FinishDrillModelPanel" Visibility="Collapsed" Margin="0,9,0,0">
+                                            <TextBlock x:Name="FinishDrillModel" Text="……" FontFamily="Segoe UI"
+                                                       FontSize="18" FontWeight="Bold" TextWrapping="Wrap" />
+                                            <TextBlock Text="对照三件事：① 主语在不在 ② 谓语动词对不对 ③ 修饰语有没有抢主干。"
+                                                       FontSize="11" Foreground="{DynamicResource MutedBrush}"
+                                                       TextWrapping="Wrap" Margin="0,7,0,0" />
+                                            <Button x:Name="FinishDrillPlayButton" Content="🔊 听示范"
+                                                    Style="{StaticResource SmallGhostButton}" HorizontalAlignment="Left"
+                                                    Margin="0,8,0,0" Click="DrillPlay_Click" />
+                                        </StackPanel>
+                                    </StackPanel>
+                                </Border>
+                                <StackPanel Orientation="Horizontal" Margin="0,14,0,0">
+                                    <Button x:Name="FinishNextButton" Content="下一节 →"
+                                            Style="{StaticResource ChunkyButton}" Click="FinishNext_Click" />
+                                    <Button x:Name="FinishGymButton" Content="刷这一节 →" Style="{StaticResource GhostButton}"
+                                            Margin="8,0,0,0" Click="StartLessonGym_Click" />
+                                    <Button Content="再看一遍" Style="{StaticResource GhostButton}"
+                                            Margin="8,0,0,0" Click="RestartLesson_Click" />
+                                </StackPanel>
+                                <Button Content="返回语法微课" Style="{StaticResource LinkButton}"
+                                        HorizontalAlignment="Left" Margin="0,10,0,0" Click="BackToBrowser_Click" />
+                            </StackPanel>
+                        </Grid>
+                    </Border>
+                </StackPanel>
+            </Border>
+
+            <Border x:Name="GymPanel" Style="{StaticResource CardFlat}" Padding="26" Margin="0,14,0,0"
+                    Visibility="Collapsed">
+                <StackPanel MaxWidth="1040" HorizontalAlignment="Center">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <Button Content="← 语法微课" Style="{StaticResource LinkButton}" Click="BackToBrowser_Click" />
+                        <StackPanel Grid.Column="1" HorizontalAlignment="Center">
+                            <TextBlock x:Name="GymModeText" Text="无痛刷题" FontSize="18" FontWeight="Bold"
+                                       HorizontalAlignment="Center" />
+                            <TextBlock x:Name="GymCounterText" Text="第 1 / 5 题" FontSize="11"
+                                       Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Center"
+                                       Margin="0,2,0,0" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="2" HorizontalAlignment="Right">
+                            <TextBlock x:Name="GymStreakText" Text="连对 0 · +0 XP" FontSize="12" FontWeight="Bold"
+                                       Foreground="{DynamicResource CoralBrush}" HorizontalAlignment="Right" />
+                            <TextBlock x:Name="GymLessonTag" Text="" FontSize="10.5"
+                                       Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Right"
+                                       Margin="0,2,0,0" />
+                        </StackPanel>
+                    </Grid>
+                    <ProgressBar x:Name="GymProgress" Style="{StaticResource ChunkyProgress}" Height="9"
+                                 Value="0" Margin="0,13,0,0" Foreground="{DynamicResource CoralBrush}" />
+
+                    <Border x:Name="GymQuestionPanel" Style="{StaticResource CardFlat}"
+                            Background="{DynamicResource SurfaceWarmBrush}" Padding="26,22" Margin="0,14,0,0">
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <Border Style="{StaticResource Tag}" Background="{DynamicResource LimeFillBrush}">
+                                    <TextBlock Text="只判断一件事" FontSize="10" FontWeight="Bold" />
+                                </Border>
+                                <TextBlock x:Name="GymKindText" Text="" FontSize="11"
+                                           Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center"
+                                           Margin="9,0,0,0" />
+                            </StackPanel>
+                            <TextBlock x:Name="GymSentence" Text="……" FontFamily="Segoe UI" FontSize="27"
+                                       FontWeight="Bold" LineHeight="35" TextWrapping="Wrap" Margin="0,13,0,0" />
+                            <TextBlock x:Name="GymChinese" Text="" FontSize="13"
+                                       Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap"
+                                       Margin="0,4,0,0" />
+                            <TextBlock x:Name="GymPrompt" Text="……" FontSize="17" FontWeight="Bold"
+                                       TextWrapping="Wrap" Margin="0,17,0,0" />
+                            <ItemsControl x:Name="GymOptions" Margin="0,12,0,0">
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <UniformGrid Columns="3" />
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Button Content="{Binding}" Style="{StaticResource GhostButton}"
+                                                HorizontalContentAlignment="Stretch" MinHeight="64"
+                                                Margin="0,0,8,0" Padding="12,9"
+                                                Background="{Binding BackgroundBrush}" Tag="{Binding}"
+                                                Click="GymOption_Click">
+                                            <Button.ContentTemplate>
+                                                <DataTemplate>
+                                                    <StackPanel Orientation="Horizontal">
+                                                        <Border Width="22" Height="22" CornerRadius="11"
+                                                                Background="{DynamicResource SkyFillBrush}" VerticalAlignment="Center">
+                                                            <TextBlock Text="{Binding Label}" FontSize="10" FontWeight="Bold"
+                                                                       HorizontalAlignment="Center" VerticalAlignment="Center" />
+                                                        </Border>
+                                                        <TextBlock Text="{Binding Text}" FontSize="13" FontWeight="SemiBold"
+                                                                   VerticalAlignment="Center" Margin="8,0,0,0"
+                                                                   TextWrapping="Wrap" MaxWidth="250" />
+                                                    </StackPanel>
+                                                </DataTemplate>
+                                            </Button.ContentTemplate>
+                                        </Button>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                            </ItemsControl>
+                            <Grid Margin="0,10,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <TextBlock x:Name="GymFeedback" Text="" FontSize="13" FontWeight="SemiBold"
+                                           LineHeight="21" TextWrapping="Wrap" VerticalAlignment="Center" />
+                                <Button x:Name="GymNextButton" Grid.Column="1" Content="下一题 →"
+                                        Style="{StaticResource ChunkyButton}" VerticalAlignment="Center"
+                                        Margin="14,0,0,0" Visibility="Collapsed" Click="GymNext_Click" />
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                    <Border x:Name="GymFinishPanel" Style="{StaticResource CardFlat}"
+                            Background="{DynamicResource SurfaceWarmBrush}" Padding="30,34"
+                            Margin="0,14,0,0" Visibility="Collapsed">
+                        <StackPanel HorizontalAlignment="Center">
+                            <Border Style="{StaticResource Tag}" Background="{DynamicResource LimeFillBrush}" HorizontalAlignment="Center">
+                                <TextBlock Text="这一组刷完了" FontSize="10" FontWeight="Bold" />
+                            </Border>
+                            <TextBlock x:Name="GymFinishTitle" Text="刷完一组，手感更稳了" FontSize="27" FontWeight="Bold"
+                                       HorizontalAlignment="Center" Margin="0,12,0,0" />
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,7,0,0">
+                                <TextBlock x:Name="GymFinishScore" Text="5 / 5" FontFamily="Bahnschrift"
+                                           FontSize="42" FontWeight="Bold" Foreground="{DynamicResource CoralBrush}" />
+                                <TextBlock Text="题完成" FontSize="13" Foreground="{DynamicResource MutedBrush}"
+                                           VerticalAlignment="Bottom" Margin="4,0,0,8" />
+                            </StackPanel>
+                            <TextBlock x:Name="GymFinishSummary" Text="" FontSize="13"
+                                       Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Center"
+                                       TextAlignment="Center" TextWrapping="Wrap" Margin="0,6,0,0" />
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+                                <Button x:Name="GymAgainButton" Content="再来一组" Style="{StaticResource ChunkyButton}"
+                                        Click="GymAgain_Click" />
+                                <Button Content="换一档" Style="{StaticResource GhostButton}" Margin="8,0,0,0"
+                                        Click="BackToBrowser_Click" />
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Border>
+
+            <Border x:Name="SpeakPanel" Style="{StaticResource CardFlat}" Padding="26" Margin="0,14,0,0"
+                    Visibility="Collapsed">
+                <StackPanel MaxWidth="1040" HorizontalAlignment="Center">
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="Auto" />
+                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="Auto" />
+                        </Grid.ColumnDefinitions>
+                        <Button Content="← 语法微课" Style="{StaticResource LinkButton}" Click="BackToBrowser_Click" />
+                        <StackPanel Grid.Column="1" HorizontalAlignment="Center">
+                            <TextBlock x:Name="SpeakModeText" Text="开口练 · 先自己说，再看原句"
+                                       FontSize="18" FontWeight="Bold" HorizontalAlignment="Center" />
+                            <TextBlock x:Name="SpeakCounterText" Text="第 1 / 3 句" FontSize="11"
+                                       Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Center"
+                                       Margin="0,2,0,0" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="2" HorizontalAlignment="Right">
+                            <TextBlock x:Name="SpeakStatsText" Text="说顺 0 · +0 XP" FontSize="12" FontWeight="Bold"
+                                       Foreground="{DynamicResource CoralBrush}" HorizontalAlignment="Right" />
+                            <TextBlock x:Name="SpeakLessonTag" Text="" FontSize="10.5"
+                                       Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Right"
+                                       Margin="0,2,0,0" />
+                        </StackPanel>
+                    </Grid>
+                    <ProgressBar x:Name="SpeakProgress" Style="{StaticResource ChunkyProgress}" Height="9"
+                                 Value="0" Margin="0,13,0,0" Foreground="{DynamicResource SkyBrush}" />
+
+                    <Border x:Name="SpeakQuestionPanel" Style="{StaticResource CardFlat}"
+                            Width="760" Background="{DynamicResource SurfaceWarmBrush}" Padding="26,22" Margin="0,14,0,0">
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal">
+                                <Border Style="{StaticResource Tag}" Background="{DynamicResource SkyFillBrush}">
+                                    <TextBlock Text="先说出来" FontSize="10" FontWeight="Bold" />
+                                </Border>
+                                <TextBlock x:Name="SpeakKindText" Text="中文提示" FontSize="11"
+                                           Foreground="{DynamicResource MutedBrush}" VerticalAlignment="Center"
+                                           Margin="9,0,0,0" />
+                            </StackPanel>
+                            <TextBlock x:Name="SpeakChinese" Text="……" FontSize="27" FontWeight="Bold"
+                                       LineHeight="35" TextWrapping="Wrap" Margin="0,13,0,0" />
+                            <TextBlock x:Name="SpeakPrompt" Text="先别看英文，用嘴把这句话说出来；说完再点「看原句」对照。"
+                                       FontSize="14" Foreground="{DynamicResource MutedBrush}"
+                                       TextWrapping="Wrap" Margin="0,8,0,0" />
+
+                            <Button x:Name="SpeakRevealButton" Content="看原句 →"
+                                    Style="{StaticResource ChunkyButton}" HorizontalAlignment="Left"
+                                    Margin="0,18,0,0" Click="SpeakReveal_Click" />
+
+                            <Border x:Name="SpeakEnglishPanel" Visibility="Collapsed"
+                                    Background="{DynamicResource SurfaceBrush}" BorderBrush="{DynamicResource OutlineBrush}"
+                                    BorderThickness="1.5" CornerRadius="10" Padding="20,16" Margin="0,16,0,0">
+                                <StackPanel>
+                                    <TextBlock Text="原句" FontSize="10.5" FontWeight="Bold"
+                                               Foreground="{DynamicResource MutedBrush}" />
+                                    <TextBlock x:Name="SpeakEnglish" Text="" FontFamily="Segoe UI" FontSize="28"
+                                               FontWeight="Bold" LineHeight="36" TextWrapping="Wrap" Margin="0,6,0,0" />
+                                    <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                                        <Button Content="听这句" Style="{StaticResource SmallGhostButton}"
+                                                Click="SpeakPlay_Click" />
+                                        <Button Content="慢速" Style="{StaticResource SmallGhostButton}"
+                                                Margin="7,0,0,0" Click="SpeakSlow_Click" />
+                                    </StackPanel>
+                                </StackPanel>
+                            </Border>
+
+                            <StackPanel x:Name="SpeakRatePanel" Visibility="Collapsed" Margin="0,18,0,0">
+                                <TextBlock Text="自己跟着读两遍，再判断：刚才这句说得顺不顺？"
+                                           FontSize="13" Foreground="{DynamicResource MutedBrush}" TextWrapping="Wrap" />
+
+                                <!-- 跟读三遍：不录音、不评分，只把「听 → 说 → 再说 → 同步说」的节奏摆出来 -->
+                                <Border Background="{DynamicResource SurfaceWarmBrush}"
+                                        BorderBrush="{DynamicResource SoftBorderBrush}" BorderThickness="1.5"
+                                        CornerRadius="10" Padding="15,12" Margin="0,12,0,0">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*" />
+                                            <ColumnDefinition Width="Auto" />
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel>
+                                            <StackPanel Orientation="Horizontal">
+                                                <TextBlock Text="跟读三遍" FontSize="13" FontWeight="Bold" />
+                                                <TextBlock x:Name="SpeakRepDots" Text="○ ○ ○" FontSize="12"
+                                                           FontWeight="Bold" Margin="10,0,0,0"
+                                                           Foreground="{DynamicResource MutedBrush}" />
+                                            </StackPanel>
+                                            <TextBlock x:Name="SpeakRepHint"
+                                                       Text="① 看句子跟读 → ② 遮住句子再说 → ③ 跟原声同步说"
+                                                       FontSize="11.5" Foreground="{DynamicResource MutedBrush}"
+                                                       TextWrapping="Wrap" Margin="0,4,0,0" />
+                                        </StackPanel>
+                                        <StackPanel Grid.Column="1" Orientation="Horizontal" VerticalAlignment="Center">
+                                            <Button x:Name="SpeakRepButton" Content="开始第 1 遍 ▶"
+                                                    Style="{StaticResource ChunkyButton}" MinWidth="130"
+                                                    Click="SpeakRep_Click" />
+                                        </StackPanel>
+                                    </Grid>
+                                </Border>
+
+                                <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                                    <Button x:Name="SpeakSmoothButton" Content="说顺了 · +6 XP"
+                                            Style="{StaticResource ChunkyButton}" Click="SpeakSmooth_Click" />
+                                    <Button Content="还卡 · 再练一遍" Style="{StaticResource GhostButton}"
+                                            Margin="8,0,0,0" Click="SpeakRetry_Click" />
+                                    <Button Content="先跳过" Style="{StaticResource LinkButton}"
+                                            VerticalAlignment="Center" Margin="12,0,0,0" Click="SpeakSkip_Click" />
+                                </StackPanel>
+                            </StackPanel>
+
+                            <Grid Margin="0,10,0,0">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="Auto" />
+                                </Grid.ColumnDefinitions>
+                                <TextBlock x:Name="SpeakFeedback" Text="" FontSize="13" FontWeight="SemiBold"
+                                           LineHeight="21" TextWrapping="Wrap" VerticalAlignment="Center" />
+                                <Button x:Name="SpeakNextButton" Grid.Column="1" Content="下一句 →"
+                                        Style="{StaticResource ChunkyButton}" VerticalAlignment="Center"
+                                        Margin="14,0,0,0" Visibility="Collapsed" Click="SpeakNext_Click" />
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                    <Border x:Name="SpeakFinishPanel" Style="{StaticResource CardFlat}"
+                            Width="760" Background="{DynamicResource SurfaceWarmBrush}" Padding="30,34"
+                            Margin="0,14,0,0" Visibility="Collapsed">
+                        <StackPanel HorizontalAlignment="Center">
+                            <Border Style="{StaticResource Tag}" Background="{DynamicResource SkyFillBrush}" HorizontalAlignment="Center">
+                                <TextBlock Text="这一组说完了" FontSize="10" FontWeight="Bold" />
+                            </Border>
+                            <TextBlock x:Name="SpeakFinishTitle" Text="三句说完了，嘴上开始有感觉"
+                                       FontSize="27" FontWeight="Bold" HorizontalAlignment="Center"
+                                       Margin="0,12,0,0" />
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,7,0,0">
+                                <TextBlock x:Name="SpeakFinishScore" Text="3 / 3" FontFamily="Bahnschrift"
+                                           FontSize="42" FontWeight="Bold" Foreground="{DynamicResource SkyBrush}" />
+                                <TextBlock Text="句完成" FontSize="13" Foreground="{DynamicResource MutedBrush}"
+                                           VerticalAlignment="Bottom" Margin="4,0,0,8" />
+                            </StackPanel>
+                            <TextBlock x:Name="SpeakFinishSummary" Text="" FontSize="13"
+                                       Foreground="{DynamicResource MutedBrush}" HorizontalAlignment="Center"
+                                       TextAlignment="Center" TextWrapping="Wrap" Margin="0,6,0,0" />
+                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+                                <Button x:Name="SpeakAgainButton" Content="再来 3 句" Style="{StaticResource ChunkyButton}"
+                                        Click="SpeakAgain_Click" />
+                                <Button Content="换一档" Style="{StaticResource GhostButton}" Margin="8,0,0,0"
+                                        Click="BackToBrowser_Click" />
+                            </StackPanel>
+                        </StackPanel>
+                    </Border>
+                </StackPanel>
+            </Border>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>
